@@ -7,7 +7,7 @@ import {
   PenTool,
   Film
 } from 'lucide-react';
-import { cn } from '../pages/BibleReader'; // Assuming we export cn or use a utility
+import { cn } from '../utils';
 
 export const COMPANIONS = [
   { id: 'world', icon: Compass, title: 'Biblical World', question: 'Where and when did this happen?' },

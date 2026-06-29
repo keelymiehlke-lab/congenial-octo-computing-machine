@@ -25,6 +25,7 @@ import Paywall from '../components/Paywall';
 import { cn } from '../utils';
 import CompanionDock from '../components/CompanionDock';
 import CompanionPanel from '../components/CompanionPanel';
+import { getCompanionComponent } from '../components/companionRegistry';
 
 // Real Companions
 import MapCompanion from '../components/companions/MapCompanion';
@@ -232,15 +233,9 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
   const verseIndices = Array.from({ length: maxVerseCount }, (_, i) => i + 1);
 
   const renderActiveCompanion = () => {
-    const props = { profile, currentBook, currentChapter };
-    switch (activeCompanion) {
-      case 'world': return <MapCompanion {...props} />;
-      case 'story': return <StoryCompanion {...props} />;
-      case 'search': return <SearchCompanion {...props} />;
-      case 'community': return <CommunityCompanion {...props} />;
-      case 'journey': return <JourneyCompanion {...props} />;
-      default: return null;
-    }
+    const Component = getCompanionComponent(activeCompanion);
+    if (!Component) return null;
+    return <Component profile={profile} currentBook={currentBook} currentChapter={currentChapter} />;
   };
 
   return (
