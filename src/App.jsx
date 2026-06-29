@@ -71,42 +71,42 @@ function App() {
           <Route 
             path="/reader" 
             element={
-              userProfile ? <BibleReader profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} /> : <Navigate to="/onboarding" />
+              <BibleReader profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} />
             } 
           />
           <Route 
             path="/stories" 
             element={
-              userProfile ? <Stories profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} /> : <Navigate to="/onboarding" />
+              <Stories profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} />
             } 
           />
           <Route 
             path="/map" 
             element={
-              userProfile ? <MapExplorer profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} /> : <Navigate to="/onboarding" />
+              <MapExplorer profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} />
             } 
           />
           <Route 
             path="/storybook" 
             element={
-              userProfile ? <Storybook profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} setProfile={saveProfile} /> : <Navigate to="/onboarding" />
+              <Storybook profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} setProfile={saveProfile} />
             } 
           />
           <Route 
             path="/library" 
             element={
-              userProfile ? <ExtendedLibrary profile={userProfile} /> : <Navigate to="/onboarding" />
+              <ExtendedLibrary profile={userProfile} />
             } 
           />
           <Route 
             path="/devotional" 
             element={
-              userProfile ? <Devotional profile={userProfile} /> : <Navigate to="/onboarding" />
+              <Devotional profile={userProfile} />
             } 
           />
           <Route 
             path="/" 
-            element={<Navigate to={userProfile ? "/home" : "/onboarding"} />} 
+            element={<Navigate to="/reader" />} 
           />
         </Routes>
       </div>
