@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "description": "Consolidated historical, archaeological, and geographical data for The Living Scroll platform, combining map locations, timeline alignments, and archaeological findings with scriptural references.",
+  "bible_world_context": {
+    "description": "The Bible was written over approximately 1,500 years across three continents (Asia, Africa, Europe) in three languages (Hebrew, Aramaic, Greek) against the backdrop of the great empires of the ancient Near East and Mediterranean world.",
+    "civilizations_encountered": [
+      {
+        "name": "Egypt",
+        "period_in_bible": "Patriarchal to Roman periods (2000 BC - AD 100)",
+        "key_role": "Place of refuge (Abraham, Joseph, Jesus), place of oppression (Exodus), political ally/warning (Isaiah, Jeremiah)",
+        "key_sites": ["Goshen", "Pi-Ramesses", "Alexandria", "Nile Delta", "Memphis", "Thebes"],
+        "related_scriptures": "Genesis 12, 37-50; Exodus 1-15; Isaiah 30-31; Jeremiah 43-44; Matthew 2"
+      },
+      {
+        "name": "Mesopotamia (Assyria & Babylon)",
+        "period_in_bible": "Patriarchal to Exilic periods (2000-539 BC)",
+        "key_role": "Origin of Abraham (Ur), destroyer of Israel (Assyria 722 BC), destroyer of Judah (Babylon 586 BC), place of exile",
+        "key_sites": ["Ur", "Babylon", "Nineveh", "Haran", "Babel"],
+        "related_scriptures": "Genesis 11; 2 Kings 17, 24-25; Daniel 1-5; Jonah; Nahum; Jeremiah 50-51"
+      },
+      {
+        "name": "Persia",
+        "period_in_bible": "Post-Exilic period (539-332 BC)",
+        "key_role": "Liberator (Cyrus's decree), protector (Esther), restorer (Ezra, Nehemiah)",
+        "key_sites": ["Susa (Shushan)", "Persepolis", "Ecbatana"],
+        "related_scriptures": "Ezra 1-6; Esther 1-10; Nehemiah; Daniel 6, 10"
+      },
+      {
+        "name": "Greece / Hellenistic Kingdoms",
+        "period_in_bible": "Intertestamental period (332-63 BC)",
+        "key_role": "Conqueror (Alexander), oppressor (Antiochus IV), cultural influence (Septuagint, Koine Greek)",
+        "key_sites": ["Athens", "Corinth", "Ephesus", "Alexandria", "Antioch"],
+        "related_scriptures": "Daniel 8:5-8, 21; 11:3-4; 1 Maccabees; 2 Maccabees; Acts 17"
+      },
+      {
+        "name": "Rome",
+        "period_in_bible": "New Testament period (63 BC - AD 100+)",
+        "key_role": "World empire during Jesus and the apostles, provided roads and peace for gospel spread, eventually persecutor",
+        "key_sites": ["Rome", "Caesarea Maritima", "Philippi", "Corinth", "Ephesus"],
+        "related_scriptures": "Luke 2:1; Acts (throughout); Romans; 1-2 Timothy; Revelation"
+      }
+    ]
+  },
+  "timeline_alignments": {
+    "description": "Major world historical events and their alignment with biblical events, demonstrating how biblical history interweaves with the broader ancient world.",
+    "alignments": [
+      {
+        "biblical_event": "Abraham called from Ur (Genesis 12)",
+        "world_event": "Middle Kingdom Egypt / Ur III period ending / Hammurabi period",
+        "approximate_date": "c. 2100-2000 BC",
+        "significance": "Abraham left a sophisticated Sumerian city-state to follow God into an unknown land. Ur was a center of the moon god cult."
+      },
+      {
+        "biblical_event": "Joseph in Egypt (Genesis 37-50)",
+        "world_event": "Egyptian Middle Kingdom or Hyksos period (debated)",
+        "approximate_date": "c. 1900-1700 BC (debated; Hyksos theory: c. 1650-1550 BC)",
+        "significance": "Semitic rulers (Hyksos) in Egypt may explain Joseph's rise to power. The Merneptah Stele (1208 BC) contains the first extrabiblical reference to 'Israel.'"
+      },
+      {
+        "biblical_event": "The Exodus (Exodus 12-15)",
+        "world_event": "Egyptian 18th or 19th Dynasty",
+        "approximate_date": "c. 1446 BC (early) or c. 1260 BC (late)",
+        "significance": "The defining event of Israelite identity. Both dates have archaeological and textual support. Hatshepsut (female pharaoh) may have been the princess who adopted Moses."
+      },
+      {
+        "biblical_event": "Fall of Samaria / Israel exiled (2 Kings 17)",
+        "world_event": "Assyrian Empire under Shalmaneser V and Sargon II",
+        "approximate_date": "722-720 BC",
+        "significance": "Sargon II's annals confirm the capture of Samaria and deportation of 27,290 Israelites. The Assyrian policy of resettlement created the Samaritans."
+      },
+      {
+        "biblical_event": "Sennacherib's siege of Jerusalem (2 Kings 19)",
+        "world_event": "Assyrian campaign against Judah under Sennacherib",
+        "approximate_date": "701 BC",
+        "significance": "Sennacherib's Annals (Taylor Prism) confirm the siege but notably omit capturing Jerusalem — corroborating the biblical account of divine deliverance."
+      },
+      {
+        "biblical_event": "Fall of Jerusalem / Judah exiled (2 Kings 25)",
+        "world_event": "Neo-Babylonian Empire under Nebuchadnezzar II",
+        "approximate_date": "597 BC (first deportation); 586 BC (destruction of Temple)",
+        "significance": "The Babylonian Chronicles (BM 21946) confirm the capture of Jerusalem in 597 BC and the deportation of Jehoiachin. Lachish Letters provide contemporary accounts of the Babylonian advance."
+      },
+      {
+        "biblical_event": "Cyrus's decree (Ezra 1)",
+        "world_event": "Persian Empire under Cyrus the Great",
+        "approximate_date": "539-538 BC",
+        "significance": "The Cyrus Cylinder confirms Cyrus's policy of repatriation and temple restoration. Isaiah 44:28-45:1 prophesied Cyrus by name 150+ years before his birth."
+      },
+      {
+        "biblical_event": "Ministry of Jesus (Gospels)",
+        "world_event": "Roman Empire under Augustus and Tiberius; Herod the Great and Herod Antipas; Pontius Pilate",
+        "approximate_date": "c. 4 BC - AD 30/33",
+        "significance": "The Pilate Stone confirms Pilate's title as Prefect. The Caiaphas Ossuary confirms the High Priest. The Pool of Siloam matches John 9."
+      },
+      {
+        "biblical_event": "Paul's second missionary journey (Acts 18)",
+        "world_event": "Roman Proconsul Gallio in Corinth (AD 51-52)",
+        "approximate_date": "AD 49-52",
+        "significance": "The Gallio Inscription (Delphi) dates Gallio's proconsulship to AD 51-52, providing the fixed chronological anchor for Paul's ministry."
+      },
+      {
+        "biblical_event": "Destruction of Jerusalem (AD 70)",
+        "world_event": "Roman Empire under Vespasian and Titus",
+        "approximate_date": "AD 70 (August)",
+        "significance": "Jesus prophesied the Temple's destruction (Matthew 24, Mark 13, Luke 21). Josephus records the siege in detail. The menorah from the Temple is depicted on the Arch of Titus in Rome."
+      },
+      {
+        "biblical_event": "John on Patmos / Revelation (Revelation 1)",
+        "world_event": "Roman Empire under Domitian (AD 81-96)",
+        "approximate_date": "c. AD 95-96",
+        "significance": "Domitian demanded worship as 'Dominus et Deus' (Lord and God). Revelation's imagery of the beast and the mark reflects the Imperial cult and economic pressure on Christians."
+      }
+    ]
+  },
+  "archaeological_summary": {
+    "description": "Key archaeological discoveries that illuminate biblical history, listed in chronological order of the periods they illuminate.",
+    "discoveries_by_period": {
+      "patriarchal_period": {
+        "discoveries": [
+          "Mari Tablets (18th century BC) — mention Amorite personal names paralleling patriarchal names (Benjamin, Laban, Jacob)",
+          "Nuzi Tablets (15th-14th century BC) — reveal Hurrian customs matching patriarchal family practices (marriage contracts, adoption, birthright sales)",
+          "Ebla Tablets (24th century BC) — mention cities like Sodom and Gomorrah in texts predating Abraham"
+        ]
+      },
+      "exodus_conquest_period": {
+        "discoveries": [
+          "Merneptah Stele (c. 1208 BC) — first extrabiblical mention of 'Israel' as a people in Canaan",
+          "Tel el-Dab'a (Avaris) — Hyksos capital with Semitic habitation, possible connection to Goshen",
+          "Destruction layers at Hazor, Lachish, Bethel, Debir (13th-12th century BC) — possible evidence of Israelite conquest"
+        ]
+      },
+      "monarchy_period": {
+        "discoveries": [
+          "Tel Dan Inscription (9th c. BC) — 'House of David,' first extrabiblical evidence of Davidic dynasty",
+          "Mesha Stele / Moabite Stone (9th c. BC) — mentions Omri of Israel and YHWH",
+          "Kurkh Monolith (853 BC) — mentions 'Ahab the Israelite' at Battle of Qarqar",
+          "Siloam Inscription (c. 701 BC) — describes Hezekiah's Tunnel construction",
+          "LMLK Jar Handles (c. 701 BC) — evidence of Hezekiah's administrative preparations",
+          "Ketef Hinnom Silver Scrolls (c. 600 BC) — oldest biblical text (Numbers 6:24-26)"
+        ]
+      },
+      "exilic_post_exilic": {
+        "discoveries": [
+          "Babylonian Chronicles (ABC 5) — confirms Nebuchadnezzar's capture of Jerusalem in 597 BC",
+          "Jehoiachin's Ration Tablets (c. 592 BC) — record food rations to 'Yaukin, king of Judah' in Babylon",
+          "Cyrus Cylinder (539 BC) — confirms Cyrus's repatriation policy matching Ezra 1",
+          "Elephantine Papyri (5th c. BC) — Jewish military colony in Egypt with a temple to YHWH"
+        ]
+      },
+      "new_testament_period": {
+        "discoveries": [
+          "Pilate Stone (Caesarea, 1961) — confirms Pontius Pilate as Prefect of Judea",
+          "Caiaphas Ossuary (Jerusalem, 1990) — confirms the High Priest who presided over Jesus's trial",
+          "Gallio Inscription (Delphi, 1905) — dates Paul's ministry in Corinth to AD 51-52",
+          "Pool of Siloam (Jerusalem, 2004) — confirms John 9's healing of the blind man",
+          "Erastus Inscription (Corinth, 1929) — confirms the city treasurer in Romans 16:23",
+          "Herod's Tomb at Herodium (2007) — confirms Josephus's account of Herod's burial",
+          "Dead Sea Scrolls (Qumran, 1946-1956) — oldest biblical manuscripts; confirms reliability of OT text"
+        ]
+      }
+    }
+  },
+  "map_regions": {
+    "regions": [
+      {
+        "name": "Canaan / Israel / Palestine",
+        "epochs": ["Patriarchal (Canaan)", "Monarchy (Israel/Judah)", "Post-exilic (Judea)", "New Testament (Judea, Samaria, Galilee)"],
+        "key_topography": ["Coastal plain (Philistine plain)", "Hill country of Judah and Samaria", "Jordan Rift Valley (Dead Sea, lowest point on earth)", "Negev desert", "Galilee region", "Sea of Galilee (Lake Kinneret)"],
+        "major_routes": ["Via Maris ('Way of the Sea') — coastal trade route connecting Egypt to Mesopotamia", "King's Highway — Transjordan route from Arabia to Damascus", "Patriarchal Route — hill country route connecting Beersheba to Shechem and Dan"],
+        "climatic_zones": ["Mediterranean (coastal and western hills)", "Semi-arid (eastern slopes, Negev)", "Arid (Judean Desert, Dead Sea)", "Temperate (Galilee, Golan)"],
+        "historical_significance": "The land bridge between Africa and Asia; the stage for most biblical narratives; the land promised to Abraham; the homeland of Jesus and the apostles."
+      },
+      {
+        "name": "Egypt",
+        "epochs": ["Patriarchal (Joseph)", "Exodus", "Monarchy (Solomon to Jeremiah)", "New Testament (Flight to Egypt)"],
+        "key_topography": ["Nile River and Delta", "Sinai Peninsula", "Eastern and Western Deserts", "Fertile Nile Valley"],
+        "major_routes": ["Horus Road (Way of the Land of the Philistines) — coastal military route", "Way of the Wilderness — southern route toward Sinai and Midian"],
+        "historical_significance": "Place of refuge, slavery, and nation-formation for Israel. The Exodus from Egypt is the central salvation event of the Old Testament."
+      },
+      {
+        "name": "Mesopotamia",
+        "epochs": ["Patriarchal (Ur, Haran)", "Monarchy (Assyrian threat)", "Exilic (Babylonian exile)", "Post-exilic (Persian period)"],
+        "key_topography": ["Tigris and Euphrates Rivers", "Fertile Crescent", "Mesopotamian plain", "Zagros Mountains"],
+        "major_routes": ["Euphrates trade route connecting Ur to Haran and Canaan", "Royal Road of Babylon"],
+        "historical_significance": "The cradle of civilization (Babel), the origin of Abraham, the destroyer of Israel and Judah (Assyria, Babylon), the place of exile, the liberator (Persia)."
+      },
+      {
+        "name": "Asia Minor (Anatolia)",
+        "epochs": ["New Testament / Pauline missions"],
+        "key_topography": ["Mountainous interior", "Aegean coastal plain", "Mediterranean coast (Pamphylia)"],
+        "major_routes": ["Via Sebaste — Roman road through Galatia", "Aegean coastal sea routes"],
+        "historical_significance": "Heartland of Paul's missionary journeys; home of the seven churches of Revelation; key cities of Ephesus, Colossae, Galatia, Antioch in Pisidia."
+      },
+      {
+        "name": "Greece and Macedonia",
+        "epochs": ["New Testament / Pauline missions"],
+        "key_topography": ["Aegean Sea", "Peloponnesian peninsula", "Macedonian mountains", "Corinthian isthmus"],
+        "major_routes": ["Via Egnatia — Roman road crossing Macedonia from Neapolis to Illyricum (Paul traveled this road)"],
+        "historical_significance": "The first European churches: Philippi, Thessalonica, Berea, Athens, Corinth. The gospel's crossing from Asia to Europe."
+      },
+      {
+        "name": "Italy and Rome",
+        "epochs": ["New Testament / apostolic period"],
+        "key_topography": ["Italian peninsula", "Tiber River", "Seven hills of Rome", "Appian Way"],
+        "major_routes": ["Appian Way — main road from Brundisium to Rome", "Mediterranean sea routes"],
+        "historical_significance": "The capital of the empire; Paul's final destination; Peter's martyrdom; the future center of Christendom."
+      }
+    ]
+  },
+  "biblical_weight_and_measure": {
+    "description": "Ancient measurements mentioned in Scripture with modern equivalents.",
+    "length": [
+      {"unit": "Cubit", "modern_equivalent": "~18 inches (short) or ~21 inches (royal/ long)", "description": "From elbow to fingertip; used for Noah's ark (300 cubits), the Temple, and Goliath's height"},
+      {"unit": "Span", "modern_equivalent": "~9 inches", "description": "Half a cubit; from thumb to little finger outstretched"},
+      {"unit": "Handbreadth", "modern_equivalent": "~3 inches", "description": "Width of the palm; used in Temple measurements"},
+      {"unit": "Finger", "modern_equivalent": "~0.75 inches", "description": "Smallest unit; used in Jeremiah 52:21"},
+      {"unit": "Fathom", "modern_equivalent": "~6 feet", "description": "Armspan; used in Acts 27:28"},
+      {"unit": "Mile/Roman mile", "modern_equivalent": "~4,854 feet", "description": "Used in Matthew 5:41 'go with him two miles'"},
+      {"unit": "Sabbath day's journey", "modern_equivalent": "~3,000-3,600 feet", "description": "Maximum distance allowed to travel on Sabbath; Mount of Olives is described as this (Acts 1:12)"},
+      {"unit": "Stadion (stadia)", "modern_equivalent": "~607 feet / 185 meters", "description": "Greek/Roman measure; used in Luke 24:13 (Emmaus at 60 stadia) and Revelation 21:16"}
+    ],
+    "weight": [
+      {"unit": "Talent", "modern_equivalent": "~75 pounds / 34 kg", "description": "Largest unit; Goliath's armor; parable of the talents"},
+      {"unit": "Mina (maneh)", "modern_equivalent": "~1.25 pounds / 0.6 kg", "description": "Used in Parable of the Ten Minas (Luke 19)"},
+      {"unit": "Shekel", "modern_equivalent": "~0.4 ounces / 11.5 grams", "description": "Standard weight; 50 shekels = 1 mina"},
+      {"unit": "Bekah", "modern_equivalent": "~0.2 ounces / 5.7 grams", "description": "Half-shekel; the Temple tax (Exodus 38:26)"},
+      {"unit": "Gerah", "modern_equivalent": "~0.02 ounces / 0.57 grams", "description": "1/20 of a shekel"}
+    ],
+    "volume": [
+      {"unit": "Bath (liquid)", "modern_equivalent": "~5.8 gallons / 22 liters", "description": "Standard liquid measure; used for Solomon's Temple"},
+      {"unit": "Hin (liquid)", "modern_equivalent": "~1 gallon / 3.8 liters", "description": "1/6 of a bath; used in offerings (Exodus 29:40)"},
+      {"unit": "Log (liquid)", "modern_equivalent": "~0.33 quarts / 0.3 liters", "description": "Smallest liquid unit (Leviticus 14)"},
+      {"unit": "Ephah (dry)", "modern_equivalent": "~5.8 gallons / 22 liters", "description": "Standard dry measure (same volume as bath); used in Ruth and for offerings"},
+      {"unit": "Seah (dry)", "modern_equivalent": "~1.9 gallons / 7.3 liters", "description": "1/3 of an ephah; 'three seahs of flour' in the Parable of the Leaven (Matthew 13:33)"},
+      {"unit": "Omer (dry)", "modern_equivalent": "~2.3 quarts / 2.2 liters", "description": "Daily manna portion per person (Exodus 16)"},
+      {"unit": "Cor (dry & liquid)", "modern_equivalent": "~58 gallons / 220 liters", "description": "Largest unit; = 10 baths/ephahs; used in Ezekiel 45:14"},
+      {"unit": "Metretes (Greek)", "modern_equivalent": "~10.5 gallons / 39 liters", "description": "Used in John 2:6 for the water jars at Cana"}
+    ]
+  }
+}

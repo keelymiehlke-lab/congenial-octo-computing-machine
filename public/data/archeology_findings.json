@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "description": "Major archaeological discoveries relevant to biblical studies, with descriptions, dates, and links to specific scriptures.",
+  "findings": [
+    {
+      "id": "dss",
+      "name": "Dead Sea Scrolls",
+      "discovery_date": "1946-1956",
+      "discovery_location": "Qumran Caves, West Bank (near the Dead Sea)",
+      "archaeologist": "Bedouin shepherds; subsequently excavated by Roland de Vaux (Dominican priest) and G. Lankester Harding",
+      "description": "The Dead Sea Scrolls constitute the most significant archaeological discovery of the 20th century for biblical studies. Over 900 manuscripts were found in 11 caves near the site of Khirbet Qumran, including the oldest known copies of every Old Testament book except Esther, dating from 250 BC to AD 68. The Great Isaiah Scroll (1QIsaa) is the most famous — a complete 17-foot scroll of Isaiah 1-66 dating to c. 125 BC, nearly 1,000 years older than the next oldest Hebrew manuscript. The scrolls also include non-biblical works (Community Rule, War Scroll, Thanksgiving Hymns, Pesharim) and copies of 1 Enoch, Jubilees, and the Temple Scroll. The scrolls demonstrated the remarkable faithfulness of the Masoretic Text tradition while also revealing textual variants (the 'proto-Septuagint' readings in 4QJerb, 4QSamb). They revolutionized understanding of Judaism in the Second Temple period, confirming that multiple Jewish groups (Essenes, Pharisees, Sadducees) coexisted with diverse theological perspectives.",
+      "significance": "Confirmed the reliability of the Masoretic textual tradition; revealed the diversity of Second Temple Judaism; provided copies of non-canonical works (1 Enoch, Jubilees) in their original Hebrew/Aramaic; illuminated the Jewish context of early Christianity",
+      "related_scriptures": ["Isaiah (entire book)", "Psalms (30+ copies)", "Deuteronomy", "Genesis", "1 Enoch", "Jubilees"],
+      "image_prompt": "Ancient clay jars in a dark cave interior, sunlight streaming through a crevice, parchment scrolls with Hebrew script partially unrolled, limestone cliffs of the Judean desert visible through the cave entrance"
+    },
+    {
+      "id": "cyrus_cylinder",
+      "name": "Cyrus Cylinder",
+      "discovery_date": "1879",
+      "discovery_location": "Babylon (modern Iraq), during excavation of the Temple of Marduk (Esagila)",
+      "archaeologist": "Hormuzd Rassam (Assyrian-British archaeologist), on behalf of the British Museum",
+      "description": "The Cyrus Cylinder is a clay cylinder inscribed in Akkadian cuneiform, dating to 539-530 BC, containing a declaration by Cyrus the Great, king of Persia, after his conquest of Babylon. The cylinder describes Cyrus's policy of returning displaced peoples to their homelands and restoring their temples — a policy that directly enabled the Jewish return from Babylonian exile. The cylinder's statement that Cyrus 'returned the gods' to their sanctuaries and 'restored their dwelling places' is the extrabiblical parallel to Ezra 1:1-4, where Cyrus decrees that the Jews may return to Jerusalem and rebuild the Temple. While the cylinder does not mention the Jews specifically (it lists other peoples, such as the Babylonians and Sumerians), it shows that Cyrus's policy of repatriation was systematic. The cylinder is often called 'the first charter of human rights' (a claim debated by scholars). It is one of the most important extrabiblical confirmations of a biblical narrative. The cylinder is housed in the British Museum.",
+      "significance": "Extrabiblical confirmation of Cyrus's repatriation policy described in Ezra 1; confirms the biblical portrait of Cyrus as a liberator; demonstrates the historical context of the Jewish return from exile",
+      "related_scriptures": ["Ezra 1:1-4", "Ezra 6:1-5", "2 Chronicles 36:22-23", "Isaiah 44:28; 45:1-13"],
+      "image_prompt": "A baked clay cylinder inscribed with dense cuneiform script, approximately 22.5 cm long, displayed in a museum case, with a reconstructed Persian palace and Babylon's Ishtar Gate in artistic background"
+    },
+    {
+      "id": "tel_dan",
+      "name": "Tel Dan Inscription (House of David Stele)",
+      "discovery_date": "1993-1994",
+      "discovery_location": "Tel Dan, northern Israel (ancient Dan), near the Israel-Syria-Lebanon border",
+      "archaeologist": "Avraham Biran (Hebrew Union College) and his team",
+      "description": "The Tel Dan Inscription is a fragmentary basalt stele (three fragments) inscribed in Aramaic, dating to the 9th century BC (c. 840-800 BC). It was discovered during excavations of the city gate complex at Tel Dan. The inscription was commissioned by an Aramean king (likely Hazael of Damascus, 842-806 BC, or his son Ben-Hadad III) boasting of military victories over Israel and Judah. The critical phrase is 'bytdwd' (byt dwd), meaning 'House of David,' which is the first extrabiblical reference to the Davidic dynasty. This discovery was revolutionary because it provided the first archaeological evidence outside the Bible that King David was a historical figure and that his dynasty continued for generations after his death. The inscription describes a battle in which the Aramean king killed 'Jehoram son of Ahab, king of Israel' and 'Ahaziah son of Jehoram, king of the House of David' — confirming the biblical account of these kings (2 Kings 8-9).",
+      "significance": "First extrabiblical mention of 'House of David,' confirming the historicity of the Davidic dynasty; corroborates biblical accounts of 9th-century conflicts between Israel, Judah, and Aram",
+      "related_scriptures": ["2 Kings 8:28-29", "2 Kings 9:14-27", "1 Kings 11:21"],
+      "image_prompt": "Three fragments of a dark basalt stone stele reassembled, inscribed with ancient Aramaic script, displayed in the Israel Museum, with the phrase 'bytdwd' highlighted, against a backdrop of the Tel Dan nature reserve and ancient Canaanite gate"
+    },
+    {
+      "id": "siloam_inscription",
+      "name": "Siloam Inscription",
+      "discovery_date": "1880",
+      "discovery_location": "Siloam Tunnel (Hezekiah's Tunnel), Jerusalem",
+      "archaeologist": "Jacob Eliahu (a local schoolboy) exploring the tunnel; subsequently excavated by Conrad Schick and others",
+      "description": "The Siloam Inscription is a six-line Hebrew inscription carved into the wall of the Siloam Tunnel (also called Hezekiah's Tunnel) in Jerusalem, dating to c. 701 BC. The tunnel was built by King Hezekiah of Judah in preparation for the Assyrian siege by Sennacherib (2 Kings 20:20; 2 Chronicles 32:2-4, 30). The inscription describes the dramatic moment when two teams of excavators, digging from opposite ends of the 533-meter tunnel carved through solid rock beneath the City of David, met each other. The text reads: 'The quarrying was completed. And this was the manner of the quarrying: the stonecutters struck, each toward his fellow, pick against pick, and the water flowed from the spring to the reservoir, 1,200 cubits.' The tunnel diverted water from the Gihon Spring (outside the city walls) to the Pool of Siloam (inside the city), securing Jerusalem's water supply during the Assyrian invasion. The inscription was surreptitiously cut from the tunnel wall by antiquities dealers in 1890, broken into fragments, but subsequently recovered and restored. It is now in the Istanbul Archaeology Museum.",
+      "significance": "Direct archaeological confirmation of Hezekiah's tunnel described in 2 Kings and 2 Chronicles; demonstrates remarkable ancient engineering (533m tunnel carved through rock with a 30cm alignment error); confirms the biblical account of preparations for the Assyrian siege",
+      "related_scriptures": ["2 Kings 20:20", "2 Chronicles 32:2-4, 30", "Isaiah 22:9-11"],
+      "image_prompt": "An ancient tunnel carved through solid rock, water flowing through a channel, with a six-line Hebrew inscription carved into the stone wall, dim torchlight, showing ancient engineering marks on the ceiling"
+    },
+    {
+      "id": "moabite_stone",
+      "name": "Mesha Stele (Moabite Stone)",
+      "discovery_date": "1868",
+      "discovery_location": "Dhiban, Jordan (ancient Dibon, capital of Moab)",
+      "archaeologist": "F.A. Klein (German missionary); subsequently recovered by Charles Simon Clermont-Ganneau",
+      "description": "The Mesha Stele is a 1.15-meter tall basalt stele inscribed in Moabite (a Canaanite language closely related to Hebrew), dating to c. 840 BC. It was commissioned by Mesha, king of Moab (2 Kings 3:4-27), to commemorate his military victories over the kingdom of Israel after Moab had been subjected to Israelite domination under Omri and Ahab. The inscription states: 'Omri, king of Israel, oppressed Moab for many days... his son succeeded him; he also said, I will oppress Moab... But I saw my desire upon him and his house, and Israel perished forever.' Remarkably, the stele also mentions the 'House of David' (reading 'bytdwd' in line 12, though some scholars dispute this reading), potentially providing a second extrabiblical reference to David's dynasty. When discovered, the stele was intact, but local Bedouin broke it into pieces during a dispute over its sale; most pieces were recovered and reassembled. The stele confirms Mesha's rebellion against Israel recorded in 2 Kings. It also contains the oldest known reference to the Tetragrammaton (YHWH, the name of Israel's God) — line 18 mentions vessels of YHWH taken as plunder from the sanctuary at Nebo.",
+      "significance": "Extrabiblical confirmation of the conflict between Moab and Israel recorded in 2 Kings 3; contains first extrabiblical mention of YHWH; potentially contains second reference to 'House of David'; crucial for reconstructing 9th-century BC Levantine history",
+      "related_scriptures": ["2 Kings 3:4-27", "Numbers 21:21-30", "1 Kings 11:7"],
+      "image_prompt": "A tall, rounded black basalt stele with 34 lines of ancient Moabite script, reassembled from fragments, displayed in the Louvre Museum, with detailed inscription showing battle scenes in relief"
+    },
+    {
+      "id": "pilot_stone",
+      "name": "Pilate Stone (Pontius Pilate Inscription)",
+      "discovery_date": "1961",
+      "discovery_location": "Caesarea Maritima, Israel (the Roman theater)",
+      "archaeologist": "Antonio Frova and the Italian archaeological expedition",
+      "description": "The Pilate Stone is a fragmentary limestone block discovered during excavations of the Roman theater at Caesarea Maritima (the provincial capital of Roman Judea). The inscription, in Latin, reads: '...PONTIUS PILATUS... TIBERIÉUM...' (i.e., 'Pontius Pilate, Prefect of Judea, [dedicated] the Tiberieum to the Emperor Tiberius'). The stone was part of a dedicatory inscription for a building (perhaps a temple, lighthouse, or public structure) named after Emperor Tiberius. The inscription dates to c. AD 26-36, which matches the period of Pilate's governorship mentioned in the Gospels (AD 26-36/37). It confirms Pilate's title as 'Prefect' (praefectus) — not 'Procurator' (a later title used by Tacitus) — clarifying his military rank. The stone is the only archaeological evidence of Pilate's existence outside of literary sources (the Gospels, Josephus, Philo, Tacitus), making it one of the most important New Testament-era discoveries.",
+      "significance": "Only archaeological evidence of Pontius Pilate's existence; confirms his title as Prefect of Judea; corroborates the Gospel accounts of Jesus's trial before Pilate",
+      "related_scriptures": ["Matthew 27:1-26", "Mark 15:1-15", "Luke 23:1-25", "John 18:28-19:22", "1 Timothy 6:13"],
+      "image_prompt": "A limestone block with partial Latin inscription reading 'TIVS PILATVS', displayed in the Israel Museum, against a backdrop of the ruins of Caesarea Maritima's Roman theater and aqueduct"
+    },
+    {
+      "id": "silver_scrolls",
+      "name": "Ketef Hinnom Silver Scrolls (Priestly Blessing)",
+      "discovery_date": "1979",
+      "discovery_location": "Ketef Hinnom (an ancient burial cave), Jerusalem, near the Scottish Church of St. Andrew",
+      "archaeologist": "Gabriel Barkay (Tel Aviv University)",
+      "description": "The Ketef Hinnom Silver Scrolls are two tiny silver amulets (approximately 1 inch long) inscribed in Paleo-Hebrew script, discovered in a burial cave dating to the late 7th century BC (c. 600 BC). When unrolled, they revealed the oldest known citation of any biblical text — the Priestly Blessing (Numbers 6:24-26): 'The Lord bless you and keep you; the Lord make his face shine upon you and be gracious to you; the Lord lift up his countenance upon you and give you peace.' The amulets were worn as protective talismans. Their discoverer Gabriel Barkay spent three years carefully unrolling the fragile, corroded silver. The discovery pushed back the date of the earliest biblical manuscript by over 400 years (the previous oldest was the 4th-century BC Greek papyrus fragments). The scrolls demonstrate that the Priestly Blessing was already in use as a sacred formula in the First Temple period, confirming the antiquity of the biblical text.",
+      "significance": "Oldest surviving fragment of any biblical text (600 BC); confirms the Priestly Blessing (Numbers 6:24-26) was in use during the First Temple period; demonstrates the protective/healing use of scripture in ancient Judah",
+      "related_scriptures": ["Numbers 6:24-26"],
+      "image_prompt": "Two tiny silver scroll amulets, one partially unrolled showing ancient Hebrew script, against a black velvet background, with microscopic photographs of the inscription showing the Tetragrammaton YHWH"
+    },
+    {
+      "id": "lmlk_handles",
+      "name": "LMLK Jar Handles (Hezekiah's Seals)",
+      "discovery_date": "1868-1970s (numerous excavations)",
+      "discovery_location": "Over 2,000 handles found at 40+ sites across Judah, especially Jerusalem (City of David), Lachish, Tel Beit Mirsim",
+      "archaeologist": "Multiple (Charles Warren, William F. Albright, Yohanan Aharoni, Gabriel Barkay, and others)",
+      "description": "LMLK (lamed-mem-lamed-kaf) jar handles are storage jar handles stamped with a royal seal reading 'lmlk' (meaning 'belonging to the king') and the name of one of four cities (Hebron, Ziph, Socoh, or MMST — an unidentified city). These handles date to the reign of King Hezekiah (c. 701 BC) and were part of his preparations for the Assyrian siege by Sennacherib — massive administrative reorganization to collect and distribute supplies, especially to fortified cities (2 Chronicles 32:28-29). Over 2,000 handles have been found, many at Lachish (the second most important city after Jerusalem, besieged by Sennacherib). The handles provide extraordinary evidence of Judah's administrative system, the extent of Hezekiah's preparations, and the economic organization of the kingdom. The iconography includes a four-winged scarab beetle (symbolizing the sun and resurrection) or a two-winged sun disk.",
+      "significance": "Archaeological evidence of Hezekiah's administrative preparations for Sennacherib's siege (2 Kings 20, 2 Chronicles 32); confirms biblical portrait of Hezekiah as an administrative reformer; demonstrates Judah's state organization in the 8th century BC",
+      "related_scriptures": ["2 Chronicles 32:27-30", "2 Kings 20:13", "Isaiah 22:15-25"],
+      "image_prompt": "Clay jar handles stamped with ancient Hebrew seal impressions showing a winged scarab or sun disk, arranged on a museum display board, with excavation photos of the Lachish siege ramp in the background"
+    },
+    {
+      "id": "lachish_letters",
+      "name": "Lachish Ostraca (Lachish Letters)",
+      "discovery_date": "1932-1938",
+      "discovery_location": "Tel Lachish, Israel (ancient Lachish), guardroom of the city gate",
+      "archaeologist": "James Leslie Starkey (Wellcome-Marston Expedition); Starkey was murdered during the excavation by Arab militants (1938)",
+      "description": "The Lachish Ostraca are 21 pottery sherds (ostraca) inscribed in Hebrew cursive script, dating to the final years before the Babylonian destruction of Judah (c. 589-587 BC). They are letters from military officers stationed at outposts to Yaosh, the commander at Lachish, the most important Judean fortress after Jerusalem. The ostraca provide a direct window into the desperate final days of the kingdom of Judah as Nebuchadnezzar's Babylonian army advanced. Ostracon 3 mentions the prophet Jeremiah: 'The commander of the army, Coniah son of Elnathan, has gone down to Egypt... and the letter of the prophet [Jeremiah?]...' Ostracon 4 contains the famous line: 'We are watching for the signals of Lachish, according to all the signs which my lord gave, for we cannot see Azekah' — a poignant statement that Azekah's signal fire had gone out, meaning it had fallen to the Babylonians. This aligns with Jeremiah 34:7, which mentions that 'the army of the king of Babylon was fighting against Jerusalem and against the remaining cities of Judah — Lachish and Azekah.'",
+      "significance": "Firsthand contemporary accounts of the Babylonian invasion of Judah (586 BC); confirms the biblical account of the final days of the kingdom of Judah (Jeremiah 34:7); provides evidence of literacy in 6th-century BC Judah (the letters show high literacy among military officers)",
+      "related_scriptures": ["Jeremiah 34:7", "Jeremiah 37-38", "2 Kings 25", "Jeremiah 26:20-23"],
+      "image_prompt": "Ancient pottery sherds with cursive Hebrew ink inscriptions arranged on a museum table, with aerial reconstruction of Tel Lachish showing the city gate, siege ramp, and administrative buildings"
+    },
+    {
+      "id": "pool_siloam",
+      "name": "Pool of Siloam Excavation",
+      "discovery_date": "2004",
+      "discovery_location": "Jerusalem, Kidron Valley (southern end of the City of David), near the Silwan neighborhood",
+      "archaeologist": "Ronny Reich and Eli Shukron (Israel Antiquities Authority), discovered during road repair work",
+      "description": "The Pool of Siloam is a large rock-cut pool (approximately 225 feet / 68 meters wide) discovered during emergency excavations triggered by a sewer pipe repair in the Silwan neighborhood. The pool is a trapezoidal structure with three tiers of stone steps on all sides, allowing bathers to sit at various water levels. It dates to the Second Temple period (1st century BC - 1st century AD). This is the pool mentioned in John 9 as the place where Jesus healed a man born blind, telling him, 'Go, wash in the Pool of Siloam' (John 9:7). The pool was fed by Hezekiah's Tunnel, which brought water from the Gihon Spring. The discovery confirmed that the pool described in the New Testament was a monumental public pool, far larger than the small Byzantine-era pool (the 'Pool of Siloam' known to pilgrims for centuries). The pool was destroyed in AD 70 during the Roman siege of Jerusalem. The discovery definitively identified the location where Jesus performed one of His most famous miracles.",
+      "significance": "Confirmed the location of the Pool of Siloam from John 9; demonstrates the monumental public works in Jerusalem during Jesus's time; provides archaeological context for Jesus's healing miracles",
+      "related_scriptures": ["John 9:1-41", "Nehemiah 3:15", "Luke 13:4", "Isaiah 8:6"],
+      "image_prompt": "A large stepped stone pool excavated in Jerusalem, with stone steps descending into water on multiple sides, surrounded by first-century Jerusalem architecture, with the Kidron Valley and Temple Mount in the distance"
+    },
+    {
+      "id": "ossuary_caiaphas",
+      "name": "Caiaphas Ossuary",
+      "discovery_date": "1990",
+      "discovery_location": "Jerusalem, Peace Forest (north of the Jerusalem Biblical Zoo)",
+      "archaeologist": "Zvi Greenhut (Israel Antiquities Authority), discovered during road construction",
+      "description": "The Caiaphas Ossuary is an ornate limestone bone box (ossuary) discovered in a family burial cave in Jerusalem, dating to the 1st century AD. The ossuary is decorated with two circles flanked by incised rosettes and inscribed with the name 'Joseph son of Caiaphas' on one side and simply 'Caiaphas' on the other. The cave contained ossuaries of multiple family members. One ossuary contained the bones of six individuals, including a 60-year-old man — likely Joseph Caiaphas, the High Priest of Jerusalem from AD 18-36 who presided over the trial of Jesus (Matthew 26:57-68; John 11:49-53; 18:12-28). The ossuary was decorated with unusual ornate designs, suggesting a wealthy and prominent family. The name 'Caiaphas' is a nickname or family name, possibly meaning 'the rock' (from Aramaic keyfa) or 'the seat of honor.' Josephus (Antiquities 18.4.3) confirms that Caiaphas was appointed High Priest by the Roman prefect Valerius Gratus and was removed by Pilate in AD 36. The ossuary is the first archaeological evidence of a New Testament figure.",
+      "significance": "First archaeological evidence of any New Testament figure (Caiaphas the High Priest); confirms the historicity of the Gospel accounts of Jesus's trial before the Sanhedrin; provides material evidence of the priestly aristocracy in 1st-century Jerusalem",
+      "related_scriptures": ["Matthew 26:57-68", "John 11:49-53", "John 18:12-28", "Acts 4:5-6"],
+      "image_prompt": "An ornate limestone ossuary with carved rosette decorations and Hebrew/Aramaic inscription reading 'Yehosef bar Qayafa,' displayed in the Israel Museum, with first-century Jerusalem burial cave context"
+    },
+    {
+      "id": "gallio_inscription",
+      "name": "Gallio Inscription (Delphi Inscription)",
+      "discovery_date": "1905 (published 1909)",
+      "discovery_location": "Delphi, Greece (the Temple of Apollo precinct), on a stone fragment from the wall of the Roman forum",
+      "archaeologist": "French School at Athens (École française d'Athènes)",
+      "description": "The Gallio Inscription is a fragmentary Greek inscription from Delphi, dating to AD 51-52, containing a letter from Claudius Caesar to the city of Delphi. The inscription mentions 'Lucius Junius Gallio, my friend and proconsul of Achaia.' This Gallio is the same person mentioned in Acts 18:12-17 — the proconsul of Achaia before whom the apostle Paul was brought by Jewish opponents in Corinth. The inscription is crucial for New Testament chronology because it provides an absolute date for Gallio's proconsulship: AD 51-52. Since Paul's appearance before Gallio occurred during his 18-month stay in Corinth (Acts 18:11), this dates Paul's visit to Corinth and his second missionary journey to approximately AD 50-52. The inscription thus provides a fixed chronological anchor for Paul's ministry. Gallio was also the brother of the philosopher Seneca the Younger (both were sons of Seneca the Elder). He later committed suicide under Nero.",
+      "significance": "Provides the fixed chronological anchor for Paul's ministry (AD 50-52); confirms Luke's historical accuracy in Acts regarding Roman officials and dates; allows reconstruction of Paul's missionary chronology",
+      "related_scriptures": ["Acts 18:12-17"],
+      "image_prompt": "A fragmentary Greek inscription on a stone monument at Delphi, Greece, with the name 'Gallio' visible, set against the ruined Temple of Apollo and the Corinthian Gulf in the background"
+    },
+    {
+      "id": "erastus_inscription",
+      "name": "Erastus Inscription",
+      "discovery_date": "1929",
+      "discovery_location": "Corinth, Greece (theater of Corinth, near the Roman forum)",
+      "archaeologist": "American School of Classical Studies at Athens",
+      "description": "The Erastus Inscription is a Latin inscription on a limestone pavement block from Corinth, dating to the mid-1st century AD (c. AD 50). It reads: 'ERASTUS PRO AEDILITATE SUA PECUNIA STRAVIT' — 'Erastus, in return for his aedileship, laid this pavement at his own expense.' The name Erastus appears in the New Testament: Paul sends greetings from 'Erastus, the city treasurer [oikonomos tes poleos] of Corinth' (Romans 16:23). An aedile was a Roman magistrate responsible for public works, functionally equivalent to the Greek title 'oikonomos tes poleos' (city treasurer/manager). The inscription confirms that a man named Erastus held a high-ranking municipal office in Corinth at precisely the time Paul was writing Romans (c. AD 57). The inscription was found near the theater of Corinth, where Erastus had paid for a paved area (likely a plaza or sidewalk).",
+      "significance": "Confirms the title and existence of Erastus, the city treasurer mentioned in Romans 16:23; demonstrates the social composition of the early church (including wealthy municipal officials); confirms Luke's and Paul's accuracy in naming specific officials",
+      "related_scriptures": ["Romans 16:23", "2 Timothy 4:20", "Acts 19:22"],
+      "image_prompt": "A limestone pavement block with a Latin inscription reading 'ERASTVS' embedded in an excavated Roman plaza, with the ruins of the Corinthian forum, Temple of Apollo, and Acrocorinth in the background"
+    },
+    {
+      "id": "herod_family_tombs",
+      "name": "Herodium and Herodian Tombs (Herod the Great's Graves)",
+      "discovery_date": "2007 (Herod's tomb at Herodium)",
+      "discovery_location": "Herodium, Judean Desert (12 km south of Jerusalem)",
+      "archaeologist": "Ehud Netzer (Hebrew University), who spent 35 years searching for Herod's tomb before finding it",
+      "description": "Herod the Great's tomb and mausoleum were discovered at Herodium, the massive palace-fortress built by Herod as his burial monument (c. 23-15 BC). The discovery was made by archaeologist Ehud Netzer, who had dedicated his career to finding Herod's tomb. The tomb consisted of an elaborate circular structure with a conical roof (a tholos), similar to the Mausoleum of Augustus in Rome. The sarcophagus was made of red limestone, decorated with carved rosettes, but was broken into pieces (likely during the First Jewish Revolt, AD 66-73). The discovery confirmed Josephus's description of Herod's burial procession (Antiquities 17.8.3; Jewish War 1.33.9). Herodium also yielded the 'Herodian theater' with elaborate royal box, frescoes, and a private viewing chamber. Together with the Masada excavations, the Herodium discoveries provide the archaeological context for the Herodian period — the world of Jesus's birth, the Massacre of the Innocents (Matthew 2), and the political landscape of First Century Judea.",
+      "significance": "Confirmed Herod the Great's burial site at Herodium as described by Josephus; provides archaeological context for the Herodian period of Jesus's infancy and childhood (Matthew 2); illuminates the monumental building projects and political power of Herod in 1st-century Judea",
+      "related_scriptures": ["Matthew 2:1-23 (Herod and the Magi)", "Luke 1:5"],
+      "image_prompt": "The cone-shaped hill of Herodium rising from the Judean desert, with archaeological excavations revealing a circular mausoleum structure, a broken red limestone sarcophagus, and panoramic view toward Jerusalem"
+    },
+    {
+      "id": "nazareth_inscription",
+      "name": "Nazareth Inscription (Resurrection Decree)",
+      "discovery_date": "1878 (origin unknown; purchased in Nazareth)",
+      "discovery_location": "Purchased in Nazareth by the German collector Wilhelm Froehner; reported to have been found near Nazareth",
+      "archaeologist": "Wilhelm Froehner (collector); now in the Bibliothèque nationale de France, Paris",
+      "description": "The Nazareth Inscription is a marble tablet measuring 24 x 15 inches (60 x 38 cm), inscribed in Greek, containing an imperial edict (purportedly from Caesar Augustus, possibly Claudius — dating controversy) threatening capital punishment for anyone who disturbs tombs or removes bodies from graves. The inscription reads: 'Ordinance of Caesar: It is my pleasure that graves and tombs remain undisturbed in perpetuity... Anyone who has violated a sepulcher or tomb... I will that that person be sentenced to capital punishment on the charge of tomb-robbery.' The inscription is fascinating for its potential connection to the resurrection of Jesus. If the edict dates to the reign of Claudius (AD 41-54) or Tiberius (AD 14-37), it may have been issued in response to Christian claims that Jesus's tomb was empty — an attempt by Roman authorities to prevent the spread of the resurrection message. Scholars debate whether this is a direct response to Christianity or a general anti-tomb-robbery decree. The marble was reportedly found near Nazareth, the hometown of Jesus.",
+      "significance": "Possible administrative response to the Christian proclamation of the empty tomb; illustrates Roman concern about tomb violations; provides context for the tomb-robbery accusations against the apostles (Matthew 28:11-15)",
+      "related_scriptures": ["Matthew 28:11-15 (the guards' report)", "Mark 16:1-8", "Luke 24:1-12", "John 20:1-10"],
+      "image_prompt": "A white marble tablet with Greek inscription, displayed in the Bibliothèque nationale de France, with text about tomb violation penalties, against a stylized background of a first-century tomb with a rolled-away stone"
+    },
+    {
+      "id": "babylonian_chronicles",
+      "name": "Babylonian Chronicles (ABC 5 / Nebuchadnezzar's Conquest of Jerusalem)",
+      "discovery_date": "1896 (published 1956 in scholarly form)",
+      "discovery_location": "Babylon (modern Iraq); tablets now in the British Museum",
+      "archaeologist": "Discovered in the 19th century excavations of Babylon; published by Donald J. Wiseman (1956)",
+      "description": "The Babylonian Chronicles are a series of cuneiform tablets recording the major events of Babylonian history, year by year. The most relevant for biblical studies is the 'Jerusalem Chronicle' (ABC 5 / BM 21946), which covers the years 605-594 BC and includes the capture of Jerusalem by Nebuchadnezzar II in 597 BC. The tablet states: 'In the seventh year, the month of Kislev, the king of Akkad [Nebuchadnezzar] mustered his army... He besieged the city of Judah and on the second day of the month of Adar he captured the city. He seized [Jehoiachin] its king. He appointed there a king of his own choice. He received heavy tribute...' This confirms the biblical account in 2 Kings 24:10-17, which records that Nebuchadnezzar captured Jerusalem (597 BC), took King Jehoiachin captive to Babylon, and installed Zedekiah as his puppet king. The chronicles independently verify the deportation of 597 BC and provide a precise date that aligns with biblical chronology.",
+      "significance": "Extrabiblical confirmation of the Babylonian capture of Jerusalem in 597 BC; confirms Nebuchadnezzar's role and Jehoiachin's captivity; provides precise dating that anchors biblical chronology in ancient Near Eastern history",
+      "related_scriptures": ["2 Kings 24:10-17", "2 Chronicles 36:9-10", "Jeremiah 22:24-30", "Jeremiah 24:1"],
+      "image_prompt": "A clay cuneiform tablet with Akkadian script showing the Babylonian Chronicle, displayed in the British Museum, with a timeline diagram showing the 597 BC siege of Jerusalem and the cuneiform passage about Jehoiachin's capture"
+    },
+    {
+      "id": "sennacherib_prism",
+      "name": "Sennacherib's Prism (Taylor Prism / Oriental Institute Prism)",
+      "discovery_date": "1830 (Taylor Prism); 1852 (Oriental Institute Prism)",
+      "discovery_location": "Nineveh (modern Kuyunjik, Iraq), Palace of Sennacherib",
+      "archaeologist": "Colonel R. Taylor (British consul, discovered the Taylor Prism); Austen Henry Layard",
+      "description": "Sennacherib's Prism is a hexagonal clay prism inscribed in Akkadian cuneiform, dating to 689 BC, containing the annals of Sennacherib, king of Assyria (705-681 BC). The prism describes Sennacherib's third military campaign (701 BC), which targeted the kingdom of Judah under King Hezekiah. The inscription states: 'As for Hezekiah the Judean, who did not submit to my yoke, I laid siege to 46 of his fortified cities and countless small towns... I drove out 200,150 people... I besieged Jerusalem and made Hezekiah a prisoner in Jerusalem, his royal residence, like a bird in a cage.' Crucially, the prism does NOT claim that Sennacherib captured Jerusalem — a striking omission, given that the Assyrians usually boasted of every conquest. This silence confirms the biblical account (2 Kings 19:35-36; Isaiah 37:36-37) that the Assyrian army was miraculously destroyed by the 'angel of the Lord' and did not take Jerusalem. Sennacherib also records that Hezekiah paid heavy tribute (2 Kings 18:14-16) and sent valuable gifts to Nineveh. The prism contains one of the earliest references to the land 'Judah' (Yaudaya) in cuneiform.",
+      "significance": "Confirms Sennacherib's invasion of Judah (701 BC) from the Assyrian perspective; the absence of a claim to capture Jerusalem corroborates the biblical miracle narrative; provides Assyrian account of Hezekiah's tribute and the siege of Jerusalem",
+      "related_scriptures": ["2 Kings 18:13-19:37", "2 Chronicles 32:1-23", "Isaiah 36:1-37:38"],
+      "image_prompt": "A hexagonal clay prism inscribed in cuneiform script, displayed in the Oriental Institute Museum, Chicago, with a translation showing the account of Sennacherib's siege of Jerusalem, with Assyrian relief carvings in the background"
+    }
+  ]
+}

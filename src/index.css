@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #2C2C2C;
+  background-color: #FDFBF7;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark :root {
+  color: #E0E0E0;
+  background-color: #0A1128;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+.parchment-bg {
+  background-color: #FDFBF7;
+}
+
+.bible-texture {
+  background-image: url('/assets/parchment_texture_light.png');
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+.dark .bible-texture {
+  background-image: url('/assets/papyrus_texture_dark.png');
+}
+
+.parchment-secondary-bg {
+  background-color: #F4EFE6;
+}
+
+.midnight-bg {
+  background-color: #0A1128;
+}
+
+.midnight-secondary-bg {
+  background-color: #001F3F;
+}
+
+.manuscript-border {
+  border: 40px solid transparent;
+  border-image-source: url('/assets/manuscript_border.png');
+  border-image-slice: 100;
+  border-image-repeat: stretch;
+}
+
+/* Custom scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 10px;
+  opacity: 0.5;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #FFD700;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scripture-container {
+  scrollbar-gutter: stable;
+}
+
+@layer utilities {
+  .text-shadow-gold {
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+  }
+}

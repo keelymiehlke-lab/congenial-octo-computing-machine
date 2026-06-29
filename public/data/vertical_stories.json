@@ -1,0 +1,499 @@
+{
+  "schema_version": "1.0",
+  "description": "Slide-by-slide storylines and visual prompts for the Vertical Media Stories format. Each story is a high-octane biblical action movie blockbuster, designed with dramatic suspense, kinetic pacing, and Hollywood IMAX-grade CGI visual prompts.",
+  "version": 1,
+  "stories": [
+    {
+      "id": "vs_creation",
+      "title": "COSMIC GENESIS: WAR OF LIGHT & DARKNESS",
+      "biblical_ref": "Genesis 1:1-31",
+      "total_slides": 6,
+      "theme": "Cosmic Genesis / Explosive Creation",
+      "slide_duration_seconds": 7,
+      "slides": [
+        {
+          "slide_number": 1,
+          "content": {
+            "title": "PROLOGUE: THE ABYSS OF VOID",
+            "text": "Before time... before matter... there was only the dark. A terrifying, formless expanse of primordial deep, swirling with chaotic potential. But hovering over the churning vortex of the waters... was an Infinite Sovereign Power.",
+            "scripture": "Genesis 1:1-2",
+            "atmosphere": "mysterious, deep, titanic cosmic suspense",
+            "visual_prompt": "An immense, churning cosmic abyss of pitch black and deep violet mists, swirling water vortexes on a planetary scale, a silent, heavy gravitational pressure before the dawn of creation, cinematic wide angle, photorealistic, IMAX, 8K, octane render",
+            "color_palette": "#000000, #0c001a, #1f0d3d",
+            "typography": "Serif, metallic silver, massive tracking, elegant glow"
+          }
+        },
+        {
+          "slide_number": 2,
+          "content": {
+            "title": "THE FIRST IGNITION: LIGHT SHATTERS NIGHT",
+            "text": "THE COMMAND GOES FORTH! 'Let there be light!' ... Boom! A blinding, nuclear-grade shockwave of pure celestial radiance explodes from the center of the void, shattering the ancient dark with a million golden laser-beams of divine majesty!",
+            "scripture": "Genesis 1:3-4",
+            "atmosphere": "explosive, shock-and-awe, glorious light combustion",
+            "visual_prompt": "An apocalyptic explosion of brilliant white and hyper-neon gold light bursting from a central singularity, shockwaves of raw divine energy rippling across cosmic dust clouds, extreme luminosity, cinematic action trailer still, Hollywood VFX",
+            "color_palette": "#FFFFFF, #FFD700, #FFA500, #000000",
+            "typography": "Serif bold, blazing golden text with intense light-flare animation"
+          }
+        },
+        {
+          "slide_number": 3,
+          "content": {
+            "title": "THE GREAT SPLIT: SEPARATING THE DEEP",
+            "text": "THE TECTONIC SHIFT OF THE COSMOS. A divine decree splits the primordial waters. In a violent, roaring display of power, the oceans are torn apart, and a majestic, soaring sky-canopy is driven between the upper and lower deeps!",
+            "scripture": "Genesis 1:6-8",
+            "atmosphere": "roaring, cataclysmic, massive scale divisions",
+            "visual_prompt": "A planetary-scale separation: massive walls of deep-teal ocean water parting horizontally, cloud systems and cosmic vapor swirling at hurricane speeds, a majestic celestial sky dome emerging as a bright, clearing atmospheric layer",
+            "color_palette": "#005a70, #008fa8, #8ee1f0, #ffffff",
+            "typography": "Sans-serif bold, electric blue text, sharp cut animation"
+          }
+        },
+        {
+          "slide_number": 4,
+          "content": {
+            "title": "TECTONIC BURST: CONTINENTS EMERGE",
+            "text": "MOUNTAINS THRUST UPWARD! Land tears through the ocean crust! With a deafening continental roar, massive stone plates grind, rising to claim the horizon. Pristine coastlines break, mountains touch the skies, and the Earth is born!",
+            "scripture": "Genesis 1:9-10",
+            "atmosphere": "violent, solidifying, jaw-dropping geographic power",
+            "visual_prompt": "Massive continental landmasses and jagged obsidian mountains erupting upward from foaming, crashing seas, huge waterfalls pouring off rising stone plates, dramatic golden-hour sunlight cutting through mountain peaks, hyper-realistic, extreme detail",
+            "color_palette": "#1e0c00, #4a2306, #00ced1, #ffffff",
+            "typography": "Serif heavy, textured rock-carved letters with physical drop-shadow"
+          }
+        },
+        {
+          "slide_number": 5,
+          "content": {
+            "title": "THE VITAL EXPLOSION: GREEN SHOCKWAVE",
+            "text": "THE LAND BURSTS TO LIFE! An unstoppable shockwave of green energy sweeps across the barren earth. In milliseconds, colossal forests shoot from the soil, dense jungles expand, and fruit-bearing trees explode in a hyper-speed rush of biological power!",
+            "scripture": "Genesis 1:11-12",
+            "atmosphere": "kinetic, organic surge, vibrant botanical genesis",
+            "visual_prompt": "A rapid-growth green explosion: ancient massive redwoods and thick tropical vines bursting from the ground in hyper-speed time-lapse, vibrant exotic flowers blooming instantly like colorful fireworks, emerald-green hillsides rolling under golden sun",
+            "color_palette": "#043d0f, #0bb830, #ff007c, #ffd700",
+            "typography": "Serif, neon forest-green text with organic leaf-growth animation"
+          }
+        },
+        {
+          "slide_number": 6,
+          "content": {
+            "title": "EPILOGUE: REIGN OF THE TRIUMPHANT REST",
+            "text": "THE WORLD IS BUILT. Complete, majestic, and flawless. The Sovereign Champion gazes upon His masterpiece: 'It is very good.' He plants His standard, and enters His glorious, triumphantly peaceful rest. The battle for creation is won.",
+            "scripture": "Genesis 1:31; 2:2",
+            "atmosphere": "triumphant, colossal peace, sovereign crowning glory",
+            "visual_prompt": "A breathtaking cinematic panorama of the entire completed planet Earth glowing under a massive, radiant golden sunset, crystal oceans reflecting sky-fire, pristine mountain ranges and endless green plains, a feeling of supreme royal peace",
+            "color_palette": "#ff4500, #ff8c00, #ffd700, #000030",
+            "typography": "Serif elegant, gold leaf text, slow faded cinematic burn-in"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vs_noah",
+      "title": "APOCALYPSE: FLOOD OF JUDGMENT",
+      "biblical_ref": "Genesis 6-9",
+      "total_slides": 6,
+      "theme": "Cataclysmic Apocalypse / Noah's Final Mission",
+      "slide_duration_seconds": 7,
+      "slides": [
+        {
+          "slide_number": 1,
+          "content": {
+            "title": "PROLOGUE: THE DYSTOPIAN REIGN",
+            "text": "The world has fallen into absolute anarchy. Colossal iron-age citadels burn. Warlords conquer, greed rules, and violence stains the dirt. Divine patience has reached its limit. A catastrophic cosmic clean-up is declared.",
+            "scripture": "Genesis 6:5-6",
+            "atmosphere": "dystopian, dark, world-on-fire tension",
+            "visual_prompt": "A burning ancient mega-city in ruins, smoke rising from stone fortifications, fires reflecting on dark rivers, jagged obsidian mountains, sky thick with ash and blood-red storm clouds, dark epic cinematic concept art",
+            "color_palette": "#260101, #590202, #0d0d0d",
+            "typography": "Sans-serif stark, heavy block red letters with cracked metal texture"
+          }
+        },
+        {
+          "slide_number": 2,
+          "content": {
+            "title": "THE BEHEMOTH BUILD: DREADNOUGHT OF FAITH",
+            "text": "ONE MAN STANDS ALONE. Noah, a resolute commander of righteousness, receives the blueprint for survival. On dry desert sands, an absolute megastructure rises—a triple-decked, steel-wood armored dreadnought designed to survive a planetary collision!",
+            "scripture": "Genesis 6:14, 17",
+            "atmosphere": "monumental construction, impossible scale, faith under siege",
+            "visual_prompt": "A colossal wooden dreadnought vessel under construction in a vast desert valley, towering wood scaffolds swarming with thousands of workers, giant logs being lifted, black pitch coating the Hull, scale of the Ark dwarfing the valley",
+            "color_palette": "#3a1d04, #733c0d, #2d302e",
+            "typography": "Serif bold, weathered wood texture, strong drop-shadow"
+          }
+        },
+        {
+          "slide_number": 3,
+          "content": {
+            "title": "THE STAMPEDE: JUGGERNAUTS ASSEMBLE",
+            "text": "THE MASSIVE EMBARKATION. In a thundering procession, thousands of beasts—lions, bears, elephants, birds—charge in an orderly, hypnotic stampede out of the forests, moving toward the open iron ramp of the Ark. The bay doors slam shut. Sealed by the Hand of God.",
+            "scripture": "Genesis 7:5, 16",
+            "atmosphere": "thundering, orderly stampede, ultimate secure lock-down",
+            "visual_prompt": "A massive stampede of animals (lions, elephants, tigers, birds) charging with majestic intensity toward the colossal open hangar of the Ark, lightning cracking on the horizon, Noah guiding the entry from a high steel gantry",
+            "color_palette": "#544602, #b59b10, #141f17",
+            "typography": "Serif heavy, brass-gold metallic, intense tracking"
+          }
+        },
+        {
+          "slide_number": 4,
+          "content": {
+            "title": "TECTONIC EXPLOSION: THE ABYSS BURSTS",
+            "text": "PLANETARY FISSION! The crust of the earth ruptures. Fountains of the deep explode like volcanic geysers, blasting columns of water miles into the atmosphere. The sky tears open as a torrential, kinetic tempest falls to drown the empire of men!",
+            "scripture": "Genesis 7:11-12",
+            "atmosphere": "apocalyptic cataclysm, violent hydro-combustion",
+            "visual_prompt": "The earth splitting open in massive ocean geysers, colossal columns of water shooting into a boiling black sky, blinding lightning strikes lighting up the dark, catastrophic tsunamis charging over mountains, global disaster scale",
+            "color_palette": "#020f2e, #0c244c, #597ba3",
+            "typography": "Sans-serif bold, thunderbolt font with high glow"
+          }
+        },
+        {
+          "slide_number": 5,
+          "content": {
+            "title": "SURVIVAL DEPLOYMENT: THE SIGNAL OF GROUND",
+            "text": "DEATH REIGNS OUTSIDE... LIFE COVERS THE WAVES. Floating on a limitless ocean covering the tallest mountains, the Ark stands as the solitary fortress of hope. Noah releases his airborne scout—a white-hot dove. It returns bearing a green olive leaf. GROUND REACHED!",
+            "scripture": "Genesis 8:10-11",
+            "atmosphere": "relief, survival mission success, quiet aftermath",
+            "visual_prompt": "A pure white dove flying back across a calm, grey water-covered planet toward a window of the floating Ark, the sky starting to clear with a soft white glow, the dove holding a bright green leaf, cinematic close-up",
+            "color_palette": "#ffffff, #9eb0c4, #125e1a",
+            "typography": "Serif elegant, silver-blue text, soft floating effect"
+          }
+        },
+        {
+          "slide_number": 6,
+          "content": {
+            "title": "THE COVENANT SHOCKWAVE: RAINBOW OF FIRE",
+            "text": "A BRAND NEW WORLD. The doors blast open, and life re-populates the earth. The sky ignites with a blinding, neon-glowing prismatic rainbow—a divine shockwave of unbreakable promise. The world is washed clean. The next chapter of humanity begins!",
+            "scripture": "Genesis 9:13-15",
+            "atmosphere": "breathtaking rebirth, prismatic glory, triumphal peace",
+            "visual_prompt": "The colossal Ark resting on a mountain peak, and a blindingly vibrant, neon-prismatic rainbow slicing across a brilliant blue-and-gold sky, animals running free down green mountains, Noah's family standing in awe under the light",
+            "color_palette": "#ff0000, #00ff00, #0000ff, #ffd700, #ffffff",
+            "typography": "Serif gold, blazing rainbow metallic texture, majestic epic animation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vs_david_goliath",
+      "title": "CLASH OF CHAMPIONS: GIANT SLAYER",
+      "biblical_ref": "1 Samuel 17",
+      "total_slides": 6,
+      "theme": "Epic Battlefield Duel / Underdog Victory",
+      "slide_duration_seconds": 7,
+      "slides": [
+        {
+          "slide_number": 1,
+          "content": {
+            "title": "PROLOGUE: THE BATTLEFIELD STANOFF",
+            "text": "THE FRONT LINES. The Valley of Elah is a boiling pressure-cooker. Two massive armies line opposite cliff sides. Red banners fly, shields clash, and war drums beat. But nobody dares cross the gorge. An iron deadlock... waiting for a spark.",
+            "scripture": "1 Samuel 17:1-3",
+            "atmosphere": "intense military standoff, battlefield anticipation",
+            "visual_prompt": "Two massive ancient armies facing each other on opposite hills of a dry, rocky desert valley, tens of thousands of soldiers with spears and bronze shields, banners waving, war dust blowing, morning mist, epic scale cinematic wide",
+            "color_palette": "#422812, #6e4424, #1d3616",
+            "typography": "Sans-serif bold, military steel font, heavy"
+          }
+        },
+        {
+          "slide_number": 2,
+          "content": {
+            "title": "THE JUGGERNAUT: BLACK IRON DEFIANCE",
+            "text": "OUT STEPS THE MONSTER. Goliath of Gath. A colossal, 9-foot titan clad in heavy black iron and gleaming bronze mail. He drags a massive greatsword that splits the desert dirt. His voice booms across the canyon like artillery, shattering shields and hearts!",
+            "scripture": "1 Samuel 17:4-5, 8-10",
+            "atmosphere": "terrifying dread, supreme imposing power",
+            "visual_prompt": "A colossal, muscular 9-foot warrior clad in heavy weathered bronze and iron scale armor, a massive spear on his back, holding a terrifying shield, his shadow falling across the Valley of Elah, low angle shot looking up at a titan",
+            "color_palette": "#1f1d1c, #4a3e30, #b5832a",
+            "typography": "Sans-serif ultra-heavy, dark charcoal block letters with golden borders"
+          }
+        },
+        {
+          "slide_number": 3,
+          "content": {
+            "title": "THE SHEPHERD: SPEED AND RESOLVE",
+            "text": "ENTER THE CHAMPION. No armor. No sword. Just a lean, lightning-fast shepherd boy with an unbreakable spirit of faith. Rejecting Saul's heavy armor, David steps into the valley holding only a simple leather sling and five smooth river stones.",
+            "scripture": "1 Samuel 17:26, 37, 40",
+            "atmosphere": "courageous, humble, electric speed contrast",
+            "visual_prompt": "A lean, muscular teenage shepherd boy with a determined face, wearing a simple leather tunic, holding a woven sling, standing at the bottom of the valley, a single beam of divine light shining down on him, contrast of scale",
+            "color_palette": "#704825, #b89c7c, #ffffff",
+            "typography": "Serif bold, warm copper text, sharp entry"
+          }
+        },
+        {
+          "slide_number": 4,
+          "content": {
+            "title": "THE CHARGE: SPRINTING INTO THE FRAY",
+            "text": "THE CONFRONTATION. Goliath laughs, charging like an armored locomotive, earth shaking with every stride! David doesn't flinch. He runs directly toward the giant at full speed, swinging his sling over his head in a blur of kinetic force!",
+            "scripture": "1 Samuel 17:45, 47, 48",
+            "atmosphere": "high-octane action, kinetic battle charge",
+            "visual_prompt": "Goliath charging furiously with his massive sword raised, dust kicking up around him, and David running directly toward him at full speed in a dramatic face-to-face clash, cinematic action shot, high-speed motion blur",
+            "color_palette": "#c22315, #121010, #bf963b",
+            "typography": "Sans-serif italic bold, bright crimson text with speed trails"
+          }
+        },
+        {
+          "slide_number": 5,
+          "content": {
+            "title": "BULLET-TIME: THE CRITICAL STRIKE",
+            "text": "THE MOMENT OF IMPACT. David releases! The smooth stone flies like a sniper bullet through the dusty air. Slow motion: it bypasses Goliath's heavy guard, striking the exposed forehead armor, cracking the bone with an explosive shockwave!",
+            "scripture": "1 Samuel 17:49",
+            "atmosphere": "bullet-time, high-impact climax, shockwave",
+            "visual_prompt": "A smooth river stone flying in extreme slow-motion (bullet-time) through the air, just inches from impact on Goliath's forehead, Goliath's eyes wide with sudden shock, air ripples radiating from the flying stone",
+            "color_palette": "#ffffff, #9e8e6b, #1f1f1e",
+            "typography": "Sans-serif bold, blazing white text, explosive expansion animation"
+          }
+        },
+        {
+          "slide_number": 6,
+          "content": {
+            "title": "THE ROUT: VICTORY FOR THE LIVING GOD",
+            "text": "THE TITAN FALLS! Goliath crashes face-first into the desert dust like a falling tower! The Philistine army breaks in panic, fleeing the field. The Israelite army roars, charging with raised swords in a sweeping battlefield triumph!",
+            "scripture": "1 Samuel 17:50-51",
+            "atmosphere": "triumphant, battlefield sweep, absolute victory",
+            "visual_prompt": "David standing triumphantly on top of the fallen giant Goliath, holding Goliath's massive sword high, the entire Israelite army charging past him with swords drawn, dust clouds, sun rays breaking through storm clouds",
+            "color_palette": "#d19702, #fcd051, #245e12",
+            "typography": "Serif gold, radiant metallic letters with victory flare sparks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vs_jesus_miracles",
+      "title": "SUPERNATURAL CONQUEST: THE MIRACLE COMMANDER",
+      "biblical_ref": "Mark 4:35-41; John 9:1-41; Mark 5:1-20",
+      "total_slides": 6,
+      "theme": "Supernatural Conquest & Authority",
+      "slide_duration_seconds": 7,
+      "slides": [
+        {
+          "slide_number": 1,
+          "content": {
+            "title": "PROLOGUE: COMMANDER OF THE STORM",
+            "text": "HIGH-SEAS CRISIS. A monstrous tempest threatens to split a wooden fishing vessel in two. Waves tower over the bow, wind howls. The disciples scream in terror. But Jesus stands on the deck, walks to the bow, and commands the storm: 'PEACE! BE STILL!'",
+            "scripture": "Mark 4:37-39",
+            "atmosphere": "high-seas survival, monstrous tempest, divine authority",
+            "visual_prompt": "A tiny ancient wooden sailboat caught in a colossal, churning ocean vortex of massive waves and swirling hurricane clouds, lightning flashing, Jesus standing calm at the bow with his arm raised, commanding the sea",
+            "color_palette": "#01162e, #144070, #ffffff",
+            "typography": "Sans-serif bold, electric blue with lightning sparks"
+          }
+        },
+        {
+          "slide_number": 2,
+          "content": {
+            "title": "THE COLLAPSE OF THE TEMPEST",
+            "text": "INSTANT DEAD CALM. At His voice, the hurricane forces collapse. The ocean waves flatten into glass. The clouds part. The disciples stand in absolute shock: 'Who is this, that even the wind and the sea obey Him?' The elements have met their Master.",
+            "scripture": "Mark 4:39-41",
+            "atmosphere": "jaw-dropping peace, instant supernatural calming",
+            "visual_prompt": "The sea instantly turning into smooth, reflective glass, deep blue sky, a majestic sun breaking through parting black clouds, the wooden boat sitting peacefully, the disciples on board staring in absolute awe",
+            "color_palette": "#0a4552, #1fd2f2, #ffffff, #ffd700",
+            "typography": "Serif elegant, radiant gold-tinted letters"
+          }
+        },
+        {
+          "slide_number": 3,
+          "content": {
+            "title": "SHATTERING LEGION: THE DEMONIC OVERTHROW",
+            "text": "SUPERNATURAL CONQUEST. In the country of the Gerasenes, a man possessed by a legion of dark spirits snaps iron chains, howling in the tombs. Jesus steps on shore. With a single, explosive command of authority, the dark spirits are cast out like black smoke!",
+            "scripture": "Mark 5:1-13",
+            "atmosphere": "supernatural clash, casting out dark forces, extreme liberation",
+            "visual_prompt": "A wild-eyed man kneeling on a rocky cliffside, heavy iron chains shattered around his wrists, dark shadowy smoke-like spirits fleeing upward into a turbulent sky, Jesus standing in front of him with intense authority, glowing eyes of light",
+            "color_palette": "#0d011c, #4a0d96, #000000",
+            "typography": "Sans-serif stark, glowing purple with shadow effects"
+          }
+        },
+        {
+          "slide_number": 4,
+          "content": {
+            "title": "SHATTERING THE NIGHT: EYE GENESIS",
+            "text": "RE-CREATING SIGHT. A beggar born blind sits in pitch darkness. Jesus kneels in the dust, mixing clay, applying it to his dead eyes. 'Go wash.' Splash! As the mud washes away, a blinding flash of white light re-wires his optic nerves. Blindness is deleted!",
+            "scripture": "John 9:1-7",
+            "atmosphere": "creative touch, raw healing explosion of sight",
+            "visual_prompt": "The blind beggar splashing water on his face at the Pool of Siloam, his eyes bursting open with bright, radiating beams of white and golden light, his face showing ecstatic, weeping joy as colors and shapes materialize in 4K sharpness",
+            "color_palette": "#ffffff, #ffd700, #045261",
+            "typography": "Serif bold, brilliant white text with lens flare"
+          }
+        },
+        {
+          "slide_number": 5,
+          "content": {
+            "title": "TOUCH OF ENERGY: THE FAITH CHARGE",
+            "text": "THE INVISIBLE FLOW. A desperate woman bleeding for twelve years fights through a crushing, stampeding crowd. She reaches out, her fingertips brushing the blue tassel of His robe. BOOM! A golden electrical charge of healing power shoots through her body!",
+            "scripture": "Matthew 9:20-22",
+            "atmosphere": "desperate push, electrical instant healing connection",
+            "visual_prompt": "Close up of a woman's hand reaching through a crowded blur of legs and sandaled feet, touching the blue fringe of Jesus's robe, a brilliant golden electrical energy arc bursting from the point of contact, glowing trails of light",
+            "color_palette": "#1d2951, #0047ab, #ffd700, #ffffff",
+            "typography": "Serif, deep royal blue text with glowing border"
+          }
+        },
+        {
+          "slide_number": 6,
+          "content": {
+            "title": "LAZARUS RISE: THE CONQUEST OF DEATH",
+            "text": "RAISING THE DEAD! Four days in the tomb, wrapped in burial shroud. Jesus stands at the cave mouth and roars: 'LAZARUS, COME FORTH!' Inside, the heart beats! Lazarus stands, walking out of the tomb into the blinding sun. Death is utterly defeated!",
+            "scripture": "John 11:43-44",
+            "atmosphere": "triumphant resurrection, breaking the grave, shock and awe",
+            "visual_prompt": "A dark stone tomb entrance with a massive stone rolled away, bright blinding white light blasting from inside, a silhouette of a man wrapped in linen bandages stepping out into the daylight, crowds falling to their knees in shock",
+            "color_palette": "#1a241e, #135933, #ffffff",
+            "typography": "Serif heavy, glowing green and gold leaf text"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vs_resurrection",
+      "title": "DEATH DEFEATED: THE RESURRECTION BLOCKBUSTER",
+      "biblical_ref": "Matthew 28; Mark 16; Luke 24; John 20-21",
+      "total_slides": 6,
+      "theme": "Supernatural Action / Conquest of Death",
+      "slide_duration_seconds": 7,
+      "slides": [
+        {
+          "slide_number": 1,
+          "content": {
+            "title": "PROLOGUE: MAXIMUM SECURITY LOCKDOWN",
+            "text": "THE GRAVE SEALED. A massive 3-ton stone blocks the tomb of Jesus, sealed with imperial Roman iron wax. Armed centurions stand guard, swords drawn, protecting the tomb. The world sleeps, thinking the King is dead. But the countdown has begun.",
+            "scripture": "Matthew 27:62-66",
+            "atmosphere": "somber, maximum security, high-tension countdown",
+            "visual_prompt": "A massive circular stone sealed over a tomb entrance, red Roman wax seals on the rock seams, elite centurions in heavy bronze armor and crimson cloaks standing guard with spears in the moonlight, deep shadows, cinematic",
+            "color_palette": "#290a0a, #4a1212, #141414",
+            "typography": "Sans-serif stark, steel-plated texture"
+          }
+        },
+        {
+          "slide_number": 2,
+          "content": {
+            "title": "THE EARTH SHAKES: ANGELIC STRIKE FORCE",
+            "text": "BOOM! A cataclysmic earthquake ruptures the ground! Descending like a nuclear strike, an archangel clad in lightning-white robes drops from the sky. The elite Roman guards are paralyzed with sheer terror, falling to the earth like dead men!",
+            "scripture": "Matthew 28:2-4",
+            "atmosphere": "shockwave, lightning speed, supernatural impact",
+            "visual_prompt": "An archangel with glowing, lightning-electric wings descending onto the tomb, a massive kinetic shockwave cracking the ground and tossing dust, Roman soldiers falling backward in complete panic, intense white-hot light",
+            "color_palette": "#ffffff, #e1f5fe, #0d47a1",
+            "typography": "Sans-serif bold, lightning-electric text font"
+          }
+        },
+        {
+          "slide_number": 3,
+          "content": {
+            "title": "THE STONE BLASTED: EMPTY TOMB",
+            "text": "HE IS NOT HERE! The multi-ton stone is blasted back like a leaf in the wind. From the pitch-black cavern tomb, an intense, white-hot celestial aura bursts forth. The burial linens lie empty, neatly folded. The King has broken the grave!",
+            "scripture": "Matthew 28:5-6; Mark 16:4-6",
+            "atmosphere": "blazing vacancy, triumphant empty grave",
+            "visual_prompt": "The circular stone rolled completely back from the dark tomb mouth, intense white and golden rays of celestial light blasting outward from the dark cave, dust motes dancing in the light rays, a sense of ultimate victory",
+            "color_palette": "#ffffff, #ffd700, #1a1a1a",
+            "typography": "Serif bold, radiant golden light text"
+          }
+        },
+        {
+          "slide_number": 4,
+          "content": {
+            "title": "THE RAMPAGE OF THE LIGHT: DEFEATING THE GRAVE",
+            "text": "THE CHAMPION STEPS OUT. Walking through the light, the Risen King emerges. No wounds can hold Him; death has lost its sting. He stands in the garden, bathed in morning dawn, stepping over the fainted legionaries. The grave is shattered forever!",
+            "scripture": "John 20:11-18",
+            "atmosphere": "triumphant entrance, sunrise victory, sovereign glory",
+            "visual_prompt": "Jesus Christ stepping out of the tomb, clad in radiant white and golden robes, his face full of power and compassion, stepping over the fallen Roman shields, garden foliage bathed in early morning pink-and-gold sunrise, glorious",
+            "color_palette": "#ffb300, #ff8f00, #ffffff, #004d40",
+            "typography": "Serif elegant, gold leaf letters with slow burn"
+          }
+        },
+        {
+          "slide_number": 5,
+          "content": {
+            "title": "LOCKDOWN INTERCEPT: THROUGH THE WALLS",
+            "text": "MATERIALIZATION. The disciples are locked inside a high-security upper room, shivering in fear. Suddenly, without warning, the Risen King materializes directly through the solid stone walls, glowing with gold-fire: 'PEACE BE WITH YOU!'",
+            "scripture": "John 20:19-20",
+            "atmosphere": "clandestine materialization, fear shattered by presence",
+            "visual_prompt": "A dark, locked wooden room with terrified disciples, suddenly a brilliant form of Jesus appearing in their midst, his body radiating a soft golden aura, showing the glowing marks on his hands and side, shocked and ecstatic faces",
+            "color_palette": "#ffb300, #5d4037, #ffffff",
+            "typography": "Serif elegant, glowing golden font"
+          }
+        },
+        {
+          "slide_number": 6,
+          "content": {
+            "title": "THE GREAT ASCENSION: EMPIRE OF GLOBAL LIGHT",
+            "text": "COSMIC DEPLOYMENT. Standing on the mountaintop, Jesus gives His final marching orders: 'GO AND CONQUER THE WORLD WITH MY LOVE!' He ascends into a swirling portal of celestial clouds, leaving His army of light empowered for eternity!",
+            "scripture": "Matthew 28:18-20; Acts 1:9",
+            "atmosphere": "epic departure, global commission, cosmic light portal",
+            "visual_prompt": "Jesus Christ ascending high into a swirling vortex of golden light and white clouds above a high mountain summit, disciples kneeling in awe looking up, wind whipping their robes, sky blazing with divine colors, epic scale",
+            "color_palette": "#ffd54f, #ffffff, #29b6f6, #01579b",
+            "typography": "Serif heavy, gold text with brilliant starburst flares"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vs_revelation_new_jerusalem",
+      "title": "THE NEW JERUSALEM: RESTORATION BLOCKBUSTER",
+      "biblical_ref": "Revelation 21:1-22:5",
+      "total_slides": 6,
+      "theme": "Cosmic Triumphant Finale",
+      "slide_duration_seconds": 7,
+      "slides": [
+        {
+          "slide_number": 1,
+          "content": {
+            "title": "PROLOGUE: THE COSMIC COLLAPSE",
+            "text": "THE RE-BOOT OF THE UNIVERSE. The old cosmos, scarred by sin and rebellion, collapses. Stars dissolve and galaxies reshape in a spectacular cosmic shockwave. Out of the cosmic fire, a new heaven and a brand new earth are born!",
+            "scripture": "Revelation 21:1",
+            "atmosphere": "breathtaking cosmic restructuring, explosive star fire",
+            "visual_prompt": "A vast cosmic scene of galaxies and nebulae shifting and morphing in an explosion of purple, teal, and gold starfire, an old planet dissolving into light as a pristine, beautiful new Earth emerges from the plasma",
+            "color_palette": "#311b92, #006064, #ffd54f, #000000",
+            "typography": "Sans-serif bold, deep space violet with metallic border"
+          }
+        },
+        {
+          "slide_number": 2,
+          "content": {
+            "title": "DESCENT OF THE MEGAPOLIS",
+            "text": "THE CELESTIAL FORTRESS. Descending from a tear in space-time comes a colossal floating city—The New Jerusalem. A mountain-sized metropolitan jewel, glowing with the incandescent fire of millions of diamonds, rubies, and pure gold!",
+            "scripture": "Revelation 21:2, 10-11",
+            "atmosphere": "unbelievable architectural scale, majestic space descent",
+            "visual_prompt": "A colossal, mountain-sized floating fortress city descending from a bright tear in the starry sky, built of translucent golden crystal, sparkling walls made of jasper and emeralds, massive gates of pearl, glowing with inner light",
+            "color_palette": "#ffffff, #ffd54f, #00e5ff, #1a237e",
+            "typography": "Serif bold, glowing crystal text style"
+          }
+        },
+        {
+          "slide_number": 3,
+          "content": {
+            "title": "THE FINAL WIPE: DELETING DEATH",
+            "text": "THE END OF ALL SUFFERING. From the central throne, the Sovereign Hand reaches down. In an act of ultimate compassion, every human tear is wiped away. Death, sorrow, pain, and cancer are completely deleted from the planetary code!",
+            "scripture": "Revelation 21:3-4",
+            "atmosphere": "profound comfort, tender healing, cosmic restoration",
+            "visual_prompt": "A close-up of a massive, glowing, warm divine hand gently brushing away glowing, crystalline tears from a weeping human face, the face instantly lighting up with deep, radiant joy, tears vaporizing into golden light rays",
+            "color_palette": "#ffe082, #ffffff, #e0f7fa",
+            "typography": "Serif elegant, gold letters, soft fade animation"
+          }
+        },
+        {
+          "slide_number": 4,
+          "content": {
+            "title": "THE RIVER OF LIFE WATERFALL",
+            "text": "THE SOURCE OF LIFE. Cascading from the glowing cosmic throne is a roaring, crystal-clear river of the Water of Life. It cuts through the golden streets like a canyon waterfall, lined on both sides with the leaves of the Tree of Life, healing the nations!",
+            "scripture": "Revelation 22:1-2",
+            "atmosphere": "rushing crystal water, life-giving, lush emerald paradise",
+            "visual_prompt": "A majestic, crystal-clear river of glowing turquoise water cascading down from a giant golden throne in the center of a crystal city, lined with massive trees with glowing green leaves and golden fruit, hyper-detailed, lush",
+            "color_palette": "#00e676, #00b0ff, #ffffff, #ffd54f",
+            "typography": "Serif, flowing water texture, liquid gold outline"
+          }
+        },
+        {
+          "slide_number": 5,
+          "content": {
+            "title": "METROPOLIS OF GOLD AND PEARL",
+            "text": "ARCHITECTURAL MARVEL. Translucent golden streets that shine like glass. Twelve colossal gates, each carved from a single planetary pearl, guarded by towering angels. The city needs no sun or moon—the glory of the Lamb is its absolute generator!",
+            "scripture": "Revelation 21:21, 23",
+            "atmosphere": "breathtaking crystal luxury, endless blinding glory",
+            "visual_prompt": "A wide-angle street view inside the New Jerusalem, looking down a massive avenue of glowing, translucent gold that reflects towering crystal palaces, a colossal pearl gateway in the distance, angelic guardians, hyper-HDR",
+            "color_palette": "#ffd54f, #ffffff, #ff1744",
+            "typography": "Serif heavy, gold metallic texture, glittering"
+          }
+        },
+        {
+          "slide_number": 6,
+          "content": {
+            "title": "EPILOGUE: THE SOVEREIGN DAWN",
+            "text": "FOREVER AND EVER. The ancient dragon and the curse of sin are completely vaporized. The redeemed of all nations stand on the fortress walls, shining like stars. The dawn of the King's eternal reign has arrived, and it will never, ever set!",
+            "scripture": "Revelation 22:3-5",
+            "atmosphere": "triumphant eternal day, sovereign crown, final victory",
+            "visual_prompt": "Countless millions of people from every nation standing on the towering, diamond-studded walls of the crystal city, looking out over a beautiful reborn universe under an eternal, golden-pink dawn, hands raised, reigning forever",
+            "color_palette": "#ff4081, #ffd54f, #00e5ff, #ffffff",
+            "typography": "Serif, golden radiant text, exploding star flares"
+          }
+        }
+      ]
+    }
+  ]
+}

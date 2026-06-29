@@ -1,0 +1,429 @@
+{
+  "schema_version": "1.0",
+  "description": "Major timeline events mapping biblical history to world history, with relative dating and scholarly consensus.",
+  "eras": [
+    {
+      "era": "Pre-Patriarchal (Creation to Flood)",
+      "approximate_dates": "Unknown (traditionally c. 4000+ BC; scholarly: prehistoric)",
+      "events": [
+        {
+          "id": "creation",
+          "event": "Creation of the world",
+          "biblical_reference": "Genesis 1-2",
+          "approximate_date_bce": "Unknown (traditional: 4000+ BC)",
+          "world_context": "Neolithic period (c. 10,000-4500 BC): Agricultural Revolution, first cities (Jericho, Çatalhöyük), development of writing (cuneiform in Sumer)",
+          "type": "patriarchal",
+          "importance": "Foundation of the biblical worldview: God creates the universe, humanity, and establishes the pattern of Sabbath rest. The creation of Adam and Eve in the Garden of Eden sets up the narrative of fall and redemption."
+        },
+        {
+          "id": "fall",
+          "event": "Fall of Man",
+          "biblical_reference": "Genesis 3",
+          "approximate_date_bce": "Unknown",
+          "world_context": "Same as above — early human societies",
+          "type": "patriarchal",
+          "importance": "The temptation of Adam and Eve by the serpent, their disobedience, and the expulsion from Eden. Introduces the themes of sin, shame, and the protoevangelium (the first prophecy of the Messiah)."
+        },
+        {
+          "id": "cain_abel",
+          "event": "Cain and Abel: First murder",
+          "biblical_reference": "Genesis 4",
+          "approximate_date_bce": "Unknown",
+          "world_context": "Earliest human settlements; development of agriculture (Cain) and pastoralism (Abel)",
+          "type": "patriarchal",
+          "importance": "The first murder and the spread of sin from Adam to his children. Cain's lineage begins civilization (cities, music, metallurgy), while Seth's line preserves the faithful."
+        },
+        {
+          "id": "enoch",
+          "event": "Enoch walked with God and was taken",
+          "biblical_reference": "Genesis 5:21-24",
+          "approximate_date_bce": "Unknown",
+          "world_context": "Early Bronze Age; development of writing in Mesopotamia and Egypt",
+          "type": "patriarchal",
+          "importance": "Enoch is the only person (besides Elijah) in the Old Testament who did not die but was taken directly by God. This generated an extensive extra-biblical tradition (1 Enoch, 2 Enoch, 3 Enoch)."
+        },
+        {
+          "id": "flood",
+          "event": "Noah's Flood",
+          "biblical_reference": "Genesis 6-9",
+          "approximate_date_bce": "Unknown (debated; possible connection to Black Sea flood c. 5600 BC or Mesopotamian flood traditions c. 2900 BC)",
+          "world_context": "Multiple ancient flood traditions: Mesopotamian (Epic of Gilgamesh, Atrahasis), Sumerian King List. Possible historical flood events: Black Sea flooding (c. 5600 BC), Mesopotamian floods (c. 2900 BC).",
+          "type": "patriarchal",
+          "importance": "Divine judgment on human wickedness through a global (or regional) flood. Noah and his family preserved in the ark. The covenant with Noah (the Noahic Covenant) establishes God's promise never to destroy the earth by flood again, symbolized by the rainbow."
+        },
+        {
+          "id": "babel",
+          "event": "Tower of Babel",
+          "biblical_reference": "Genesis 11:1-9",
+          "approximate_date_bce": "Unknown (possibly c. 3000-2000 BC)",
+          "world_context": "Development of ziggurats in Mesopotamia (e.g., Etemananki ziggurat in Babylon); rise of Sumerian, Akkadian, and Egyptian civilizations",
+          "type": "patriarchal",
+          "importance": "Humanity's attempt to build a tower reaching heaven; God confuses their languages and scatters them. The origin of nations and languages, setting the stage for the call of Abraham."
+        }
+      ]
+    },
+    {
+      "era": "Patriarchal Period (Abraham to Joseph)",
+      "approximate_dates": "c. 2100-1800 BC (Middle Bronze Age)",
+      "events": [
+        {
+          "id": "call_abram",
+          "event": "God calls Abram (Abraham)",
+          "biblical_reference": "Genesis 12:1-9",
+          "approximate_date_bce": "c. 2090-2080 BC (traditional dating based on 1 Kings 6:1 and the 480 years)",
+          "world_context": "Middle Bronze Age (c. 2100-1550 BC): Egyptian Middle Kingdom (c. 2055-1650 BC); Sumerian Third Dynasty of Ur (c. 2100-2000 BC); Hammurabi of Babylon (c. 1792-1750 BC). Ur was a major Sumerian city-state.",
+          "type": "patriarchal",
+          "importance": "The beginning of the Abrahamic covenant: God promises Abraham land, descendants, and blessing to all nations through him. Abraham's journey from Ur to Canaan establishes the foundational call of Israel."
+        },
+        {
+          "id": "sodom",
+          "event": "Destruction of Sodom and Gomorrah",
+          "biblical_reference": "Genesis 18-19",
+          "approximate_date_bce": "c. 2070 BC (in Abraham's lifetime)",
+          "world_context": "Middle Bronze Age cities in the Jordan Valley; possible destruction layer at Tall el-Hammam (debated)",
+          "type": "patriarchal",
+          "importance": "Divine judgment on the wicked cities of the plain. Abraham intercedes for the righteous. Lot and his daughters are rescued; Lot's wife becomes a pillar of salt."
+        },
+        {
+          "id": "isaac_birth",
+          "event": "Birth of Isaac; Abraham tested by God (Akedah)",
+          "biblical_reference": "Genesis 21-22",
+          "approximate_date_bce": "c. 2060-2055 BC",
+          "world_context": "Middle Bronze Age; Egyptian Middle Kingdom (Amenemhat I, Senusret I); Amorite migrations in Mesopotamia",
+          "type": "patriarchal",
+          "importance": "The birth of the promised son (Isaac) and the ultimate test of Abraham's faith — the binding of Isaac (Akedah) on Mount Moriah. This event shaped Jewish, Christian, and Islamic theology profoundly."
+        },
+        {
+          "id": "jacob_esau",
+          "event": "Jacob and Esau; Jacob's ladder; Jacob becomes Israel",
+          "biblical_reference": "Genesis 25-35",
+          "approximate_date_bce": "c. 2000-1950 BC",
+          "world_context": "Middle Bronze Age: Hammurabi's Babylon; Egyptian Middle Kingdom; Hittite Old Kingdom emerging in Anatolia",
+          "type": "patriarchal",
+          "importance": "Jacob's deception of Isaac, his dream of the ladder at Bethel, his marriages to Leah and Rachel, his wrestling with God at Peniel where he is renamed 'Israel' (He who struggles with God). The birth of the 12 sons — the ancestors of the 12 tribes."
+        },
+        {
+          "id": "joseph_egypt",
+          "event": "Joseph sold into Egypt; rise to power; famine and family reunion",
+          "biblical_reference": "Genesis 37-50",
+          "approximate_date_bce": "c. 1890-1800 BC",
+          "world_context": "Middle Bronze Age: Egypt's Second Intermediate Period (Hyksos period, c. 1650-1550 BC, potentially when a Semitic/Hyksos pharaoh would favor Joseph); or Middle Kingdom (12th Dynasty, c. 1985-1773 BC). The Hyksos connection is debated.",
+          "type": "patriarchal",
+          "importance": "Joseph's journey from slavery to vizier of Egypt demonstrates God's providential sovereignty. The famine brings Jacob's family to Egypt, setting the stage for the Exodus 400 years later. Joseph's statement: 'You intended to harm me, but God intended it for good' (Gen 50:20)."
+        }
+      ]
+    },
+    {
+      "era": "Exodus and Conquest",
+      "approximate_dates": "c. 1446-1400 BC (early dating) or c. 1260-1200 BC (late dating)",
+      "events": [
+        {
+          "id": "exodus",
+          "event": "The Exodus from Egypt",
+          "biblical_reference": "Exodus 1-15",
+          "approximate_date_bce": "c. 1446 BC (early date based on 1 Kings 6:1); or c. 1260 BC (late date based on archaeological evidence of the 19th Dynasty)",
+          "world_context": "Early date: Egyptian 18th Dynasty (Thutmose III, Amenhotep II); Late date: Egyptian 19th Dynasty (Ramesses II, Merneptah). The 'new king who did not know Joseph' (Ex 1:8) suggests a dynastic change — possibly the 18th to 19th dynasty transition.",
+          "type": "exodus_conquest",
+          "importance": "The defining event of Israelite history: the ten plagues, the Passover, the crossing of the Red Sea, and the liberation from Egyptian bondage. The foundation of Israel's identity as God's redeemed people."
+        },
+        {
+          "id": "sinai",
+          "event": "Giving of the Law at Mount Sinai",
+          "biblical_reference": "Exodus 19-40, Leviticus, Numbers 1-10",
+          "approximate_date_bce": "c. 1446 BC or c. 1260 BC (one year after Exodus)",
+          "world_context": "Bronze Age Near East: Hittite suzerainty treaties provide parallel structures for the covenant form; Code of Hammurabi shows similar legal traditions (but with different theological foundations)",
+          "type": "exodus_conquest",
+          "importance": "God establishes the Mosaic Covenant with Israel: the Ten Commandments, the Book of the Covenant, the Tabernacle instructions, and the priesthood. The Golden Calf incident demonstrates Israel's unfaithfulness. The covenant shapes Israelite identity, worship, and ethics."
+        },
+        {
+          "id": "conquest",
+          "event": "Conquest of Canaan under Joshua",
+          "biblical_reference": "Joshua 1-12",
+          "approximate_date_bce": "c. 1406-1390 BC (early) or c. 1200-1180 BC (late)",
+          "world_context": "Late Bronze Age collapse (c. 1200 BC): destruction of Hittite Empire, Mycenaean palaces, Ugarit; rise of the Sea Peoples; Merneptah Stele (c. 1208 BC) contains the first extrabiblical reference to 'Israel.'",
+          "type": "exodus_conquest",
+          "importance": "Joshua leads Israel across the Jordan, the fall of Jericho, the conquest of the land promised to Abraham. The division of the land among the twelve tribes."
+        },
+        {
+          "id": "period_judges",
+          "event": "Period of the Judges",
+          "biblical_reference": "Judges, Ruth, 1 Samuel 1-8",
+          "approximate_date_bce": "c. 1380-1050 BC (early) or c. 1180-1050 BC (late)",
+          "world_context": "Iron Age I (c. 1200-1000 BC): collapse of Bronze Age civilizations; Philistines settle the coastal plain (one of the Sea Peoples); Israelite settlement in the hill country",
+          "type": "exodus_conquest",
+          "importance": "A cycle of apostasy, oppression, repentance, and deliverance through judges (Othniel, Deborah, Gideon, Jephthah, Samson). The refrain: 'Everyone did what was right in his own eyes.' The period ends with Samuel, the last judge and first prophet-kingmaker."
+        }
+      ]
+    },
+    {
+      "era": "United Monarchy",
+      "approximate_dates": "c. 1050-931 BC",
+      "events": [
+        {
+          "id": "saul_king",
+          "event": "Samuel anoints Saul as first king of Israel",
+          "biblical_reference": "1 Samuel 8-15",
+          "approximate_date_bce": "c. 1050-1010 BC",
+          "world_context": "Iron Age I: Philistine dominance in the coastal plain; use of iron weapons gives Philistines military advantage; emergence of early Israelite monarchy",
+          "type": "united_monarchy",
+          "importance": "Israel's transition from theocracy to monarchy. Saul's reign begins well but ends in disobedience and rejection by God. The people's demand for a king 'like the nations' (1 Sam 8) represents both a rejection of God's kingship and a step toward national consolidation."
+        },
+        {
+          "id": "david_king",
+          "event": "David anointed, defeats Goliath, becomes king of Judah and Israel",
+          "biblical_reference": "1 Samuel 16 - 2 Samuel 10",
+          "approximate_date_bce": "c. 1010-970 BC",
+          "world_context": "Iron Age I-II transition: Philistine threat neutralized; establishment of Jerusalem as capital; Davidic dynasty founded. The Tel Dan Inscription (9th c. BC) confirms 'House of David' as a recognized dynasty.",
+          "type": "united_monarchy",
+          "importance": "David unites the tribes, conquers Jerusalem (Jebus), brings the Ark to Zion, and receives the Davidic Covenant — the promise of an everlasting dynasty (2 Sam 7). David becomes the archetype of the ideal king and the ancestor of the Messiah."
+        },
+        {
+          "id": "solomon_temple",
+          "event": "Solomon's reign and construction of the First Temple",
+          "biblical_reference": "1 Kings 1-11, 2 Chronicles 1-9",
+          "approximate_date_bce": "c. 970-931 BC (Temple construction began c. 966 BC, completed 959 BC)",
+          "world_context": "Iron Age IIA (c. 1000-900 BC): Phoenician peak under Hiram of Tyre; Egyptian 21st Dynasty (Sheshonq I/Shishak, who invaded Judah in 925 BC); Assyrian resurgence under Ashurnasirpal II",
+          "type": "united_monarchy",
+          "importance": "The golden age of Israel: the Temple built as God's dwelling place, the wisdom traditions flourish, international trade expands. Solomon's apostasy in old age (foreign wives, idolatry) leads to the division of the kingdom after his death."
+        }
+      ]
+    },
+    {
+      "era": "Divided Kingdom (Israel and Judah)",
+      "approximate_dates": "c. 931-722 BC (Israel) / 931-586 BC (Judah)",
+      "events": [
+        {
+          "id": "division",
+          "event": "Division of the Kingdom: Israel (Northern) and Judah (Southern)",
+          "biblical_reference": "1 Kings 12-14",
+          "approximate_date_bce": "c. 931 BC",
+          "world_context": "Iron Age IIA: Pharaoh Shishak (Sheshonq I) invades Judah (c. 925 BC), as recorded in his Karnak inscription and 1 Kings 14:25-26",
+          "type": "divided_kingdom",
+          "importance": "Rehoboam's harsh policies cause the ten northern tribes to secede under Jeroboam I. Golden calves set up at Dan and Bethel. The two kingdoms never reunite. Prophets arise in both kingdoms to call for faithfulness."
+        },
+        {
+          "id": "assyrian_exile_israel",
+          "event": "Fall of Samaria; Assyrian exile of the Northern Kingdom (Israel)",
+          "biblical_reference": "2 Kings 17:1-23",
+          "approximate_date_bce": "c. 722-720 BC",
+          "world_context": "Iron Age IIB: Assyrian Empire at its peak under Tiglath-Pileser III (745-727 BC), Shalmaneser V (727-722 BC), Sargon II (722-705 BC). The Assyrian policy of mass deportation and resettlement is documented in Assyrian annals.",
+          "type": "divided_kingdom",
+          "importance": "The Northern Kingdom destroyed after 200+ years of idolatry and prophetic warnings. Israel's ten tribes are exiled to Assyria and resettled with foreign peoples (the origin of the Samaritans). The principle: covenant unfaithfulness leads to national judgment."
+        },
+        {
+          "id": "hezekiah_reform",
+          "event": "Hezekiah's reforms and Sennacherib's siege of Jerusalem",
+          "biblical_reference": "2 Kings 18-20, 2 Chronicles 29-32, Isaiah 36-39",
+          "approximate_date_bce": "c. 715-701 BC (Siege of Jerusalem: 701 BC)",
+          "world_context": "Iron Age IIB: Sennacherib of Assyria (705-681 BC) invades Judah in 701 BC. The Taylor Prism (Sennacherib's Annals) describes the siege and Hezekiah's tribute but notably does NOT claim to have captured Jerusalem. The Lachish reliefs (Nineveh) depict the Assyrian siege of Lachish.",
+          "type": "divided_kingdom",
+          "importance": "Hezekiah's religious reforms purge idolatry and restore Temple worship. Jerusalem is miraculously delivered from the Assyrian army (the angel of the Lord strikes 185,000 Assyrians). Hezekiah's tunnel (Siloam Tunnel) secures Jerusalem's water supply (2 Kgs 20:20)."
+        },
+        {
+          "id": "josiah_reform",
+          "event": "Josiah's reforms and discovery of the Book of the Law",
+          "biblical_reference": "2 Kings 22-23, 2 Chronicles 34-35",
+          "approximate_date_bce": "c. 622 BC (Book discovered in the 18th year of Josiah)",
+          "world_context": "Iron Age IIC: Decline of Assyrian power (Nineveh falls in 612 BC); rise of the Neo-Babylonian Empire under Nabopolassar; Scythian incursions; Egyptian resurgence under Necho II",
+          "type": "divided_kingdom",
+          "importance": "Josiah finds the Book of the Law (likely Deuteronomy) in the Temple and leads a nationwide covenant renewal. Passover is restored. The reforms delay Judah's judgment but cannot avert it. Josiah dies fighting Pharaoh Necho at Megiddo (609 BC)."
+        },
+        {
+          "id": "babylonian_exile",
+          "event": "Babylonian conquest of Judah and destruction of Jerusalem and Temple",
+          "biblical_reference": "2 Kings 24-25, 2 Chronicles 36, Jeremiah 39-52",
+          "approximate_date_bce": "c. 597 BC (first deportation); 586 BC (fall of Jerusalem and Temple destroyed)",
+          "world_context": "Neo-Babylonian Empire: Nebuchadnezzar II (605-562 BC) defeats Egypt at Carchemish (605 BC); captures Jerusalem (597, 586 BC). The Babylonian Chronicles (ABC 5) confirm the 597 BC capture. The destruction of the Temple (Av 586 BC) is commemorated in Lamentations.",
+          "type": "divided_kingdom",
+          "importance": "The defining trauma of Old Testament history: the Temple destroyed, Jerusalem in ruins, the Davidic king deposed, and the people exiled to Babylon. The crisis of theodicy — how can God's promises be true if His people are defeated and His house destroyed? — drives the writings of Jeremiah, Ezekiel, Daniel, and Second Isaiah."
+        }
+      ]
+    },
+    {
+      "era": "Exile and Persian Period (Post-Exilic Restoration)",
+      "approximate_dates": "c. 586-332 BC",
+      "events": [
+        {
+          "id": "cyrus_decree",
+          "event": "Cyrus the Great conquers Babylon; Edict of Cyrus allows Jews to return and rebuild Temple",
+          "biblical_reference": "Ezra 1:1-4, 2 Chronicles 36:22-23, Isaiah 44:28; 45:1-13",
+          "approximate_date_bce": "c. 539-538 BC (Cyrus conquers Babylon Oct 539 BC; decree issued 538 BC)",
+          "world_context": "Persian Achaemenid Empire: Cyrus II (559-530 BC) defeats Nabonidus of Babylon at Opis (539 BC). The Cyrus Cylinder (found 1879) describes Cyrus's policy of repatriation and temple restoration — the extrabiblical parallel to Ezra 1.",
+          "type": "post_exilic",
+          "importance": "The return from exile begins. Cyrus is called YHWH's 'anointed' (messiah) in Isaiah 45:1 — the only Persian king given this title. The decree is the fulfillment of Jeremiah's 70-year prophecy (Jer 25:11-12, 29:10). First return led by Zerubbabel and Jeshua."
+        },
+        {
+          "id": "temple_rebuilt",
+          "event": "Rebuilding of the Second Temple (Zerubbabel's Temple)",
+          "biblical_reference": "Ezra 3-6, Haggai, Zechariah",
+          "approximate_date_bce": "c. 536-516 BC (foundation laid 536 BC; Temple completed March 12, 516 BC)",
+          "world_context": "Persian period: Darius I (522-486 BC) consolidates the empire; the Behistun Inscription (c. 520 BC) records his victories; Zechariah's night visions encourage the rebuilding",
+          "type": "post_exilic",
+          "importance": "The Temple rebuilt under Zerubbabel (governor) and Jeshua (high priest), encouraged by Haggai and Zechariah. The second Temple, though less glorious than Solomon's (Hag 2:3), is established as the center of Jewish worship. Haggai prophesies that the 'glory of this latter house will be greater than the former.'"
+        },
+        {
+          "id": "esther_purim",
+          "event": "Esther becomes queen; deliverance of the Jews in Persia (Purim)",
+          "biblical_reference": "Esther 1-10",
+          "approximate_date_bce": "c. 483-473 BC (reign of Xerxes I/Ahasuerus, 486-465 BC)",
+          "world_context": "Persian Empire: Xerxes I (486-465 BC) invades Greece (Thermopylae, Salamis, Plataea 480-479 BC); the Persian wars shape the classical world",
+          "type": "post_exilic",
+          "importance": "The Jewish people in Persia are saved from Haman's genocidal decree through Esther and Mordecai's courage. The feast of Purim is established. The book of Esther is unique in not mentioning God explicitly, yet divine providence is the dominant theme."
+        },
+        {
+          "id": "ezra_nehemiah",
+          "event": "Ezra's reform and Nehemiah's rebuilding of Jerusalem's walls",
+          "biblical_reference": "Ezra 7-10, Nehemiah 1-13",
+          "approximate_date_bce": "c. 458 BC (Ezra); 445-433 BC (Nehemiah)",
+          "world_context": "Persian Empire under Artaxerxes I (465-424 BC): peace with Athens (Peace of Callias c. 450 BC); rise of Athenian democracy and the Golden Age of Pericles",
+          "type": "post_exilic",
+          "importance": "Ezra the scribe brings the Torah to Jerusalem and leads a spiritual reform. Nehemiah, cupbearer to Artaxerxes, rebuilds Jerusalem's walls in 52 days despite opposition. The covenant is renewed. The post-exilic community is established as a Torah-centered people."
+        }
+      ]
+    },
+    {
+      "era": "Intertestamental Period (The Silent Years)",
+      "approximate_dates": "c. 430-4 BC (from Malachi to the birth of Christ)",
+      "events": [
+        {
+          "id": "alexander_conquest",
+          "event": "Alexander the Great conquers Persia and the Near East; Hellenization begins",
+          "biblical_reference": "Daniel 8:5-8, 21; 11:3-4 (prophecy of the he-goat = Greece)",
+          "approximate_date_bce": "c. 334-323 BC (Alexander's conquest 334-331 BC; Battle of Gaugamela 331 BC)",
+          "world_context": "Hellenistic period: Alexander (336-323 BC) defeats Darius III; Greek language and culture spread across the Near East; Hellenistic kingdoms (Ptolemies, Seleucids) established after Alexander's death",
+          "type": "intertestamental",
+          "importance": "The Greek conquest transforms the Near East. Greek language (Koine) becomes the lingua franca. The Septuagint (Greek translation of the Hebrew Bible) is produced in Alexandria (c. 250 BC). Hellenism brings cultural and religious challenges to Judaism."
+        },
+        {
+          "id": "maccabean_revolt",
+          "event": "Maccabean Revolt against Antiochus IV Epiphanes; Hanukkah",
+          "biblical_reference": "1 Maccabees 1-4; 2 Maccabees 5-10; Daniel 8:9-14, 11:21-35",
+          "approximate_date_bce": "c. 167-164 BC (Temple rededication: 164 BC)",
+          "world_context": "Seleucid Empire: Antiochus IV Epiphanes (175-164 BC) outlaws Judaism, desecrates the Temple (Dec 167 BC). Mattathias and Judas Maccabeus lead the revolt. The rededication of the Temple (Hanukkah) is celebrated in 164 BC. The Hasmonean dynasty is established.",
+          "type": "intertestamental",
+          "importance": "The Maccabean resistance preserves Judaism against forced Hellenization. The Hasmonean dynasty (priest-kings) rules independently until the Roman conquest (63 BC). The messianic expectation intensifies. The Pharisaic, Sadducean, and Essene movements crystallize."
+        },
+        {
+          "id": "roman_conquest",
+          "event": "Pompey conquers Jerusalem; Roman rule over Judea begins",
+          "biblical_reference": "Psalms of Solomon (reference to Pompey's invasion)",
+          "approximate_date_bce": "c. 63 BC (Pompey captures Jerusalem, enters the Holy of Holies)",
+          "world_context": "Roman Republic expansion: Pompey the Great (106-48 BC) annexes Syria and Judea; the Roman civil wars (Caesar vs. Pompey) lead to the end of the Republic; Augustus becomes first emperor (27 BC).",
+          "type": "intertestamental",
+          "importance": "Roman domination of Judea begins. The Hasmonean dynasty ends; Herod the Great (37-4 BC) rules as a Roman client king. The Psalms of Solomon (17) express hope for a Davidic Messiah to deliver Israel from Roman oppression. Apocalyptic literature flourishes."
+        }
+      ]
+    },
+    {
+      "era": "Life of Christ (The Gospels)",
+      "approximate_dates": "c. 4 BC - AD 30/33",
+      "events": [
+        {
+          "id": "birth_jesus",
+          "event": "Birth of Jesus Christ in Bethlehem",
+          "biblical_reference": "Matthew 1-2, Luke 2",
+          "approximate_date_bce": "c. 6-4 BC (before the death of Herod the Great, March 4 BC)",
+          "world_context": "Roman Empire under Augustus (27 BC - AD 14), the 'Pax Romana.' Herod the Great, king of Judea (37-4 BC), builder of the Second Temple expansion, Masada, Caesarea Maritima. The Roman census (Quirinius) for taxation.",
+          "type": "new_testament",
+          "importance": "The incarnation of God in Jesus Christ, the Son of David, born of the Virgin Mary. The angels announce 'peace on earth.' The Magi visit. The family flees to Egypt. The event marks the center of human history from the Christian perspective."
+        },
+        {
+          "id": "john_baptist",
+          "event": "Ministry of John the Baptist and baptism of Jesus",
+          "biblical_reference": "Matthew 3, Mark 1, Luke 3, John 1",
+          "approximate_date_bce_ce": "c. AD 26-29 (15th year of Tiberius, Luke 3:1 = AD 28/29)",
+          "world_context": "Roman Empire under Tiberius (AD 14-37), with Pontius Pilate as Prefect of Judea (AD 26-36). The Jewish world: Pharisees (oral Torah), Sadducees (Temple establishment), Essenes (Qumran community), Zealots (anti-Roman resistance), and the common people.",
+          "type": "new_testament",
+          "importance": "John prepares the way for the Messiah. Jesus is baptized, the Holy Spirit descends like a dove, and the Father declares: 'This is my beloved Son.' Jesus begins His public ministry."
+        },
+        {
+          "id": "crucifixion",
+          "event": "Crucifixion, death, and burial of Jesus",
+          "biblical_reference": "Matthew 26-27, Mark 14-15, Luke 22-23, John 18-19",
+          "approximate_date_bce_ce": "c. AD 30 (April 7, AD 30, or April 3, AD 33 — debated; based on the Passover date and Pilate's governorship)",
+          "world_context": "Roman province of Judea under Prefect Pontius Pilate (AD 26-36). The High Priest Caiaphas (AD 18-36). The Caiaphas ossuary (discovered 1990) confirms his existence. Jewish Sanhedrin. Roman crucifixion as capital punishment for rebels.",
+          "type": "new_testament",
+          "importance": "The central event of Christian faith: Jesus is betrayed by Judas, arrested, tried before the Sanhedrin and Pilate, condemned, crucified at Golgotha. His death as the atoning sacrifice for sin. The veil of the Temple is torn. He is buried in Joseph of Arimathea's tomb."
+        },
+        {
+          "id": "resurrection",
+          "event": "Resurrection of Jesus Christ",
+          "biblical_reference": "Matthew 28, Mark 16, Luke 24, John 20-21, 1 Corinthians 15",
+          "approximate_date_bce_ce": "c. AD 30 or 33 (the third day after crucifixion — Easter Sunday)",
+          "world_context": "Roman Empire: Tiberius emperor. The empty tomb discovered by Mary Magdalene; multiple resurrection appearances (to Peter, the Twelve, 500+ at once, James, Paul).",
+          "type": "new_testament",
+          "importance": "The vindication of Jesus's divine identity and the foundation of Christian hope. The resurrection confirms Jesus's victory over sin and death. The apostles are transformed from cowards to martyrs. The church is born at Pentecost 50 days later."
+        }
+      ]
+    },
+    {
+      "era": "Apostolic Era (Early Church)",
+      "approximate_dates": "c. AD 30-100",
+      "events": [
+        {
+          "id": "pentecost",
+          "event": "Pentecost: the Holy Spirit descends; birth of the church",
+          "biblical_reference": "Acts 2",
+          "approximate_date_bce_ce": "c. AD 30 or 33 (50 days after the resurrection)",
+          "world_context": "Jerusalem at the Feast of Weeks (Shavuot); Jewish pilgrims from across the Roman Empire and Parthia present. Earliest Christian community in Jerusalem under Peter and James.",
+          "type": "apostolic",
+          "importance": "The Holy Spirit descends on the apostles in tongues of fire. They speak in languages they have not learned. 3,000 are baptized. The church begins its mission in Jerusalem, Judea, Samaria, and to the ends of the earth."
+        },
+        {
+          "id": "paul_conversion",
+          "event": "Conversion of Saul (Paul) on the road to Damascus",
+          "biblical_reference": "Acts 9, 22, 26; Galatians 1:11-24",
+          "approximate_date_bce_ce": "c. AD 33-36 (1-3 years after the crucifixion)",
+          "world_context": "The early church faces persecution: Stephen is martyred (Acts 7, c. AD 32-35). Pharisees like Saul of Tarsus actively persecute Christians. The high priest authorizes Saul's mission to Damascus.",
+          "type": "apostolic",
+          "importance": "The risen Christ appears to Saul, the chief persecutor of the church, transforming him into the Apostle to the Gentiles. Paul's mission journeys spread Christianity across the Mediterranean world. His letters form the core of New Testament theology."
+        },
+        {
+          "id": "jerusalem_council",
+          "event": "Council of Jerusalem",
+          "biblical_reference": "Acts 15, Galatians 2:1-10",
+          "approximate_date_bce_ce": "c. AD 48-49 (before Paul's second missionary journey)",
+          "world_context": "The church has expanded beyond Judaism: Gentiles are being converted. The question: must Gentile converts become Jews (circumcision, Torah observance)? Peter, Paul, Barnabas, and James debate the issue.",
+          "type": "apostolic",
+          "importance": "The council decides that Gentile converts do not need to follow the whole Mosaic Law. The 'four prohibitions' (idolatry, sexual immorality, blood, strangled meat) are given. Christianity emerges as a distinct faith from Judaism, open to all nations."
+        },
+        {
+          "id": "paul_missionary",
+          "event": "Paul's three missionary journeys across the Mediterranean",
+          "biblical_reference": "Acts 13-21 (three journeys)",
+          "approximate_date_bce_ce": "c. AD 47-57 (1st journey: 47-49; 2nd journey: 49-52; 3rd journey: 53-57)",
+          "world_context": "Roman roads and the Pax Romana facilitate travel. Koine Greek enables communication across the empire. Paul travels through Cyprus, Asia Minor, Macedonia, Achaia. He visits Philippi, Thessalonica, Corinth, Ephesus. The Gallio Inscription (AD 51-52) confirms his chronology.",
+          "type": "apostolic",
+          "importance": "Paul establishes churches across the eastern Mediterranean. He writes letters to these churches (Romans, 1-2 Corinthians, Galatians, Philippians, etc.) that become foundational Christian scripture. His Areopagus speech in Athens (Acts 17) is a model of cultural engagement."
+        },
+        {
+          "id": "paul_martyrdom",
+          "event": "Imprisonment in Rome, trial, and martyrdom of Paul; martyrdom of Peter",
+          "biblical_reference": "Acts 28 (house arrest); 2 Timothy 4 (final testimony); extra-biblical: 1 Clement 5, Eusebius",
+          "approximate_date_bce_ce": "c. AD 62-68 (Paul: house arrest AD 60-62, release, re-arrest, martyrdom c. AD 64-68; Peter: martyrdom c. AD 64-68 under Nero)",
+          "world_context": "Nero's reign (AD 54-68): the Great Fire of Rome (AD 64) blamed on Christians; the first Roman persecution of Christians. Paul and Peter both martyred in Rome. The Roman Colosseum built (AD 70-80). Jewish revolt against Rome (AD 66-73).",
+          "type": "apostolic",
+          "importance": "The two greatest apostles die as martyrs in Rome. Paul writes his final words: 'I have fought the good fight, I have finished the race, I have kept the faith' (2 Tim 4:7). The church is established with Rome as its eventual center."
+        },
+        {
+          "id": "destruction_jerusalem",
+          "event": "Destruction of Jerusalem and the Second Temple by Rome",
+          "biblical_reference": "Daniel 9:26 (prophecy); Matthew 24, Mark 13, Luke 21 (Jesus's prophecy of the Temple's destruction)",
+          "approximate_date_bce_ce": "c. AD 70 (August, siege ended; Temple destroyed on Tisha B'Av)",
+          "world_context": "First Jewish-Roman War (AD 66-73): Roman general Titus (later emperor) besieges Jerusalem. The Temple is destroyed, never to be rebuilt. Josephus (Jewish War) provides a detailed account. Masada falls in AD 73. The Qumran community is destroyed, their scrolls hidden.",
+          "type": "apostolic",
+          "importance": "The Temple — the center of Jewish worship for 500+ years (Second Temple) — is destroyed. This event profoundly shapes both Judaism (transition to Rabbinic Judaism focused on Torah study and synagogue) and Christianity (clear break from Temple-centered worship). The Gospels are written in the aftermath of the Temple's fall."
+        },
+        {
+          "id": "john_patmos",
+          "event": "John's exile to Patmos; the Revelation written",
+          "biblical_reference": "Revelation 1:9-11",
+          "approximate_date_bce_ce": "c. AD 95-96 (reign of Emperor Domitian, AD 81-96)",
+          "world_context": "Roman Empire under Domitian: persecution of Christians; the Imperial cult demands worship. The churches in Asia Minor (Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, Laodicea) face pressure to conform.",
+          "type": "apostolic",
+          "importance": "John receives the Apocalypse on Patmos. The Revelation of Jesus Christ is the final book of the New Testament, promising final victory over evil, the new heaven and new earth, and the marriage supper of the Lamb. The apostolic era ends with the death of John (c. AD 100)."
+        }
+      ]
+    }
+  ]
+}
