@@ -130,6 +130,17 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
       }
       try {
         setIsFetching(true);
+        // Check if this is a deuterocanon book — bible-api.com doesn't support them
+        const isDeuterocanon = deuterocanonBooks.some(b => b.id === currentBook);
+        if (isDeuterocanon) {
+          // Show a placeholder intro with the book's summary
+          const bookInfo = deuterocanonBooks.find(b => b.id === currentBook);
+          const placeholderVerses = [{ verse: 1, text: bookInfo?.summary || 'The text of this book is being prepared for the Living Scroll.' }];
+          setBibleData(prev => ({ ...prev, [versionId]: { ...(prev?.[versionId] || {}), [currentBook]: { ...(prev?.[versionId]?.[currentBook] || {}), [`${currentChapter}`]: placeholderVerses } } }));
+          setFetchedChapters(prev => ({ ...prev, [cacheKey]: true }));
+          setIsFetching(false);
+          return;
+        }
         const response = await fetch(`https://bible-api.com/${currentBook}+${currentChapter}?translation=${apiTranslationId}`);
         const data = await response.json();
         if (data.verses) {
@@ -224,8 +235,10 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
   );
 
   const allBooks = [...canon.testament.old_testament.books, ...canon.testament.new_testament.books];
+  const deuterocanonBooks = canon.deuterocanon?.books || [];
   const filteredBooks = allBooks.filter(b => b.title.toLowerCase().includes(searchQuery.toLowerCase()));
-  const currentBookData = allBooks.find(b => b.id === currentBook);
+  const filteredDeuterocanon = deuterocanonBooks.filter(b => b.title.toLowerCase().includes(searchQuery.toLowerCase()));
+  const currentBookData = [...allBooks, ...deuterocanonBooks].find(b => b.id === currentBook);
   const getChapterVerses = (versionId) => bibleData?.[versionId]?.[currentBook]?.[currentChapter] || [];
   const leftVerses = getChapterVerses(leftVersion);
   const rightVerses = rightVersion ? getChapterVerses(rightVersion) : [];
@@ -270,6 +283,37 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
                   )}
                 </div>
               ))}
+              {filteredDeuterocanon.length > 0 && (
+                <>
+                  <div className="pt-4 pb-1 px-2">
+                    <div className="flex items-center gap-2">
+                      <span className="h-px flex-1 bg-taupe/20" />
+                      <span className="text-[9px] uppercase tracking-[0.2em] font-black text-gold/40">Deuterocanon</span>
+                      <span className="h-px flex-1 bg-taupe/20" />
+                    </div>
+                    <p className="text-[8px] text-center text-charcoal/30 dark:text-soft-white/30 mt-1 italic">Catholic & Orthodox traditions</p>
+                  </div>
+                  {filteredDeuterocanon.map(book => (
+                    <div key={book.id}>
+                      <button onClick={() => { setCurrentBook(book.id); if (currentBook !== book.id) setCurrentChapter(1); }} className={cn("w-full text-left px-4 py-2.5 rounded-lg transition-all flex items-center justify-between group", currentBook === book.id ? "bg-gold text-white font-bold shadow-md" : "hover:bg-gold/10 hover:translate-x-1")}>
+                        <span className="font-serif">{book.title}</span>
+                        <span className={cn("text-[9px] tracking-tight opacity-60 font-sans flex items-center gap-1", currentBook === book.id && "opacity-100")}>
+                          {book.tradition?.includes('catholic') && 'Catholic'}
+                          {book.tradition?.includes('orthodox') && book.tradition?.includes('catholic') && ' + '}
+                          {book.tradition?.includes('orthodox') && !book.tradition?.includes('catholic') && 'Orthodox'}
+                        </span>
+                      </button>
+                      {currentBook === book.id && (
+                        <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} className="grid grid-cols-5 gap-1.5 p-3 bg-gold/5 dark:bg-soft-white/5 rounded-b-lg border-x border-b border-gold/20">
+                          {Array.from({ length: book.chapters }, (_, i) => (
+                            <button key={i+1} onClick={() => setCurrentChapter(i+1)} className={cn("aspect-square flex items-center justify-center text-xs rounded-md transition-all font-bold", currentChapter === i+1 ? "bg-gold text-white shadow-sm scale-110" : "hover:bg-gold/20 bg-white/50 dark:bg-black/20")}>{i+1}</button>
+                          ))}
+                        </motion.div>
+                      )}
+                    </div>
+                  ))}
+                </>
+              )}
             </nav>
           </motion.aside>
         )}
@@ -284,6 +328,12 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
                 <span className="hidden md:block text-[9px] uppercase tracking-[0.25em] font-black text-gold/60">The Living Scroll</span>
                 <span className="hidden md:block w-px h-4 bg-taupe/20" />
                 <h1 className="font-serif text-lg md:text-xl font-bold">{currentBookData?.title} {currentChapter}</h1>
+                {currentBookData?.tradition && (
+                  <span className="text-[8px] uppercase tracking-[0.15em] px-2 py-0.5 rounded-full border border-gold/20 text-gold/60 font-medium">
+                    {currentBookData.tradition?.includes('catholic') && currentBookData.tradition?.includes('orthodox') ? 'Catholic + Orthodox' : 
+                     currentBookData.tradition?.includes('catholic') ? 'Catholic' : 'Orthodox'}
+                  </span>
+                )}
               </div>
             </div>
             <div className="flex items-center gap-2">
@@ -321,6 +371,24 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
                    <div className="flex items-center gap-2 px-3 py-1.5 bg-gold text-white rounded-full text-[10px] font-bold shadow-lg">
                      <div className="w-3 h-3 border-2 border-white/30 border-t-white rounded-full animate-spin" /> Unrolling scrolls...
                    </div>
+                </div>
+              )}
+              {/* Deuterocanon book introduction */}
+              {currentBookData?.tradition && (
+                <div className="mb-8 p-6 md:p-8 bg-gold/[0.03] border border-gold/10 rounded-2xl">
+                  <div className="flex items-center gap-2 mb-3">
+                    <span className="text-[8px] uppercase tracking-[0.2em] font-black text-gold/60 px-2 py-0.5 rounded-full border border-gold/20">
+                      {currentBookData.tradition?.includes('catholic') && currentBookData.tradition?.includes('orthodox') ? 'Catholic + Orthodox' : 
+                       currentBookData.tradition?.includes('catholic') ? 'Catholic' : 'Orthodox'}
+                    </span>
+                    <span className="text-[8px] uppercase tracking-[0.2em] text-charcoal/30 dark:text-soft-white/30">{currentBookData.division}</span>
+                  </div>
+                  <h2 className="font-serif text-2xl font-bold mb-2">{currentBookData.title}</h2>
+                  <p className="text-sm opacity-70 leading-relaxed font-serif italic">{currentBookData.summary}</p>
+                  <div className="mt-4 pt-4 border-t border-gold/10 flex items-center gap-4 text-[10px] text-charcoal/50 dark:text-soft-white/50">
+                    <span>Author: {currentBookData.traditional_author}</span>
+                    <span>Date: {currentBookData.approximate_date}</span>
+                  </div>
                 </div>
               )}
               {verseIndices.map(idx => {
