@@ -438,7 +438,173 @@
         }
       ]
     },
-    "new_testament": {
+    "deuterocanon": {
+    "total_books": 15,
+    "description": "Additional books accepted as canonical or as valuable for instruction by Catholic and Orthodox traditions. Included in The Living Scroll to welcome readers from every tradition.",
+    "traditions": {
+      "catholic": "Tobit, Judith, Wisdom of Solomon, Sirach (Ecclesiasticus), Baruch, 1 Maccabees, 2 Maccabees, Additions to Esther, Additions to Daniel (Susanna, Song of the Three, Bel and the Dragon)",
+      "orthodox": "All Catholic books plus 1 Esdras (3 Ezra), 2 Esdras (4 Ezra, appendix), Prayer of Manasseh, Psalm 151, 3 Maccabees, 4 Maccabees (appendix)"
+    },
+    "books": [
+      {
+        "id": "tob",
+        "title": "Tobit",
+        "chapters": 14,
+        "division": "Historical / Wisdom",
+        "traditional_author": "Anonymous (composed c. 3rd–2nd century BC)",
+        "approximate_date": "c. 225–175 BC",
+        "summary": "A tale of faithfulness, angelic guidance, and divine healing — Tobit and Sarah are delivered through the archangel Raphael.",
+        "key_themes": ["Providence", "Faithfulness in Exile", "Angelic Ministry", "Almsgiving", "Healing"],
+        "key_people": ["Tobit", "Tobias", "Raphael", "Sarah"],
+        "tradition": ["catholic", "orthodox"]
+      },
+      {
+        "id": "jdt",
+        "title": "Judith",
+        "chapters": 16,
+        "division": "Historical / Wisdom",
+        "traditional_author": "Anonymous (composed c. 2nd century BC)",
+        "approximate_date": "c. 150–100 BC",
+        "summary": "A widow's courage saves Israel when she beheads the Assyrian general Holofernes, demonstrating that God delivers through the weak.",
+        "key_themes": ["Courage", "Divine Deliverance", "Humility", "Prayer", "Wisdom"],
+        "key_people": ["Judith", "Holofernes", "Uzziah"],
+        "tradition": ["catholic", "orthodox"]
+      },
+      {
+        "id": "wis",
+        "title": "Wisdom of Solomon",
+        "chapters": 19,
+        "division": "Wisdom Literature",
+        "traditional_author": "Pseudo-Solomon (Alexandrian Jewish sage, composed c. 1st century BC)",
+        "approximate_date": "c. 50–30 BC",
+        "summary": "A poetic meditation on wisdom's divine origin, its role in Israel's history, and the contrast between righteousness and idolatry.",
+        "key_themes": ["Wisdom", "Righteousness", "Immortality", "Idolatry", "Divine Justice"],
+        "key_people": ["Solomon (literary voice)", "Adam", "Moses"],
+        "tradition": ["catholic", "orthodox"]
+      },
+      {
+        "id": "sir",
+        "title": "Sirach (Ecclesiasticus)",
+        "chapters": 51,
+        "division": "Wisdom Literature",
+        "traditional_author": "Jesus ben Sirach (translated by his grandson, c. 132 BC)",
+        "approximate_date": "c. 180–175 BC",
+        "summary": "The longest wisdom book: practical and theological instruction on every aspect of life — friendship, family, worship, work, and the fear of the Lord.",
+        "key_themes": ["Wisdom", "Fear of the Lord", "Friendship", "Honor", "Repentance"],
+        "key_people": ["Ben Sirach", "Simon the High Priest"],
+        "tradition": ["catholic", "orthodox"]
+      },
+      {
+        "id": "bar",
+        "title": "Baruch",
+        "chapters": 5,
+        "division": "Prophetic",
+        "traditional_author": "Baruch son of Neriah, scribe of Jeremiah (composed c. 2nd–1st century BC)",
+        "approximate_date": "c. 200–100 BC",
+        "summary": "A collection of prayers, poems, and exhortations from the exilic period — confession of sin, wisdom as the law of God, and hope for restoration.",
+        "key_themes": ["Confession", "Exile", "Wisdom as Law", "Restoration", "Hope"],
+        "key_people": ["Baruch", "Jeremiah"],
+        "tradition": ["catholic", "orthodox"]
+      },
+      {
+        "id": "1ma",
+        "title": "1 Maccabees",
+        "chapters": 16,
+        "division": "Historical Books",
+        "traditional_author": "Anonymous (Jewish historian, composed c. 100 BC)",
+        "approximate_date": "c. 100 BC",
+        "summary": "The heroic story of the Maccabean revolt against Seleucid oppression — Judah Maccabee's military campaigns and the rededication of the Temple (Hanukkah).",
+        "key_themes": ["Religious Freedom", "Zeal for the Law", "Martyrdom", "Divine Help", "Hanukkah"],
+        "key_people": ["Judah Maccabee", "Mattathias", "Simon", "Antiochus IV Epiphanes"],
+        "tradition": ["catholic", "orthodox"]
+      },
+      {
+        "id": "2ma",
+        "title": "2 Maccabees",
+        "chapters": 15,
+        "division": "Historical Books",
+        "traditional_author": "Jason of Cyrene (abridged by an anonymous epitomist, c. 100 BC)",
+        "approximate_date": "c. 100 BC",
+        "summary": "A theological retelling of the Maccabean revolt emphasizing the resurrection of the dead, prayer for the departed, and God's justice.",
+        "key_themes": ["Martyrdom", "Resurrection", "Prayer for the Dead", "Temple Purification", "Divine Justice"],
+        "key_people": ["Judah Maccabee", "Eleazar", "The Maccabean Martyrs", "Antiochus IV"],
+        "tradition": ["catholic", "orthodox"]
+      },
+      {
+        "id": "1es",
+        "title": "1 Esdras (3 Ezra)",
+        "chapters": 9,
+        "division": "Historical Books",
+        "traditional_author": "Anonymous (composed c. 150–100 BC)",
+        "approximate_date": "c. 150–100 BC",
+        "summary": "A parallel account to Ezra-Nehemiah featuring the debate of the three guards and the restoration of Temple worship under Zerubbabel.",
+        "key_themes": ["Wisdom", "Restoration", "Temple Rebuilding", "Persian Decree"],
+        "key_people": ["Zerubbabel", "Darius", "Ezra"],
+        "tradition": ["orthodox"]
+      },
+      {
+        "id": "prm",
+        "title": "Prayer of Manasseh",
+        "chapters": 1,
+        "division": "Prayer / Penitential",
+        "traditional_author": "Anonymous (composed c. 2nd–1st century BC)",
+        "approximate_date": "c. 200–100 BC",
+        "summary": "A beautiful penitential prayer attributed to King Manasseh, repenting of his idolatry and pleading for God's mercy.",
+        "key_themes": ["Repentance", "Mercy", "Confession", "God's Compassion"],
+        "key_people": ["Manasseh"],
+        "tradition": ["orthodox"]
+      },
+      {
+        "id": "ps151",
+        "title": "Psalm 151",
+        "chapters": 1,
+        "division": "Wisdom Literature",
+        "traditional_author": "David (attributed, composed c. 3rd–1st century BC)",
+        "approximate_date": "c. 200–100 BC",
+        "summary": "A short psalm attributed to David after his victory over Goliath, celebrating God's choice of the humble shepherd as king.",
+        "key_themes": ["God's Choice", "Humility", "Davidic Calling", "Praise"],
+        "key_people": ["David", "Samuel", "Goliath"],
+        "tradition": ["orthodox"]
+      },
+      {
+        "id": "3ma",
+        "title": "3 Maccabees",
+        "chapters": 7,
+        "division": "Historical Books",
+        "traditional_author": "Anonymous (Alexandrian Jewish author, composed c. 1st century BC)",
+        "approximate_date": "c. 100–50 BC",
+        "summary": "Despite its name, set before the Maccabean period: God delivers the Jews of Egypt from persecution under Ptolemy IV Philopator.",
+        "key_themes": ["Deliverance", "Perseverance", "Divine Protection", "Faith in Exile"],
+        "key_people": ["Ptolemy IV", "Simon the High Priest", "Eleazar"],
+        "tradition": ["orthodox"]
+      },
+      {
+        "id": "2es",
+        "title": "2 Esdras (4 Ezra)",
+        "chapters": 16,
+        "division": "Apocalyptic Literature",
+        "traditional_author": "Anonymous (Jewish apocalypticist, later Christian additions, c. AD 100)",
+        "approximate_date": "c. AD 70–120",
+        "summary": "Seven apocalyptic visions of Ezra wrestling with theodicy, the fate of Israel, and the coming of the Messiah and the end of the age.",
+        "key_themes": ["Theodicy", "Apocalyptic", "Messianic Hope", "Judgment", "Restoration"],
+        "key_people": ["Ezra (Salathiel)", "Uriel the Archangel"],
+        "tradition": ["orthodox"]
+      },
+      {
+        "id": "4ma",
+        "title": "4 Maccabees (Appendix)",
+        "chapters": 18,
+        "division": "Philosophical / Homiletical",
+        "traditional_author": "Anonymous (Hellenistic Jewish author, composed c. 1st century AD)",
+        "approximate_date": "c. AD 50–100",
+        "summary": "A philosophical discourse arguing that devout reason (piety) can master the passions, using the Maccabean martyrs as examples.",
+        "key_themes": ["Reason and Faith", "Martyrdom", "Self-Mastery", "Piety"],
+        "key_people": ["Eleazar", "The Maccabean Martyrs"],
+        "tradition": ["orthodox"]
+      }
+    ]
+  },
+  "new_testament": {
       "total_books": 27,
       "traditional_author": "Apostles and their companions",
       "canonical_status": "Accepted by all major Christian traditions (Protestant, Catholic, Orthodox)",

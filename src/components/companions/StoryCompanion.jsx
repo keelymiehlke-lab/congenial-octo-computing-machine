@@ -77,11 +77,15 @@ const StoryCompanion = ({ profile, currentBook, currentChapter }) => {
             </div>
 
             <div className="flex-1 overflow-y-auto p-6 pb-20 space-y-8">
-              <header className="text-center space-y-2">
+              <header className="text-center space-y-3">
                 <div className="inline-block px-3 py-0.5 border border-gold/30 text-gold text-[8px] font-bold uppercase tracking-widest rounded-full">
                   {selectedStory.book}
                 </div>
-                <h3 className="font-serif text-2xl font-bold">{selectedStory.title}</h3>
+                <div className="text-[11px] font-mono font-bold text-charcoal/50 dark:text-soft-white/50 tracking-tight">
+                  {selectedStory.book} {selectedStory.chapters}
+                </div>
+                <h3 className="font-serif text-2xl font-bold leading-tight">{selectedStory.title}</h3>
+                <div className="w-12 h-px bg-gold/30 mx-auto" />
               </header>
 
               <div 

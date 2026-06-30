@@ -280,7 +280,11 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
           <header className="h-16 border-b border-taupe/20 dark:border-soft-white/10 flex items-center justify-between px-4 bg-parchment/80 dark:bg-midnight/80 backdrop-blur-md z-10">
             <div className="flex items-center gap-4">
               {!isSidebarOpen && <button onClick={() => setIsSidebarOpen(true)} className="p-2 hover:bg-taupe/10 rounded-full transition-colors"><Menu size={20} /></button>}
-              <h1 className="font-serif text-lg md:text-xl font-bold">{currentBookData?.title} {currentChapter}</h1>
+              <div className="flex items-center gap-3">
+                <span className="hidden md:block text-[9px] uppercase tracking-[0.25em] font-black text-gold/60">The Living Scroll</span>
+                <span className="hidden md:block w-px h-4 bg-taupe/20" />
+                <h1 className="font-serif text-lg md:text-xl font-bold">{currentBookData?.title} {currentChapter}</h1>
+              </div>
             </div>
             <div className="flex items-center gap-2">
               <button onClick={toggleTheme} className="p-2 hover:bg-taupe/10 rounded-full transition-colors">{isDarkMode ? <Sun size={20} /> : <Moon size={20} />}</button>

@@ -8,11 +8,15 @@ import MapExplorer from './pages/MapExplorer';
 import Storybook from './pages/Storybook';
 import ExtendedLibrary from './pages/ExtendedLibrary';
 import Devotional from './pages/Devotional';
+import TitlePage from './components/TitlePage';
+
+const TITLE_PAGE_PREF_KEY = 'living_scroll_show_title';
 
 function App() {
   const [userProfile, setUserProfile] = useState(null);
   const [loading, setLoading] = useState(true);
   const [isDarkMode, setIsDarkMode] = useState(false);
+  const [showTitle, setShowTitle] = useState(false);
 
   useEffect(() => {
     const savedProfile = localStorage.getItem('canon_context_profile');
@@ -28,6 +32,15 @@ function App() {
     } else {
       setIsDarkMode(false);
       document.documentElement.classList.remove('dark');
+    }
+
+    // Title page: show on first visit, then check preference
+    const titleSeen = localStorage.getItem('living_scroll_title_seen');
+    const showTitlePref = localStorage.getItem(TITLE_PAGE_PREF_KEY);
+    if (!titleSeen) {
+      setShowTitle(true);
+    } else if (showTitlePref !== 'false') {
+      setShowTitle(true);
     }
     
     setLoading(false);
@@ -50,7 +63,17 @@ function App() {
     }
   };
 
+  const handleTitleEnter = () => {
+    setShowTitle(false);
+    // Navigate is handled by the router below
+  };
+
   if (loading) return null;
+
+  // Show the title page before anything else
+  if (showTitle) {
+    return <TitlePage onEnter={handleTitleEnter} />;
+  }
 
   return (
     <Router>
