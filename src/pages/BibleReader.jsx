@@ -235,7 +235,7 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
   );
 
   const allBooks = [...canon.testament.old_testament.books, ...canon.testament.new_testament.books];
-  const deuterocanonBooks = canon.deuterocanon?.books || [];
+  const deuterocanonBooks = canon.testament?.deuterocanon?.books || [];
   const filteredBooks = allBooks.filter(b => b.title.toLowerCase().includes(searchQuery.toLowerCase()));
   const filteredDeuterocanon = deuterocanonBooks.filter(b => b.title.toLowerCase().includes(searchQuery.toLowerCase()));
   const currentBookData = [...allBooks, ...deuterocanonBooks].find(b => b.id === currentBook);
