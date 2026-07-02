@@ -5,7 +5,8 @@ import {
   Search, 
   MessageCircle, 
   PenTool,
-  Film
+  Film,
+  StickyNote
 } from 'lucide-react';
 import { cn } from '../utils';
 
@@ -15,6 +16,7 @@ export const COMPANIONS = [
   { id: 'cinematic', icon: Film, title: 'Cinematic', question: 'What might this have looked like?' },
   { id: 'search', icon: Search, title: 'Discovery', question: 'What else connects to this?' },
   { id: 'community', icon: MessageCircle, title: 'Community', question: 'How has God spoken to others?' },
+  { id: 'notes', icon: StickyNote, title: 'Notes & Highlights', question: 'What am I learning?' },
   { id: 'journey', icon: PenTool, title: 'Personal Journey', question: 'How is God speaking to me?' },
 ];
 

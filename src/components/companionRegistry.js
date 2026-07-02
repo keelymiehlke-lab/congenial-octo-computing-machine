@@ -2,6 +2,7 @@ import MapCompanion from './companions/MapCompanion';
 import StoryCompanion from './companions/StoryCompanion';
 import SearchCompanion from './companions/SearchCompanion';
 import JourneyCompanion from './companions/JourneyCompanion';
+import NotesCompanion from './companions/NotesCompanion';
 
 /**
  * Companion Registry — data-driven companion lookup.
@@ -18,6 +19,7 @@ export const REGISTRY = {
   world:    MapCompanion,
   story:    StoryCompanion,
   search:   SearchCompanion,
+  notes:    NotesCompanion,
   community: null,      // Placeholder — component added when ready
   journey:  JourneyCompanion,
   cinematic: null,      // Placeholder — component added when ready
