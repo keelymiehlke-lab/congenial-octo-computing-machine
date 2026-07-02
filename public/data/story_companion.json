@@ -1,246 +1,128 @@
 {
-  "schema_version": "1.0",
-  "description": "Story Companion content for Genesis 1-11 (Primeval History). Narrative retellings with inline verse references for the StoryCompanion component.",
+  "schema_version": "1.1",
+  "description": "Immersive, novel-style narrative retellings of Genesis 1-11 (Primeval History) for the Story Companion. Written with sensory detail, natural dialogue, emotional interiority, vivid scene-setting, and narrative pacing. Faithful to Scripture, crafted to read like a novel.",
   "companion": "Story",
-  "content_type": "narrative",
+  "content_type": "immersion_narrative",
   "stories": [
     {
-      "id": "gen-creation",
-      "title": "Let There Be Light",
-      "passage": "Genesis 1:1-2:3",
+      "id": "creation",
+      "title": "In the Beginning: The Making of Heaven and Earth",
+      "book": "Genesis",
       "chapters": "1-2",
-      "sections": [
-        {
-          "heading": "The First Day",
-          "verses": "1:1-5",
-          "paragraphs": [
-            "Before the beginning, there was only God — Father, Spirit, Word — dwelling in perfect love. And there was nothing else. No light. No time. No sky. No sea. No creature to sing, no ear to hear, no eye to see. ¹ In the beginning, God created the heavens and the earth. ² The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters.",
-            "Then God spoke. Not a loud shout. Not a whispered secret. A word — calm, deliberate, full of purpose — and the darkness heard it. ³ 'Let there be light,' God said. And light exploded into existence. Not from the sun or moon (they were not yet made), but from the mouth of God Himself. ⁴ God saw that the light was good. And He separated the light from the darkness. ⁵ He called the light Day, and the darkness He called Night. Evening came, and morning came — the first day."
-          ]
-        },
-        {
-          "heading": "The Second and Third Days",
-          "verses": "1:6-13",
-          "paragraphs": [
-            "⁶ On the second day, God spoke again, and a vast expanse appeared — a great dome of sky, dividing the waters below from the waters above. ⁷ God made the expanse and called it Heaven.",
-            "⁸ On the third day, God gathered the waters beneath the sky into one place. Dry land appeared — mountains thrust upward, valleys sank low. ⁹ He called the dry ground Earth, and the gathered waters He called Seas. And God saw that it was good. ¹⁰ Then He spoke again, and the land burst into green life: grass springing from the soil, herbs yielding seed, fruit trees laden with every kind of fruit — each according to its kind. And God saw that it was good. ¹¹ Evening came, and morning came — the third day."
-          ]
-        },
-        {
-          "heading": "The Fourth and Fifth Days",
-          "verses": "1:14-23",
-          "paragraphs": [
-            "¹² On the fourth day, God made lights in the sky: the greater light to rule the day — the sun, blazing like a king's crown — and the lesser light to rule the night — the moon, silver and gentle — and the stars, countless diamonds scattered across the velvet dark. ¹³ They were set as signs for seasons, days, and years. The fourth day was good.",
-            "¹⁴ On the fifth day, God filled the waters with swarms of living creatures — whales breaching in the deep, dolphins arcing through waves, fish glittering in every color. He filled the sky with birds — eagles soaring on thermals, sparrows darting through branches. ¹⁵ God blessed them: 'Be fruitful and multiply.' The fifth day was good."
-          ]
-        },
-        {
-          "heading": "The Sixth Day: The Image of God",
-          "verses": "1:24-31",
-          "paragraphs": [
-            "¹⁶ On the sixth day, God made the creatures of the land — cattle grazing in meadows, lions prowling through grass, insects crawling and humming. Each according to its kind. And God saw that it was good.",
-            "¹⁷ But one thing remained. The masterpiece was not yet made. God said, 'Let us make man in our image, after our likeness.' The triune God consulted. The divine council deliberated. ¹⁸ So God created man in His own image; male and female He created them. He blessed them and gave them dominion over every living thing. ¹⁹ And God saw everything that He had made, and behold, it was very good. Evening came, and morning came — the sixth day."
-          ]
-        },
-        {
-          "heading": "The Seventh Day: God Rests",
-          "verses": "2:1-3",
-          "paragraphs": [
-            "²⁰ Thus the heavens and the earth were finished, and all the host of them. ²¹ On the seventh day, God finished His work. He rested — not because He was weary, but because the work was complete, perfect, and very good. ²² He blessed the seventh day and made it holy, establishing a rhythm of work and rest for all of creation."
-          ]
-        }
-      ]
+      "theme": "Creation and the goodness of all that God has made",
+      "mood": "awe-inspiring, majestic, intimate",
+      "narrative": "No one was there to see it.\n\nThere was no eye to watch, no ear to hear, no mind to comprehend. Only God — Father, Spirit, Word — dwelling in perfect love, needing nothing, lacking nothing. Around them, there was no light, no time, no sky, no sea. Only the silent, formless dark, hovering over waters so deep they had no bottom.\n\nThen God spoke.\n\nIt was not a shout. It was a word — calm, deliberate, full of purpose — and the darkness heard it. 'Light.'\n\nAnd light exploded into existence, not from a sun or a moon, but from the mouth of God Himself. Pure radiance, white and gold, tearing through the black like a blade through silk. The darkness did not flee — it simply could not comprehend what had invaded it.\n\nGod looked at the light. It was good. He named the light Day and the darkness Night. Evening came, and morning came — the first day.\n\nOn the second day, God spoke again, and a vast dome of sky arched overhead, separating the waters below from the waters above. It shimmered like hammered crystal, holding back the deep. He called it Heaven.\n\nOn the third day, God gathered the waters into one place. Dry land appeared — mountains thrusting up from the depths, valleys sinking low, shorelines emerging where no beach had ever existed. God called the dry ground Earth, and the gathered waters Seas. He saw that it was good.\n\nThen He spoke again, and the land exploded into green life. Grass pushed up through fresh soil. Herbs unfurled their leaves. Trees rose from nothing, branches spreading wide, heavy with fruit — fig, pomegranate, olive. The earth turned green and lush, fragrant and alive.\n\nOn the fourth day, God made lights in the sky — the sun, a blazing wheel of fire, to rule the day, and the moon, silver and cool, to rule the night. He scattered stars across the darkness like seeds across a field. They blinked awake, countless and brilliant, singing silent songs of glory.\n\nOn the fifth day, the waters teemed with life. Whales breached and crashed back into the deep, sending up plumes of spray. Fish of every color darted through coral forests. Birds exploded from the crests of waves — eagles, sparrows, doves, their wings catching the light. God blessed them: 'Be fruitful. Multiply. Fill the seas. Fill the sky.'\n\nOn the sixth day, God made the creatures of the land. Lions stretched in the sun. Deer bounded through meadows. Cattle lowed to their calves. Insects hummed in the tall grass. Each according to its kind. God saw that it was good.\n\nBut one thing remained.\n\nGod knelt in the dust. He scooped up a handful of earth — ordinary clay, moist and dark — and began to shape it. Fingers working, forming, smoothing. The shape of shoulders. The curve of a spine. The line of a jaw. When the form was complete, God leaned down and breathed into its nostrils. His own breath — the breath of life — poured into the clay.\n\nThe man opened his eyes.\n\nHe drew air into his lungs for the first time. He blinked at the light. He sat up, his hands pressing into the grass, and looked around at the world that had been waiting for him.\n\nGod planted a garden in a place called Eden. It was a paradise — every tree pleasant to the sight and good for food. The ground was soft and dark. Rivers ran through it — Pishon, Gihon, Tigris, Euphrates — their waters clear and cold. In the middle of the garden stood two trees: the Tree of Life, and the Tree of the Knowledge of Good and Evil.\n\nGod put the man in the garden to tend it, to care for it, to be its keeper. There was work to do, but the work was joy.\n\nGod brought every creature to the man — lions and lambs, eagles and sparrows, horses and beetles — and the man named them. One by one, they came before him, and he spoke their names into existence.\n\nBut among all of them, there was no one like him. No one to share the weight of wonder. No one to stand beside him when the stars came out.\n\nSo God caused a deep sleep to fall upon the man. While he slept, God took a rib from his side and closed the flesh. From that rib, He fashioned a woman.\n\nWhen the man woke, she was there.\n\nHe caught his breath. He looked at her — the curve of her face, the light in her eyes — and he knew. 'This,' he said, his voice breaking with wonder, 'this at last is bone of my bones and flesh of my flesh. She shall be called Woman.'\n\nThey stood together in the garden, naked and unashamed. The air was warm. The trees swayed gently. In the cool of the evening, they heard the sound of God walking in the garden, and they were not afraid.",
+      "key_visual_elements": [
+        "God kneeling in the dust, shaping Adam",
+        "Light tearing through darkness",
+        "The garden of Eden at dawn",
+        "Adam naming the animals",
+        "Eve awakening, Adam seeing her for the first time"
+      ],
+      "visual_prompts": [
+        "Formless darkness pierced by a single point of expanding golden light, cosmic scale, abstract and majestic",
+        "God kneeling on fresh earth, hands covered in clay, shaping a human form, intimate close-up, warm golden light",
+        "A lush garden with four rivers flowing from a central fountain, trees laden with fruit, golden hour lighting, paradise",
+        "A man asleep under a tree, a luminous form rising from his side, a woman emerging in soft radiance",
+        "Two figures standing together in a garden at sunset, naked and unashamed, the presence of God approaching in the distance"
+      ],
+      "word_count_approx": 960
     },
     {
-      "id": "gen-garden",
-      "title": "The Garden of Eden",
-      "passage": "Genesis 2:4-25",
-      "chapters": "2",
-      "sections": [
-        {
-          "heading": "The Man and the Garden",
-          "verses": "2:4-17",
-          "paragraphs": [
-            "¹ These are the generations of the heavens and the earth when they were created. ² The Lord God formed the man from the dust of the ground — particles of earth, clay, soil — and breathed into his nostrils the breath of life. The man became a living soul.",
-            "³ The Lord God planted a garden in a place called Eden, in the east — a paradise of beauty and abundance. ⁴ He made every tree that is pleasant to the sight and good for food to spring up from the ground. In the middle of the garden stood two trees loaded with significance: the Tree of Life, and the Tree of the Knowledge of Good and Evil. ⁵ A river flowed out of Eden to water the garden, and from there it divided into four headwaters: Pishon, Gihon, Tigris, and Euphrates.",
-            "⁶ The Lord God took the man and put him in the Garden of Eden to work it and keep it. Work was not the curse — it was the gift of purpose. ⁷ And God commanded the man, saying, 'You may eat freely from every tree in the garden, but of the Tree of the Knowledge of Good and Evil you shall not eat, for in the day that you eat of it, you shall surely die.' In paradise itself, there was a boundary. A test. A choice."
-          ]
-        },
-        {
-          "heading": "The Woman: Bone of My Bones",
-          "verses": "2:18-25",
-          "paragraphs": [
-            "⁸ The Lord God said, 'It is not good that the man should be alone. I will make him a helper suitable for him.' ⁹ So God formed every beast of the field and every bird of the heavens and brought them to the man to see what he would call them. Whatever the man called every living creature, that was its name. But among all the animals, no helper was found suitable for him.",
-            "¹⁰ So the Lord God caused a deep sleep to fall upon the man. While he slept, God took one of his ribs and closed up its place with flesh. ¹¹ And the rib that the Lord God had taken from the man He made into a woman. He brought her to the man.",
-            "¹² When Adam awoke and saw her, he broke into poetry: 'This at last is bone of my bones and flesh of my flesh; she shall be called Woman, because she was taken out of Man.' ¹³ Therefore a man shall leave his father and his mother and hold fast to his wife, and they shall become one flesh. They were both naked, the man and his wife, and were not ashamed. It was the innocence of perfect love, untouched by sin or fear."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gen-fall",
-      "title": "The Serpent's Whisper",
-      "passage": "Genesis 3",
+      "id": "fall",
+      "title": "The Serpent's Whisper: The Fall of Man",
+      "book": "Genesis",
       "chapters": "3",
-      "sections": [
-        {
-          "heading": "The Temptation",
-          "verses": "3:1-7",
-          "paragraphs": [
-            "¹ The serpent was more crafty than any beast of the field that the Lord God had made. He came to the woman and spoke, his voice smooth as oil: 'Did God actually say, “You shall not eat of any tree in the garden”?'",
-            "² Eve answered the serpent. 'We may eat of the fruit of the trees in the garden, ³ but God said, “You shall not eat of the fruit of the tree that is in the midst of the garden, neither shall you touch it, lest you die.”'",
-            "⁴ The serpent hissed his denial of God's word: 'You will not surely die. ⁵ For God knows that when you eat of it, your eyes will be opened, and you will be like God, knowing good and evil.' The lie was subtle: doubt God's goodness, distrust His motive, reach for what He has withheld.",
-            "⁶ The woman looked at the tree. It was good for food. It was a delight to the eyes. It was desired to make one wise. She took its fruit and ate. She gave also to her husband who was with her, and he ate. ⁷ In that moment, their eyes were opened. But they did not see glory — they saw their own nakedness and were ashamed. They sewed fig leaves together and made themselves coverings."
-          ]
-        },
-        {
-          "heading": "The Hiding and the Calling",
-          "verses": "3:8-13",
-          "paragraphs": [
-            "⁸ When they heard the sound of the Lord God walking in the garden in the cool of the day, the man and his wife hid themselves from His presence among the trees. The One who had walked with them in friendship was now avoided in fear. Sin always creates distance.",
-            "⁹ The Lord God called to the man: 'Where are you?' It was not a question of location but of relationship. God knew where Adam hid; He wanted Adam to know where he had fallen. ¹⁰ Adam answered: 'I heard the sound of you in the garden, and I was afraid, because I was naked, and I hid myself.' Fear had entered the human heart for the first time.",
-            "¹¹ God asked: 'Who told you that you were naked? Have you eaten of the tree of which I commanded you not to eat?' ¹² Adam deflected: 'The woman whom you gave to be with me, she gave me fruit of the tree, and I ate.' The blame shifted from himself to Eve, and ultimately to God. ¹³ The Lord God said to the woman, 'What is this that you have done?' She answered: 'The serpent deceived me, and I ate.'"
-          ]
-        },
-        {
-          "heading": "The Curse and the Promise",
-          "verses": "3:14-19",
-          "paragraphs": [
-            "¹⁴ The Lord God pronounced judgment on the serpent: 'Cursed are you above all livestock. On your belly you shall go, and dust you shall eat all the days of your life. ¹⁵ I will put enmity between you and the woman, and between your offspring and her offspring. He shall bruise your head, and you shall bruise his heel.' This was the first promise of the gospel — the protoevangelium. One would come from the woman who would crush the serpent's head, though it would cost Him His life.",
-            "¹⁶ To the woman God said: 'I will surely multiply your pain in childbearing; in pain you shall bring forth children. Your desire shall be contrary to your husband, but he shall rule over you.'",
-            "¹⁷ To Adam He said: 'Cursed is the ground because of you. In pain you shall eat of it all the days of your life. ¹⁸ Thorns and thistles it shall bring forth for you. ¹⁹ By the sweat of your face you shall eat bread, till you return to the ground, for out of it you were taken. For you are dust, and to dust you shall return.' The harmony of creation was shattered. Work became toil. Birth became pain. Life would end in death."
-          ]
-        },
-        {
-          "heading": "The Expulsion",
-          "verses": "3:20-24",
-          "paragraphs": [
-            "²⁰ Adam named his wife Eve, because she was the mother of all the living. Even in judgment, Adam believed the promise — that life would come through the woman.",
-            "²¹ The Lord God made garments of skin for Adam and his wife and clothed them. An animal died to cover their shame — the first sacrifice, pointing toward the Lamb who would one day take away the sin of the world.",
-            "²² God said: 'Behold, the man has become like one of us in knowing good and evil. Now, lest he reach out his hand and take also of the tree of life and eat and live forever —' ²³ He sent him out from the Garden of Eden to work the ground from which he was taken. ²⁴ He drove the man out. At the east of the garden He placed the cherubim and a flaming sword that turned every way to guard the way to the tree of life. The way back to Eden was closed. But the way forward — toward redemption — had already begun."
-          ]
-        }
-      ]
+      "theme": "Temptation, sin entering the world, and the first promise of redemption",
+      "mood": "intimate, tragic, suspenseful, hopeful",
+      "narrative": "The garden was perfect. Every morning, the sun rose warm and golden through the leaves. Every evening, the breeze carried the scent of flowers and cool water. The man and the woman walked with God in the twilight, and there was no fear.\n\nBut there was something in the garden that was not like the rest.\n\nThe serpent moved through the undergrowth like a shadow, its scales catching the light. It was beautiful — more beautiful than any creature the man had named. Its eyes were old, and they missed nothing.\n\nIt found the woman alone, near the tree in the center of the garden. The Tree of the Knowledge of Good and Evil stood there, its branches heavy with fruit that glowed amber in the dappled light. The woman had passed it a hundred times. She had never touched it.\n\nThe serpent spoke.\n\nIts voice was low and smooth, like honey poured over stone. 'Did God really say you cannot eat from any tree in this garden?'\n\nThe woman felt a chill run down her spine — not cold, but something new. Something she had never felt before. The voice was questioning what she knew to be true.\n\nShe answered carefully. 'We may eat from any tree we wish. But God told us not to eat from the tree in the middle of the garden. He said if we touch it, we will die.'\n\nThe serpent swayed closer. Its eyes locked onto hers. 'Die?' It laughed softly. 'You will not die. God knows that the day you eat from that tree, your eyes will be opened. You will be like Him — knowing good and evil.'\n\nKnowing good and evil.\n\nThe words hung in the air like perfume. She looked at the tree again, really looked this time. The fruit seemed to glow. It was beautiful. It smelled sweet, intoxicating. It promised something she had never wanted before: to know. To understand. To be like God.\n\nHer hand reached out. The skin of the fruit was warm and smooth beneath her fingers. She plucked it. Bit into it.\n\nThe juice burst across her tongue — sweet, then bitter. She turned to find the man, and she gave it to him. He looked at the fruit in her hand, then at her eyes, which were wide and strange. He took it. He ate.\n\nAnd the world broke.\n\nIt happened in an instant. Their eyes flew open. They saw each other — truly saw each other — and for the first time, they felt shame. They looked down at their own bodies and saw that they were naked. They grabbed fig leaves and sewed them together, fingers trembling.\n\nIn the cool of the evening, they heard the sound they had always loved — the footsteps of God walking in the garden. But instead of running toward Him, they ran away. They hid among the trees, their hearts pounding.\n\nGod's voice came through the twilight, gentle and sad: 'Where are you?'\n\nIt was not a question about location. God knew where they were. It was a question about everything that had just been lost.\n\nThe man answered, his voice small and shaking: 'I heard you walking. I was afraid because I was naked. So I hid.'\n\n'Who told you that you were naked?' God's voice was quiet, full of grief. 'Have you eaten from the tree I commanded you not to eat?'\n\nThe man pointed. 'The woman you gave me — she gave me fruit from the tree, and I ate.'\n\nGod turned to the woman. 'What have you done?'\n\nShe could not meet His eyes. 'The serpent... he deceived me. I ate.'\n\nGod spoke to the serpent first. His voice was not loud, but it carried the weight of an eternal sentence: 'Cursed are you. On your belly you shall crawl, and dust you shall eat, all the days of your life. I will put enmity between you and the woman, between your offspring and hers. He will crush your head, and you will strike his heel.'\n\nTo the woman, God said: 'I will multiply your pain in childbirth. In pain you shall bring forth children. Your desire shall be for your husband, and he shall rule over you.'\n\nTo the man: 'Cursed is the ground because of you. By the sweat of your brow you shall eat bread, until you return to the ground — for out of it you were taken. Dust you are, and to dust you shall return.'\n\nThen God did something unexpected.\n\nHe killed an animal.\n\nThe first death. The man and the woman watched as God took the life of a creature to cover their nakedness. The blood was warm and red. The skins were soft. God Himself dressed them, His hands gentle even in judgment.\n\nBefore He sent them out of the garden, God placed cherubim at the eastern gate with a flaming sword that turned every way. The way back to Eden was closed.\n\nThe man took the woman's hand. They stepped through the gate together. Behind them, the garden burned with light. Ahead of them, the wilderness stretched out, wild and untamed.\n\nBut as they walked into the unknown, the woman pressed one hand to her belly. The man put his arm around her. Somewhere, deep inside them, a seed of hope had been planted. The serpent would strike at the heel. But the offspring would crush the head.",
+      "key_visual_elements": [
+        "The serpent speaking to Eve",
+        "Eve reaching for the fruit",
+        "The moment of eating",
+        "Adam and Eve hiding from God",
+        "God making garments of skin",
+        "The gate of Eden with the flaming sword"
+      ],
+      "visual_prompts": [
+        "A beautiful serpent coiled around a glowing tree, speaking to a woman, paradise garden with golden light filtering through leaves",
+        "A woman's hand reaching for luminous fruit, the moment before the bite, tension in the air, deep colors",
+        "Two figures hiding among trees, covering themselves, shame on their faces, evening light",
+        "God's hands gently placing animal skins over the shoulders of a man and woman, a sacrificed animal nearby, quiet and somber",
+        "Two figures walking away from a garden gate wreathed in flame, the man's arm around the woman, their faces turned toward a wild landscape ahead"
+      ],
+      "word_count_approx": 1080
     },
     {
-      "id": "gen-cain-abel",
-      "title": "The First Brothers",
-      "passage": "Genesis 4",
-      "chapters": "4",
-      "sections": [
-        {
-          "heading": "Two Offerings, Two Hearts",
-          "verses": "4:1-5",
-          "paragraphs": [
-            "¹ Adam knew Eve his wife, and she conceived and bore Cain, saying, 'I have gotten a man with the help of the Lord.' ² Then she bore his brother Abel. Abel was a keeper of sheep, and Cain was a worker of the ground.",
-            "³ In the course of time, Cain brought to the Lord an offering of the fruit of the ground. ⁴ Abel also brought of the firstborn of his flock and of their fat portions. The Lord had regard for Abel and his offering, ⁵ but for Cain and his offering He had no regard. The text does not tell us that Cain's fruit was inferior; it tells us his heart was not right. By faith Abel offered a better sacrifice than Cain. Cain brought the fruit of a cursed ground; Abel brought blood — a substitute pointing toward the ultimate sacrifice.",
-            "So Cain was very angry, and his face fell. Anger burned in his chest, hot and dark."
-          ]
-        },
-        {
-          "heading": "Sin at the Door",
-          "verses": "4:6-7",
-          "paragraphs": [
-            "⁶ The Lord spoke to Cain — gently, directly, with the patience of a father: 'Why are you angry, and why has your face fallen? ⁷ If you do well, will you not be accepted? And if you do not do well, sin is crouching at the door. Its desire is contrary to you, but you must rule over it.'",
-            "The image is vivid: sin is a wild beast, crouching, waiting, ready to spring. The door of Cain's heart was open, and sin was ready to enter. But Cain was not powerless. God gave him the choice and the strength to rule over it."
-          ]
-        },
-        {
-          "heading": "The First Murder",
-          "verses": "4:8-10",
-          "paragraphs": [
-            "⁸ Cain spoke to his brother Abel. 'Let us go out to the field.' Perhaps Abel walked alongside him, unsuspecting — talking about his lambs or the weather or their aging parents. The fields were quiet. The sun was high. And then Cain turned, raised his hands, and struck his brother down. The first murder. The first human death. Not at the hand of God, but at the hand of a brother. The ground drank Abel's blood.",
-            "⁹ The Lord came to Cain in the stillness: 'Where is Abel your brother?' God knew. He always knows. But He asked, giving Cain a chance to confess. Cain shrugged: 'I do not know. Am I my brother's keeper?' His question echoes through every generation. The answer is always yes. ¹⁰ God said: 'What have you done? The voice of your brother's blood is crying to me from the ground.'"
-          ]
-        },
-        {
-          "heading": "The Mark of Mercy",
-          "verses": "4:11-16",
-          "paragraphs": [
-            "¹¹ God pronounced judgment: Cain was cursed from the ground that had drunk his brother's blood. ¹² The soil that once yielded fruit would now resist his labor. He would be a fugitive and a wanderer on the earth.",
-            "¹³ Cain cried out: 'My punishment is greater than I can bear. ¹⁴ Whoever finds me will kill me.' ¹⁵ But even in judgment, God showed mercy. The Lord put a mark on Cain — a sign of protection — declaring that whoever killed Cain would suffer vengeance sevenfold.",
-            "¹⁶ Cain went out from the presence of the Lord and settled in the land of Nod, east of Eden. He built a city. His descendants became musicians, metalworkers, and herders. Civilization continued, but the shadow of the first murder never lifted. Yet God was not done. He gave Adam and Eve another son, Seth, and through Seth the line of faith continued."
-          ]
-        }
-      ]
+      "id": "cain_abel",
+      "title": "The First Brothers: When Jealousy Bled",
+      "book": "Genesis",
+      "chapters": "4:1-16",
+      "theme": "Sin's power and the choice between faith and resentment",
+      "mood": "tense, tragic, haunting",
+      "narrative": "Eve held her firstborn son close, feeling the weight of him in her arms, the flutter of his breath against her neck. 'With the help of the Lord,' she whispered, 'I have brought forth a man.' She named him Cain — 'acquired' — as if she had taken hold of something precious.\n\nLater, she bore another. She called him Abel — 'breath,' 'vapor' — a name that hung in the air like mist, here and then gone.\n\nThe boys grew. Cain became a farmer, broad-shouldered and patient. He knew the rhythm of the seasons — when to break the soil, when to sow, when to harvest. His hands were calloused, his back strong. He worked the cursed ground with stubborn pride, forcing it to yield.\n\nAbel was a shepherd. He followed his flocks through the hills, sleeping under the stars, knowing each sheep by name. He was quieter than his brother, more watchful. His hands were gentle, but his spirit was fierce in its own way.\n\nOne day, they brought offerings to the Lord.\n\nCain brought the fruit of his labor — baskets of grain, ripe figs, pomegranates bursting with seeds. He arranged them carefully on the altar, stepping back to admire his work. It was the best of his harvest, the product of months of sweat and toil.\n\nAbel brought a lamb from his flock — the firstborn, the finest. He knelt beside the animal, one hand on its warm flank. He did not look away. He slit its throat, and the blood spilled across the stones.\n\nFire fell from heaven. Abel's offering went up in a pillar of flame, the smoke rising sweet and pleasing. But Cain's offering sat untouched. The grain lay cold on the stones.\n\nCain's face darkened. His jaw clenched. His fists curled at his sides.\n\nGod spoke to him, not in fire this time, but in a voice that seemed to come from the air itself: 'Why are you angry, Cain? Why is your face downcast? If you do what is right, you will be accepted. But if you refuse to do what is right, sin is crouching at your door. It desires to have you, but you must rule over it.'\n\nSin is crouching at your door.\n\nCain heard the words. He understood them. But the anger was hotter than the warning. His brother's altar still smoked. His own altar was cold. He turned and walked away without answering.\n\nLater, he found Abel alone in the field.\n\nThe sun was high. The grass was dry. Abel looked up as Cain approached, a smile forming — but it froze when he saw his brother's face.\n\n'Let's go out to the field,' Cain said. His voice was flat.\n\nAbel nodded. They walked together through the tall grass. A bird sang somewhere. The wind moved through the wheat. Abel opened his mouth to say something — maybe about the lambs, maybe about the weather, maybe about nothing at all.\n\nHe never finished the sentence.\n\nCain's hands were already moving. The rock — or was it a tool? — connected with Abel's skull. The sound was wet, final. Abel's eyes went wide, then empty. He crumpled to the ground like a dropped garment. The wheat around him turned red.\n\nCain stood over his brother, breathing hard. His hands were shaking. The blood was warm on his fingers. He looked at what he had done, and he felt nothing except a cold, hollow triumph.\n\nGod's voice found him in the silence. 'Where is Abel, your brother?'\n\nCain wiped his hands on his tunic. 'I don't know,' he said. 'Am I my brother's keeper?'\n\n'What have you done?' God's voice was terrible now, not loud but deep, like the rumble before an earthquake. 'Listen. Your brother's blood is crying out to me from the ground. The ground that opened its mouth to receive your brother's blood will now refuse to yield to you. You will be a fugitive, a wanderer on the earth.'\n\nCain felt the ground beneath his feet shift. The soil that had always been his ally, his livelihood, his identity — it was pulling away from him.\n\n'My punishment is more than I can bear,' Cain whispered. 'I will be hidden from your face. I will be a restless wanderer. Whoever finds me will kill me.'\n\nGod did something unexpected. He placed a mark on Cain — not a mark of shame, but a mark of protection. 'If anyone kills Cain,' God declared, 'vengeance will be taken sevenfold.'\n\nCain walked away. He walked east, away from Eden, away from the garden, away from the field where his brother's blood still soaked into the earth. The sun beat down on his back. The land grew dry and strange. He kept walking.\n\nHe built a city. He had children. His descendants invented music and forged metal and raised livestock. Civilization grew from the ground where Abel's blood had fallen.\n\nBut somewhere, in the soil of a forgotten field, a voice still cries out. It has been crying for thousands of years. It asks the same question, over and over: Am I my brother's keeper?\n\nThe answer, in a world where blood still soaks into the ground, has never changed.",
+      "key_visual_elements": [
+        "Two brothers at their altars",
+        "Cain's angry face in the field",
+        "The murder in the wheat field",
+        "The voice of Abel's blood crying",
+        "Cain marked and wandering east"
+      ],
+      "visual_prompts": [
+        "Two altars in an ancient field: one consumed by heavenly fire, one untouched, grain and fruit sitting cold, two brothers standing at a distance from each other",
+        "A man walking through a wheat field with another man, the first man's hand gripping a rock, tension in the posture, golden sunlight casting long shadows",
+        "A body fallen in red-wheat, blood spreading, a figure standing over it, the sun obscured by clouds, heavy atmosphere",
+        "A man walking away from a fertile landscape toward a barren horizon, a mark on his forehead glowing faintly, the garden of Eden visible far behind him"
+      ],
+      "word_count_approx": 1020
     },
     {
-      "id": "gen-flood",
-      "title": "The Flood and the Ark",
-      "passage": "Genesis 6-9",
+      "id": "noah",
+      "title": "The Flood: Rain Upon the Earth",
+      "book": "Genesis",
       "chapters": "6-9",
-      "sections": [
-        {
-          "heading": "The Wickedness of Man",
-          "verses": "6:1-8",
-          "paragraphs": [
-            "¹ When man began to multiply on the face of the land, the sons of God saw that the daughters of man were attractive, and they took as their wives any they chose. ² The Nephilim were on the earth in those days — giants, heroes of old, men of renown. But renown is not righteousness.",
-            "³ The Lord said, 'My Spirit shall not abide in man forever, for he is flesh; his days shall be 120 years.' A period of grace was declared before judgment would fall.",
-            "⁴ The Lord saw that the wickedness of man was great in the earth, and that every intention of the thoughts of his heart was only evil continually. ⁵ It grieved Him to His heart. The God who had called creation 'very good' now looked upon what sin had done to it, and He was grieved. ⁶ The Lord said, 'I will blot out man whom I have created from the face of the land.' ⁷ But one man found favor in the eyes of the Lord — Noah."
-          ]
-        },
-        {
-          "heading": "The Ark",
-          "verses": "6:9-22",
-          "paragraphs": [
-            "⁸ Noah was a righteous man, blameless in his generation. He walked with God. In a world drowning in violence, Noah walked with the God who would soon judge that world. ⁹ God spoke to Noah and gave him impossible instructions: 'Make yourself an ark of gopher wood. Make rooms in the ark, and cover it inside and out with pitch. It shall be 300 cubits long, 50 cubits wide, and 30 cubits high. Make a roof, a door, and three decks.'",
-            "¹¹ God declared: 'I have determined to make an end of all flesh, for the earth is filled with violence. Behold, I will bring a flood of waters upon the earth to destroy all flesh.' ¹² But God established His covenant with Noah. 'You shall come into the ark, you and your sons, your wife, and your sons' wives with you.' ¹³ And Noah did all that God commanded him. For decades — perhaps a century — Noah built the ark on dry land, a preacher of righteousness in a world that refused to listen."
-          ]
-        },
-        {
-          "heading": "The Flood",
-          "verses": "7:1-24",
-          "paragraphs": [
-            "¹ Then the Lord said to Noah, 'Come into the ark, you and all your household, for I have seen that you are righteous before me.' ²–³ The animals came — clean animals seven by seven, unclean animals two by two, male and female. They walked peaceably, guided by the hand of God. Lions walked beside lambs. Wolves passed by goats.",
-            "⁴–⁵ Noah and his family entered the ark. And the Lord shut him in. The door of mercy was closed from the outside by the hand of God. ⁶–⁷ Then the fountains of the great deep burst forth. The windows of heaven opened. Rain fell for forty days and forty nights. ⁸ The waters rose. The ark floated on the face of the waters. ⁹ Every living thing on dry ground died. But the ark was safe — carried by the very judgment that destroyed the world.",
-            "¹⁰ The waters prevailed on the earth 150 days. Every mountain was covered. Everything that had the breath of life in its nostrils died."
-          ]
-        },
-        {
-          "heading": "The New Beginning",
-          "verses": "8:1-9:17",
-          "paragraphs": [
-            "¹ But God remembered Noah. He sent a wind over the earth, and the waters subsided. ² The ark came to rest on the mountains of Ararat. ³–⁴ Noah opened the window. He sent out a raven — it flew back and forth. He sent out a dove — it found no resting place. Seven days later, the dove returned with a freshly plucked olive leaf. The waters had receded. ⁵ The dove did not return. The world was clean again.",
-            "⁶ Noah stepped out onto the damp ground. The world smelled of wet earth and new possibilities. He built an altar and offered burnt offerings. As the sweet aroma rose, God promised: 'I will never again curse the ground because of man.' ⁷ God established His covenant: 'While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night, shall not cease.' ⁸–⁹ He set the rainbow in the cloud as the sign of His covenant — a bow laid down, a promise that never again would a flood destroy the earth."
-          ]
-        },
-        {
-          "heading": "The Covenant with Noah",
-          "verses": "9:1-17",
-          "paragraphs": [
-            "¹ God blessed Noah and his sons and said to them, 'Be fruitful and multiply and fill the earth.' ² The fear of man was placed upon every animal. ³ 'Every moving thing that lives shall be food for you. And as I gave you the green plants, I give you everything. ⁴ But you shall not eat flesh with its life, that is, its blood. ⁵ And for your lifeblood I will require a reckoning: from every beast I will require it, and from man. Whoever sheds the blood of man, by man shall his blood be shed, for God made man in His own image.'",
-            "⁶ God established the rainbow as the sign of the covenant — the promise that judgment would never again come by water. The rainbow stretched across the sky as a reminder of mercy that triumphs over judgment. One day, judgment would come by fire. And one day, there would be another ark — the cross, the only place of safety for all who would enter."
-          ]
-        }
-      ]
+      "theme": "Judgment and salvation through the ark of God",
+      "mood": "solemn, epic, hope emerging from judgment",
+      "narrative": "The world had become a wound.\n\nCities had risen. Empires had formed. Bronze and iron were forged into weapons. Music filled the streets, but so did the cries of the oppressed. Violence was so common that no one noticed it anymore. Every thought, every intention, every desire of the human heart was bent toward evil, and evil all the time.\n\nAnd God looked at what His creation had become. It grieved Him to His heart.\n\nThe God who had called the world 'very good' wept. He repented that He had made humanity. The sorrow of the Creator was deeper than any ocean that had not yet been formed.\n\nBut there was one man who did not bow. One man who still walked with God.\n\nNoah was a farmer, a father, a man of the soil. He was not perfect, but he was faithful. In a world drowning in violence, Noah walked with God. And God noticed.\n\nGod spoke to Noah one evening as he worked the fields. The voice came like wind through the wheat: 'I am going to put an end to all flesh. The earth is filled with violence. Make yourself an ark of gopher wood. Make rooms in it. Cover it with pitch inside and out. Make it three hundred cubits long, fifty cubits wide, and thirty cubits high. Put a door in its side. Make three decks.'\n\nNoah stopped working. He looked at the sky. He looked at the dry ground beneath his feet. He had never seen rain. The earth was watered by mist. He had never built a boat. He lived miles from any sea.\n\nAnd he began to build.\n\nThe neighbors laughed. They pointed. 'Building a boat in the desert, old man? Going fishing?' Noah said nothing. He kept cutting wood. He kept hammering. He kept covering every seam with black pitch. The ark grew, massive and strange, a shadow against the sky.\n\nYears passed. The laughter never stopped. But Noah kept building, and as he built, he preached. 'Turn back,' he warned. 'The flood is coming.' No one listened.\n\nThe day came. The sky was clear. The sun was bright.\n\nGod said to Noah: 'Come into the ark, you and your household.'\n\nCome — not 'go.' As if God Himself was already inside, waiting.\n\nAnd the animals came. They came from the forests and the fields, from the mountains and the valleys, two by two. Lions padded past oxen without a glance. Wolves walked beside lambs. The air was full of the sound of wings. Noah stood at the door, counting them in, his old hands trembling.\n\nNoah entered last. His wife. His sons — Shem, Ham, Japheth. Their wives. Eight people in all.\n\nAnd the Lord shut the door.\n\nThe light from outside vanished. The inside of the ark was dark and close. The animals shifted and lowed. And then — the first drop of rain struck the roof.\n\nIt sounded like a single drumbeat.\n\nThen another. And another. And suddenly, the sky ripped open. The fountains of the great deep burst forth. Water exploded from the ground. The rain fell not in drops but in sheets, in torrents, in waterfalls. The world began to drown.\n\nInside the ark, Noah felt the great vessel lift. The floor shifted beneath his feet. They were floating. The water rose over the hills, over the mountains. Every city, every field, every road where violence had walked — covered. Every voice that had mocked — silenced.\n\nThe ark drifted on an endless sea. For forty days, the rain fell. For one hundred and fifty days, the waters prevailed. The ark was alone in the world, a single vessel carrying the seed of all life, floating over the graves of everything that had been.\n\nBut God remembered Noah.\n\nHe sent a wind. The waters began to recede. The ark bumped against something solid — the peak of a mountain. Noah opened the window. The air that rushed in was clean and cold. He breathed it like a man who had been holding his breath.\n\nHe sent out a raven. It flew back and forth, finding no place to land.\n\nHe sent out a dove. It returned, exhausted, its wings trembling. Noah reached out his hand and brought it back inside.\n\nSeven days later, he sent the dove again. It returned with an olive leaf in its beak — fresh, green, alive.\n\nNoah wept.\n\nSeven more days. The dove did not return.\n\nNoah removed the covering of the ark. He stepped onto the wet ground. The world was silent. The sky was clear. The rainbow stretched from one horizon to the other — brilliant, impossible, a bow of light laid down across the heavens.\n\nGod spoke: 'I set my rainbow in the cloud. It shall be the sign of my covenant with the earth. Never again will the waters become a flood to destroy all flesh. While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night, shall not cease.'\n\nNoah built an altar. He fell to his knees. The smoke of the sacrifice rose, and the smell of it — the smell of worship, of gratitude, of a new beginning — filled the air.\n\nThe rainbow burned overhead. The world was clean. The world was new.\n\nBut Noah would never forget the sound of rain.",
+      "key_visual_elements": [
+        "The ark rising on an endless sea",
+        "Animals entering two by two",
+        "The first raindrops striking the roof",
+        "The dove returning with an olive branch",
+        "The rainbow over a cleansed earth"
+      ],
+      "visual_prompts": [
+        "A massive wooden ark under construction on dry land, workers hammering, pitch being applied, neighbors pointing and laughing in the distance",
+        "Animals of every kind streaming toward the ark, a lion beside a lamb, birds filling the air, Noah at the door, evening light",
+        "The ark floating on an endless grey sea, rain pouring, no land visible anywhere, dramatic storm clouds, a single lantern glowing from the ark's window",
+        "An old man releasing a white dove from a wooden window, grey sky, exhausted bird with an olive branch, hope in the midst of desolation",
+        "A brilliant rainbow arching across a clear sky, an old man kneeling on wet ground before an altar, smoke rising, a family standing behind him"
+      ],
+      "word_count_approx": 1080
     },
     {
-      "id": "gen-babel",
-      "title": "The Tower of Babel",
-      "passage": "Genesis 11:1-9",
-      "chapters": "11",
-      "sections": [
-        {
-          "heading": "One Language, One Plan",
-          "verses": "11:1-4",
-          "paragraphs": [
-            "¹ Now the whole earth had one language and the same words. After the flood, humanity was united in speech and purpose. They journeyed eastward and found a plain in the land of Shinar — the ancient land of Babylon, in Mesopotamia — and settled there.",
-            "² They said to one another: 'Come, let us make bricks and burn them thoroughly.' They had brick for stone and bitumen for mortar. Human technology had advanced again. ³ Then they said: 'Come, let us build ourselves a city and a tower with its top in the heavens. Let us make a name for ourselves, lest we be dispersed over the face of the whole earth.'",
-            "The tower was likely a ziggurat — a stepped temple tower reaching toward the sky, common in Mesopotamian cities. But the heart of the project was rebellion: 'Let us make a name for ourselves.' They did not want to fill the earth as God had commanded. They wanted to gather, to centralize, to exalt themselves. Babel was humanity's attempt to be like God — the first was the forbidden fruit; this was a tower of human pride."
-          ]
-        },
-        {
-          "heading": "The Lord Scatters",
-          "verses": "11:5-9",
-          "paragraphs": [
-            "⁴ The Lord came down to see the city and the tower that the children of man had built. The irony is beautiful: they were building a tower to reach heaven, and God had to 'come down' even to see it. Their tower was nothing to the One who dwells in the highest heavens.",
-            "⁵ The Lord said, 'Behold, they are one people, and they have all one language, and this is only the beginning of what they will do. Nothing that they propose to do will now be impossible for them. ⁶ Come, let us go down and there confuse their language, so that they may not understand one another's speech.'",
-            "God's intervention was both judgment and mercy. It was judgment — their proud project was halted. But it was also mercy — He scattered them to fill the earth as He had commanded. What they would not do willingly, He accomplished through confusion.",
-            "⁷ So the Lord dispersed them from there over the face of all the earth. They stopped building the city. ⁸ Therefore its name was called Babel, because there the Lord confused the language of all the earth. And from there the Lord scattered them abroad over the face of all the earth.",
-            "The name Babel sounds like the Hebrew word for 'confusion,' but it also echoes the name of Babylon — the city that would later become the archetypal enemy of God's people. The Tower of Babel stands as a monument to human pride and a reminder that the only way to heaven is not by building our own tower, but by the stairway that Jacob would later see — the ladder whose top reached to heaven, the Son of Man who would bridge the gap between earth and heaven."
-          ]
-        }
-      ]
+      "id": "babel",
+      "title": "The Tower of Babel: When Pride Built a Mountain",
+      "book": "Genesis",
+      "chapters": "11:1-9",
+      "theme": "Human pride, divine judgment, and the scattering of nations",
+      "mood": "ironic, solemn, foundational",
+      "narrative": "After the flood, the world was new. The water had receded. The land had emerged fresh and clean. And the people — all the people of the earth — spoke one language. The same words. The same sounds. Every man understood every other man perfectly.\n\nThey traveled together, a great caravan of families and flocks, moving eastward until they came to a plain in the land of Shinar. The soil was rich and flat, stretching to the horizon under a wide blue sky. It was good land. They decided to stay.\n\n'Let's make bricks,' someone said. And they did. They mixed clay and straw and baked them in fiery kilns. They used bitumen for mortar — black, sticky, strong. They were proud of their invention. They were proud of their skill.\n\nA man stood on a hill and pointed at the sky. 'Let's build a city,' he said, 'with a tower that reaches to heaven. We'll make a name for ourselves. That way, we won't be scattered across the earth.'\n\nThe crowd cheered. They set to work. The tower rose slowly at first — a foundation of brick, wide as a mountain. Then faster. Higher. Scaffolding climbed the sides. Workers swarmed like ants. The tower became the center of their world, the symbol of their greatness.\n\nThey built it to reach heaven.\n\nBut heaven is not reached with bricks.\n\nGod came down to see what they were building. The language is almost comic: they were building a tower to touch the sky, and God had to 'come down' to see it. Their tower, from heaven's perspective, was a child's sandcastle. Their ambition, a toddler's tantrum.\n\nYet God did not laugh. He saw the heart beneath the brick. He saw what they were really building: not a tower, but a monument to themselves. 'Let us make a name for ourselves' — it was the same old sin, the same reaching for glory that had first appeared in a garden with a piece of fruit.\n\nGod looked at the united humanity, at their pride and their ambition. 'They are one people,' He said, 'with one language. If they have begun this, nothing they propose will be impossible for them.' It was not a compliment. It was a warning.\n\n'Come,' God said. Not to the people. To Himself. The same plural voice that had spoken at creation: 'Let us go down and confuse their language, so they cannot understand each other.'\n\nIt happened in an instant.\n\nA man on the scaffolding called down to his partner: 'Pass me another brick!' The partner looked up. 'Pass me what?' he said, his face blank. 'Brick!' the man shouted, waving his hand. 'Brick!' The partner shook his head. He had no idea what the man was saying.\n\nChaos spread through the city like fire. Everywhere, people stopped understanding each other. Orders became gibberish. Questions became noise. A man grabbed another by the shoulders, shouting, only to receive a confused stare.\n\nThe tower stopped growing. The bricks sat in piles. The kilns went cold.\n\nOne by one, groups of people gathered — those who still understood each other — and they began to walk away. Families moved east. Clans moved north. Tribes crossed rivers and mountains. The plain of Shinar emptied as humanity scattered across the face of the earth.\n\nThe tower remained. Unfinished. Abandoned. A monument not to human greatness, but to human limits. They called it Babel — confusion.\n\nBut even as the languages multiplied and the nations spread, a thread of hope remained. A man named Abram would one day hear a voice calling him to leave his country, his people, his father's household. And through him, all the families of the earth — all those scattered, confused, divided families — would be blessed.",
+      "key_visual_elements": [
+        "The plain of Shinar, brick-making",
+        "The tower rising",
+        "God descending to see the tower",
+        "The confusion of languages",
+        "Families scattering",
+        "The unfinished tower against the sky"
+      ],
+      "visual_prompts": [
+        "A vast plain with a half-built ziggurat tower rising toward the sky, brick kilns smoking, thousands of workers swarming the scaffolding, a city spreading at the base",
+        "God descending from heaven toward the tower, the contrast between the tower's height and God's scale, awe-inspiring perspective",
+        "A scene of chaos: workers shouting at each other with confused expressions, hands in the air, bricks falling, tools abandoned, the tower silent",
+        "Groups of people walking away in different directions across a vast landscape, the unfinished tower behind them, language symbols floating between them, dawn breaking"
+      ],
+      "word_count_approx": 820
     }
   ]
 }
