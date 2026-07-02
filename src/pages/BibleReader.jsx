@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { 
   ChevronLeft, 
   ChevronRight, 
@@ -60,6 +60,87 @@ const COLORS = [
   { name: 'Cyan', bg: 'bg-cyan-200/60 dark:bg-cyan-900/40', border: 'border-cyan-400', class: 'cyan' },
 ];
 
+const VersionSelector = ({ versions, currentVersion, onChange, side, profile }) => {
+  const [isOpen, setIsOpen] = useState(false);
+  const containerRef = useRef(null);
+
+  const philosophies = ['Formal', 'Dynamic', 'Paraphrase'];
+  
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (containerRef.current && !containerRef.current.contains(event.target)) {
+        setIsOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
+
+  const currentV = currentVersion ? (versions.find(v => v.id === currentVersion) || versions[0]) : null;
+
+  return (
+    <div className="relative" ref={containerRef}>
+      <button 
+        onClick={() => setIsOpen(!isOpen)}
+        className="flex items-center gap-2 px-3 py-1.5 rounded-lg hover:bg-gold/10 transition-colors text-sm font-bold text-gold group"
+      >
+        <BookOpen size={16} className="opacity-60 group-hover:opacity-100" />
+        <span>{currentV ? currentV.abbreviation : (side === 'left' ? 'Select Version' : 'Add Parallel')}</span>
+        <ChevronRight size={14} className={cn("transition-transform", isOpen ? "rotate-90" : "")} />
+      </button>
+
+      <AnimatePresence>
+        {isOpen && (
+          <motion.div 
+            initial={{ opacity: 0, y: 10, scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 10, scale: 0.95 }}
+            className="absolute top-full left-0 mt-2 w-64 bg-white dark:bg-midnight border border-taupe/20 dark:border-soft-white/10 rounded-2xl shadow-2xl z-50 overflow-hidden"
+          >
+            <div className="p-2 space-y-4 max-h-[70vh] overflow-y-auto custom-scrollbar">
+              {philosophies.map(phi => {
+                const filtered = versions.filter(v => v.philosophy === phi);
+                if (filtered.length === 0) return null;
+                return (
+                  <div key={phi}>
+                    <div className="px-3 py-1 text-[9px] uppercase tracking-widest font-black opacity-30 border-b border-taupe/5 mb-1">{phi}</div>
+                    <div className="space-y-1">
+                      {filtered.map(v => (
+                        <button
+                          key={v.id}
+                          onClick={() => { onChange(v.id, side); setIsOpen(false); }}
+                          className={cn(
+                            "w-full text-left px-3 py-2 rounded-xl text-xs transition-all flex items-center justify-between group",
+                            currentVersion === v.id ? "bg-gold text-white font-bold" : "hover:bg-gold/5"
+                          )}
+                        >
+                          <div className="flex flex-col">
+                            <span>{v.name}</span>
+                            <span className={cn("text-[9px] font-normal opacity-60", currentVersion === v.id ? "text-white/80" : "")}>{v.abbreviation}</span>
+                          </div>
+                          {v.tier === 'premium' && !profile?.isPremium && <Sparkles size={12} className={cn(currentVersion === v.id ? "text-white" : "text-gold")} />}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
+              {side === 'right' && (
+                <button
+                  onClick={() => { onChange(null, side); setIsOpen(false); }}
+                  className="w-full text-left px-3 py-2 rounded-xl text-xs hover:bg-red-50 dark:hover:bg-red-950/20 text-red-500 font-bold transition-all"
+                >
+                  Remove Parallel View
+                </button>
+              )}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+};
+
 const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
   const [canon, setCanon] = useState(null);
   const [bibleData, setBibleData] = useState(null);
@@ -108,10 +189,17 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
       const ReadinessBadge = ({ level }) => {
         const color = level === 4 ? 'text-emerald-500 bg-emerald-500/10' : level === 2 ? 'text-amber-500 bg-amber-500/10' : 'text-slate-400 bg-slate-400/10';
         const label = level === 4 ? 'Text' : level === 2 ? 'Summary' : 'Soon';
+        const tooltip = level === 4 ? 'Full text available' : level === 2 ? 'Scholarly summary' : 'Coming soon';
+        
         return (
-          <span className={cn("text-[8px] font-black uppercase tracking-widest px-1.5 py-0.5 rounded", color)}>
-            {label}
-          </span>
+          <div className="group/readiness relative flex items-center">
+            <span className={cn("text-[8px] font-black uppercase tracking-widest px-1.5 py-0.5 rounded", color)}>
+              {label}
+            </span>
+            <div className="absolute left-full ml-2 px-2 py-1 bg-charcoal dark:bg-soft-white dark:text-charcoal text-white text-[9px] font-bold rounded opacity-0 group-hover/readiness:opacity-100 transition-opacity whitespace-nowrap z-50 pointer-events-none shadow-xl border border-white/10">
+              {tooltip}
+            </div>
+          </div>
         );
       };
 
@@ -127,14 +215,20 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
   );
 
   const location = useLocation();
+  const navigate = useNavigate();
   const scrollContainerRef = useRef(null);
 
   useEffect(() => {
     const params = new URLSearchParams(location.search);
     const book = params.get('book');
     const chapter = params.get('chapter');
+    const v1 = params.get('v1');
+    const v2 = params.get('v2');
+    
     if (book) setCurrentBook(book.toLowerCase());
     if (chapter) setCurrentChapter(parseInt(chapter, 10));
+    if (v1) setLeftVersion(v1.toLowerCase());
+    if (v2) setRightVersion(v2.toLowerCase() === 'none' ? null : v2.toLowerCase());
   }, [location.search]);
 
   useEffect(() => {
@@ -152,6 +246,14 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
         setCanon(canonRes);
         setVersions(versionsRes.versions);
         setBibleData(mockDataRes);
+        
+        // Initial state from URL
+        const params = new URLSearchParams(window.location.hash.split('?')[1]);
+        const v1 = params.get('v1');
+        const v2 = params.get('v2');
+        if (v1) setLeftVersion(v1);
+        if (v2) setRightVersion(v2 === 'none' ? null : v2);
+
         setLoading(false);
       } catch (err) {
         console.error("Failed to load Bible data", err);
@@ -170,16 +272,14 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
       if (fetchedChapters[cacheKey]) return;
       let apiTranslationId = versionId;
       const version = versions.find(v => v.id === versionId);
-      if (version?.tier === 'premium') {
-        const mapping = { 'esv': 'kjv', 'niv': 'web', 'nlt': 'web', 'nasb': 'asv', 'nrsv': 'web' };
+      if (version?.tier === 'premium' && !profile?.isPremium) {
+        const mapping = { 'esv': 'kjv', 'niv': 'web', 'nlt': 'web', 'nasb': 'asv', 'nrsv': 'web', 'msg': 'web', 'tlb': 'web' };
         apiTranslationId = mapping[versionId] || 'web';
       }
       try {
         setIsFetching(true);
-        // Check if this is a deuterocanon book — bible-api.com doesn't support them
         const isDeuterocanon = deuterocanonBooks.some(b => b.id === currentBook);
         if (isDeuterocanon) {
-          // Show a placeholder intro with the book's summary
           const bookInfo = deuterocanonBooks.find(b => b.id === currentBook);
           const placeholderVerses = [{ verse: 1, text: bookInfo?.summary || 'The text of this book is being prepared for the Living Scroll.' }];
           setBibleData(prev => ({ ...prev, [versionId]: { ...(prev?.[versionId] || {}), [currentBook]: { ...(prev?.[versionId]?.[currentBook] || {}), [`${currentChapter}`]: placeholderVerses } } }));
@@ -202,7 +302,7 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
     };
     fetchChapterIfNeeded(leftVersion);
     if (rightVersion && rightVersion !== leftVersion) fetchChapterIfNeeded(rightVersion);
-  }, [currentBook, currentChapter, leftVersion, rightVersion, canon, versions, fetchedChapters]);
+  }, [currentBook, currentChapter, leftVersion, rightVersion, canon, versions, fetchedChapters, profile]);
 
   const saveAnnotations = (newAnnotations) => {
     setAnnotations(newAnnotations);
@@ -257,30 +357,59 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
       setShowPaywall(true);
       return;
     }
-    if (side === 'left') setLeftVersion(val); else setRightVersion(val);
+    
+    const params = new URLSearchParams(location.search);
+    params.set('book', currentBook);
+    params.set('chapter', currentChapter);
+    
+    if (side === 'left') {
+      params.set('v1', val);
+      if (rightVersion) params.set('v2', rightVersion);
+    } else {
+      params.set('v1', leftVersion);
+      params.set('v2', val || 'none');
+    }
+    
+    navigate(`/reader?${params.toString()}`);
   };
 
   const goToNextChapter = () => {
     const currentBookIndex = navigationBooks.findIndex(b => b.id === currentBook);
     const book = navigationBooks[currentBookIndex];
+    const params = new URLSearchParams(location.search);
+    params.set('v1', leftVersion);
+    if (rightVersion) params.set('v2', rightVersion);
+
     if (currentChapter < book.chapters) {
-      setCurrentChapter(prev => prev + 1);
+      params.set('book', currentBook);
+      params.set('chapter', currentChapter + 1);
     } else if (currentBookIndex < navigationBooks.length - 1) {
       const nextBook = navigationBooks[currentBookIndex + 1];
-      setCurrentBook(nextBook.id);
-      setCurrentChapter(1);
+      params.set('book', nextBook.id);
+      params.set('chapter', 1);
+    } else {
+      return;
     }
+    navigate(`/reader?${params.toString()}`);
   };
 
   const goToPrevChapter = () => {
     const currentBookIndex = navigationBooks.findIndex(b => b.id === currentBook);
+    const params = new URLSearchParams(location.search);
+    params.set('v1', leftVersion);
+    if (rightVersion) params.set('v2', rightVersion);
+
     if (currentChapter > 1) {
-      setCurrentChapter(prev => prev - 1);
+      params.set('book', currentBook);
+      params.set('chapter', currentChapter - 1);
     } else if (currentBookIndex > 0) {
       const prevBook = navigationBooks[currentBookIndex - 1];
-      setCurrentBook(prevBook.id);
-      setCurrentChapter(prevBook.chapters);
+      params.set('book', prevBook.id);
+      params.set('chapter', prevBook.chapters);
+    } else {
+      return;
     }
+    navigate(`/reader?${params.toString()}`);
   };
 
   if (loading) return (
@@ -393,23 +522,13 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
           <div className="px-6 py-3 border-b border-taupe/10 dark:border-soft-white/5 flex items-center gap-6 overflow-x-auto no-scrollbar bg-white/30 dark:bg-black/10">
             <div className="flex items-center gap-3 whitespace-nowrap">
               <span className="text-[10px] uppercase tracking-widest opacity-40 font-black">Scroll:</span>
-              <select value={leftVersion} onChange={(e) => handleVersionChange(e.target.value, 'left')} className="bg-transparent border-none text-sm font-bold focus:ring-0 cursor-pointer text-gold pr-6">
-                {versions.map(t => (
-                  <option key={t.id} value={t.id} className="dark:bg-midnight">{t.abbreviation} {t.tier === 'premium' && !profile?.isPremium ? '🔒' : ''}</option>
-                ))}
-              </select>
+              <VersionSelector versions={versions} currentVersion={leftVersion} onChange={handleVersionChange} side="left" profile={profile} />
             </div>
-            {rightVersion && (
-              <div className="flex items-center gap-3 whitespace-nowrap border-l border-taupe/20 pl-6">
-                <span className="text-[10px] uppercase tracking-widest opacity-40 font-black">Sync:</span>
-                <select value={rightVersion} onChange={(e) => handleVersionChange(e.target.value, 'right')} className="bg-transparent border-none text-sm font-bold focus:ring-0 cursor-pointer text-gold pr-6">
-                  <option value="" className="dark:bg-midnight">— None —</option>
-                  {versions.map(t => (
-                    <option key={t.id} value={t.id} className="dark:bg-midnight">{t.abbreviation} {t.tier === 'premium' && !profile?.isPremium ? '🔒' : ''}</option>
-                  ))}
-                </select>
-              </div>
-            )}
+            
+            <div className="flex items-center gap-3 whitespace-nowrap border-l border-taupe/20 pl-6">
+              <span className="text-[10px] uppercase tracking-widest opacity-40 font-black">Parallel:</span>
+              <VersionSelector versions={versions} currentVersion={rightVersion} onChange={handleVersionChange} side="right" profile={profile} />
+            </div>
           </div>
 
           <div ref={scrollContainerRef} className="flex-1 overflow-y-auto p-6 md:p-12 scripture-container bg-parchment dark:bg-midnight bible-texture relative">

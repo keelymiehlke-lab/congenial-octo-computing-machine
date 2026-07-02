@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "description": "Story Companion content for Genesis 1-11 (Primeval History). Narrative retellings with inline verse references for the StoryCompanion component.",
+  "companion": "Story",
+  "content_type": "narrative",
+  "stories": [
+    {
+      "id": "gen-creation",
+      "title": "Let There Be Light",
+      "passage": "Genesis 1:1-2:3",
+      "chapters": "1-2",
+      "sections": [
+        {
+          "heading": "The First Day",
+          "verses": "1:1-5",
+          "paragraphs": [
+            "Before the beginning, there was only God — Father, Spirit, Word — dwelling in perfect love. And there was nothing else. No light. No time. No sky. No sea. No creature to sing, no ear to hear, no eye to see. ¹ In the beginning, God created the heavens and the earth. ² The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters.",
+            "Then God spoke. Not a loud shout. Not a whispered secret. A word — calm, deliberate, full of purpose — and the darkness heard it. ³ 'Let there be light,' God said. And light exploded into existence. Not from the sun or moon (they were not yet made), but from the mouth of God Himself. ⁴ God saw that the light was good. And He separated the light from the darkness. ⁵ He called the light Day, and the darkness He called Night. Evening came, and morning came — the first day."
+          ]
+        },
+        {
+          "heading": "The Second and Third Days",
+          "verses": "1:6-13",
+          "paragraphs": [
+            "⁶ On the second day, God spoke again, and a vast expanse appeared — a great dome of sky, dividing the waters below from the waters above. ⁷ God made the expanse and called it Heaven.",
+            "⁸ On the third day, God gathered the waters beneath the sky into one place. Dry land appeared — mountains thrust upward, valleys sank low. ⁹ He called the dry ground Earth, and the gathered waters He called Seas. And God saw that it was good. ¹⁰ Then He spoke again, and the land burst into green life: grass springing from the soil, herbs yielding seed, fruit trees laden with every kind of fruit — each according to its kind. And God saw that it was good. ¹¹ Evening came, and morning came — the third day."
+          ]
+        },
+        {
+          "heading": "The Fourth and Fifth Days",
+          "verses": "1:14-23",
+          "paragraphs": [
+            "¹² On the fourth day, God made lights in the sky: the greater light to rule the day — the sun, blazing like a king's crown — and the lesser light to rule the night — the moon, silver and gentle — and the stars, countless diamonds scattered across the velvet dark. ¹³ They were set as signs for seasons, days, and years. The fourth day was good.",
+            "¹⁴ On the fifth day, God filled the waters with swarms of living creatures — whales breaching in the deep, dolphins arcing through waves, fish glittering in every color. He filled the sky with birds — eagles soaring on thermals, sparrows darting through branches. ¹⁵ God blessed them: 'Be fruitful and multiply.' The fifth day was good."
+          ]
+        },
+        {
+          "heading": "The Sixth Day: The Image of God",
+          "verses": "1:24-31",
+          "paragraphs": [
+            "¹⁶ On the sixth day, God made the creatures of the land — cattle grazing in meadows, lions prowling through grass, insects crawling and humming. Each according to its kind. And God saw that it was good.",
+            "¹⁷ But one thing remained. The masterpiece was not yet made. God said, 'Let us make man in our image, after our likeness.' The triune God consulted. The divine council deliberated. ¹⁸ So God created man in His own image; male and female He created them. He blessed them and gave them dominion over every living thing. ¹⁹ And God saw everything that He had made, and behold, it was very good. Evening came, and morning came — the sixth day."
+          ]
+        },
+        {
+          "heading": "The Seventh Day: God Rests",
+          "verses": "2:1-3",
+          "paragraphs": [
+            "²⁰ Thus the heavens and the earth were finished, and all the host of them. ²¹ On the seventh day, God finished His work. He rested — not because He was weary, but because the work was complete, perfect, and very good. ²² He blessed the seventh day and made it holy, establishing a rhythm of work and rest for all of creation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gen-garden",
+      "title": "The Garden of Eden",
+      "passage": "Genesis 2:4-25",
+      "chapters": "2",
+      "sections": [
+        {
+          "heading": "The Man and the Garden",
+          "verses": "2:4-17",
+          "paragraphs": [
+            "¹ These are the generations of the heavens and the earth when they were created. ² The Lord God formed the man from the dust of the ground — particles of earth, clay, soil — and breathed into his nostrils the breath of life. The man became a living soul.",
+            "³ The Lord God planted a garden in a place called Eden, in the east — a paradise of beauty and abundance. ⁴ He made every tree that is pleasant to the sight and good for food to spring up from the ground. In the middle of the garden stood two trees loaded with significance: the Tree of Life, and the Tree of the Knowledge of Good and Evil. ⁵ A river flowed out of Eden to water the garden, and from there it divided into four headwaters: Pishon, Gihon, Tigris, and Euphrates.",
+            "⁶ The Lord God took the man and put him in the Garden of Eden to work it and keep it. Work was not the curse — it was the gift of purpose. ⁷ And God commanded the man, saying, 'You may eat freely from every tree in the garden, but of the Tree of the Knowledge of Good and Evil you shall not eat, for in the day that you eat of it, you shall surely die.' In paradise itself, there was a boundary. A test. A choice."
+          ]
+        },
+        {
+          "heading": "The Woman: Bone of My Bones",
+          "verses": "2:18-25",
+          "paragraphs": [
+            "⁸ The Lord God said, 'It is not good that the man should be alone. I will make him a helper suitable for him.' ⁹ So God formed every beast of the field and every bird of the heavens and brought them to the man to see what he would call them. Whatever the man called every living creature, that was its name. But among all the animals, no helper was found suitable for him.",
+            "¹⁰ So the Lord God caused a deep sleep to fall upon the man. While he slept, God took one of his ribs and closed up its place with flesh. ¹¹ And the rib that the Lord God had taken from the man He made into a woman. He brought her to the man.",
+            "¹² When Adam awoke and saw her, he broke into poetry: 'This at last is bone of my bones and flesh of my flesh; she shall be called Woman, because she was taken out of Man.' ¹³ Therefore a man shall leave his father and his mother and hold fast to his wife, and they shall become one flesh. They were both naked, the man and his wife, and were not ashamed. It was the innocence of perfect love, untouched by sin or fear."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gen-fall",
+      "title": "The Serpent's Whisper",
+      "passage": "Genesis 3",
+      "chapters": "3",
+      "sections": [
+        {
+          "heading": "The Temptation",
+          "verses": "3:1-7",
+          "paragraphs": [
+            "¹ The serpent was more crafty than any beast of the field that the Lord God had made. He came to the woman and spoke, his voice smooth as oil: 'Did God actually say, “You shall not eat of any tree in the garden”?'",
+            "² Eve answered the serpent. 'We may eat of the fruit of the trees in the garden, ³ but God said, “You shall not eat of the fruit of the tree that is in the midst of the garden, neither shall you touch it, lest you die.”'",
+            "⁴ The serpent hissed his denial of God's word: 'You will not surely die. ⁵ For God knows that when you eat of it, your eyes will be opened, and you will be like God, knowing good and evil.' The lie was subtle: doubt God's goodness, distrust His motive, reach for what He has withheld.",
+            "⁶ The woman looked at the tree. It was good for food. It was a delight to the eyes. It was desired to make one wise. She took its fruit and ate. She gave also to her husband who was with her, and he ate. ⁷ In that moment, their eyes were opened. But they did not see glory — they saw their own nakedness and were ashamed. They sewed fig leaves together and made themselves coverings."
+          ]
+        },
+        {
+          "heading": "The Hiding and the Calling",
+          "verses": "3:8-13",
+          "paragraphs": [
+            "⁸ When they heard the sound of the Lord God walking in the garden in the cool of the day, the man and his wife hid themselves from His presence among the trees. The One who had walked with them in friendship was now avoided in fear. Sin always creates distance.",
+            "⁹ The Lord God called to the man: 'Where are you?' It was not a question of location but of relationship. God knew where Adam hid; He wanted Adam to know where he had fallen. ¹⁰ Adam answered: 'I heard the sound of you in the garden, and I was afraid, because I was naked, and I hid myself.' Fear had entered the human heart for the first time.",
+            "¹¹ God asked: 'Who told you that you were naked? Have you eaten of the tree of which I commanded you not to eat?' ¹² Adam deflected: 'The woman whom you gave to be with me, she gave me fruit of the tree, and I ate.' The blame shifted from himself to Eve, and ultimately to God. ¹³ The Lord God said to the woman, 'What is this that you have done?' She answered: 'The serpent deceived me, and I ate.'"
+          ]
+        },
+        {
+          "heading": "The Curse and the Promise",
+          "verses": "3:14-19",
+          "paragraphs": [
+            "¹⁴ The Lord God pronounced judgment on the serpent: 'Cursed are you above all livestock. On your belly you shall go, and dust you shall eat all the days of your life. ¹⁵ I will put enmity between you and the woman, and between your offspring and her offspring. He shall bruise your head, and you shall bruise his heel.' This was the first promise of the gospel — the protoevangelium. One would come from the woman who would crush the serpent's head, though it would cost Him His life.",
+            "¹⁶ To the woman God said: 'I will surely multiply your pain in childbearing; in pain you shall bring forth children. Your desire shall be contrary to your husband, but he shall rule over you.'",
+            "¹⁷ To Adam He said: 'Cursed is the ground because of you. In pain you shall eat of it all the days of your life. ¹⁸ Thorns and thistles it shall bring forth for you. ¹⁹ By the sweat of your face you shall eat bread, till you return to the ground, for out of it you were taken. For you are dust, and to dust you shall return.' The harmony of creation was shattered. Work became toil. Birth became pain. Life would end in death."
+          ]
+        },
+        {
+          "heading": "The Expulsion",
+          "verses": "3:20-24",
+          "paragraphs": [
+            "²⁰ Adam named his wife Eve, because she was the mother of all the living. Even in judgment, Adam believed the promise — that life would come through the woman.",
+            "²¹ The Lord God made garments of skin for Adam and his wife and clothed them. An animal died to cover their shame — the first sacrifice, pointing toward the Lamb who would one day take away the sin of the world.",
+            "²² God said: 'Behold, the man has become like one of us in knowing good and evil. Now, lest he reach out his hand and take also of the tree of life and eat and live forever —' ²³ He sent him out from the Garden of Eden to work the ground from which he was taken. ²⁴ He drove the man out. At the east of the garden He placed the cherubim and a flaming sword that turned every way to guard the way to the tree of life. The way back to Eden was closed. But the way forward — toward redemption — had already begun."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gen-cain-abel",
+      "title": "The First Brothers",
+      "passage": "Genesis 4",
+      "chapters": "4",
+      "sections": [
+        {
+          "heading": "Two Offerings, Two Hearts",
+          "verses": "4:1-5",
+          "paragraphs": [
+            "¹ Adam knew Eve his wife, and she conceived and bore Cain, saying, 'I have gotten a man with the help of the Lord.' ² Then she bore his brother Abel. Abel was a keeper of sheep, and Cain was a worker of the ground.",
+            "³ In the course of time, Cain brought to the Lord an offering of the fruit of the ground. ⁴ Abel also brought of the firstborn of his flock and of their fat portions. The Lord had regard for Abel and his offering, ⁵ but for Cain and his offering He had no regard. The text does not tell us that Cain's fruit was inferior; it tells us his heart was not right. By faith Abel offered a better sacrifice than Cain. Cain brought the fruit of a cursed ground; Abel brought blood — a substitute pointing toward the ultimate sacrifice.",
+            "So Cain was very angry, and his face fell. Anger burned in his chest, hot and dark."
+          ]
+        },
+        {
+          "heading": "Sin at the Door",
+          "verses": "4:6-7",
+          "paragraphs": [
+            "⁶ The Lord spoke to Cain — gently, directly, with the patience of a father: 'Why are you angry, and why has your face fallen? ⁷ If you do well, will you not be accepted? And if you do not do well, sin is crouching at the door. Its desire is contrary to you, but you must rule over it.'",
+            "The image is vivid: sin is a wild beast, crouching, waiting, ready to spring. The door of Cain's heart was open, and sin was ready to enter. But Cain was not powerless. God gave him the choice and the strength to rule over it."
+          ]
+        },
+        {
+          "heading": "The First Murder",
+          "verses": "4:8-10",
+          "paragraphs": [
+            "⁸ Cain spoke to his brother Abel. 'Let us go out to the field.' Perhaps Abel walked alongside him, unsuspecting — talking about his lambs or the weather or their aging parents. The fields were quiet. The sun was high. And then Cain turned, raised his hands, and struck his brother down. The first murder. The first human death. Not at the hand of God, but at the hand of a brother. The ground drank Abel's blood.",
+            "⁹ The Lord came to Cain in the stillness: 'Where is Abel your brother?' God knew. He always knows. But He asked, giving Cain a chance to confess. Cain shrugged: 'I do not know. Am I my brother's keeper?' His question echoes through every generation. The answer is always yes. ¹⁰ God said: 'What have you done? The voice of your brother's blood is crying to me from the ground.'"
+          ]
+        },
+        {
+          "heading": "The Mark of Mercy",
+          "verses": "4:11-16",
+          "paragraphs": [
+            "¹¹ God pronounced judgment: Cain was cursed from the ground that had drunk his brother's blood. ¹² The soil that once yielded fruit would now resist his labor. He would be a fugitive and a wanderer on the earth.",
+            "¹³ Cain cried out: 'My punishment is greater than I can bear. ¹⁴ Whoever finds me will kill me.' ¹⁵ But even in judgment, God showed mercy. The Lord put a mark on Cain — a sign of protection — declaring that whoever killed Cain would suffer vengeance sevenfold.",
+            "¹⁶ Cain went out from the presence of the Lord and settled in the land of Nod, east of Eden. He built a city. His descendants became musicians, metalworkers, and herders. Civilization continued, but the shadow of the first murder never lifted. Yet God was not done. He gave Adam and Eve another son, Seth, and through Seth the line of faith continued."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gen-flood",
+      "title": "The Flood and the Ark",
+      "passage": "Genesis 6-9",
+      "chapters": "6-9",
+      "sections": [
+        {
+          "heading": "The Wickedness of Man",
+          "verses": "6:1-8",
+          "paragraphs": [
+            "¹ When man began to multiply on the face of the land, the sons of God saw that the daughters of man were attractive, and they took as their wives any they chose. ² The Nephilim were on the earth in those days — giants, heroes of old, men of renown. But renown is not righteousness.",
+            "³ The Lord said, 'My Spirit shall not abide in man forever, for he is flesh; his days shall be 120 years.' A period of grace was declared before judgment would fall.",
+            "⁴ The Lord saw that the wickedness of man was great in the earth, and that every intention of the thoughts of his heart was only evil continually. ⁵ It grieved Him to His heart. The God who had called creation 'very good' now looked upon what sin had done to it, and He was grieved. ⁶ The Lord said, 'I will blot out man whom I have created from the face of the land.' ⁷ But one man found favor in the eyes of the Lord — Noah."
+          ]
+        },
+        {
+          "heading": "The Ark",
+          "verses": "6:9-22",
+          "paragraphs": [
+            "⁸ Noah was a righteous man, blameless in his generation. He walked with God. In a world drowning in violence, Noah walked with the God who would soon judge that world. ⁹ God spoke to Noah and gave him impossible instructions: 'Make yourself an ark of gopher wood. Make rooms in the ark, and cover it inside and out with pitch. It shall be 300 cubits long, 50 cubits wide, and 30 cubits high. Make a roof, a door, and three decks.'",
+            "¹¹ God declared: 'I have determined to make an end of all flesh, for the earth is filled with violence. Behold, I will bring a flood of waters upon the earth to destroy all flesh.' ¹² But God established His covenant with Noah. 'You shall come into the ark, you and your sons, your wife, and your sons' wives with you.' ¹³ And Noah did all that God commanded him. For decades — perhaps a century — Noah built the ark on dry land, a preacher of righteousness in a world that refused to listen."
+          ]
+        },
+        {
+          "heading": "The Flood",
+          "verses": "7:1-24",
+          "paragraphs": [
+            "¹ Then the Lord said to Noah, 'Come into the ark, you and all your household, for I have seen that you are righteous before me.' ²–³ The animals came — clean animals seven by seven, unclean animals two by two, male and female. They walked peaceably, guided by the hand of God. Lions walked beside lambs. Wolves passed by goats.",
+            "⁴–⁵ Noah and his family entered the ark. And the Lord shut him in. The door of mercy was closed from the outside by the hand of God. ⁶–⁷ Then the fountains of the great deep burst forth. The windows of heaven opened. Rain fell for forty days and forty nights. ⁸ The waters rose. The ark floated on the face of the waters. ⁹ Every living thing on dry ground died. But the ark was safe — carried by the very judgment that destroyed the world.",
+            "¹⁰ The waters prevailed on the earth 150 days. Every mountain was covered. Everything that had the breath of life in its nostrils died."
+          ]
+        },
+        {
+          "heading": "The New Beginning",
+          "verses": "8:1-9:17",
+          "paragraphs": [
+            "¹ But God remembered Noah. He sent a wind over the earth, and the waters subsided. ² The ark came to rest on the mountains of Ararat. ³–⁴ Noah opened the window. He sent out a raven — it flew back and forth. He sent out a dove — it found no resting place. Seven days later, the dove returned with a freshly plucked olive leaf. The waters had receded. ⁵ The dove did not return. The world was clean again.",
+            "⁶ Noah stepped out onto the damp ground. The world smelled of wet earth and new possibilities. He built an altar and offered burnt offerings. As the sweet aroma rose, God promised: 'I will never again curse the ground because of man.' ⁷ God established His covenant: 'While the earth remains, seedtime and harvest, cold and heat, summer and winter, day and night, shall not cease.' ⁸–⁹ He set the rainbow in the cloud as the sign of His covenant — a bow laid down, a promise that never again would a flood destroy the earth."
+          ]
+        },
+        {
+          "heading": "The Covenant with Noah",
+          "verses": "9:1-17",
+          "paragraphs": [
+            "¹ God blessed Noah and his sons and said to them, 'Be fruitful and multiply and fill the earth.' ² The fear of man was placed upon every animal. ³ 'Every moving thing that lives shall be food for you. And as I gave you the green plants, I give you everything. ⁴ But you shall not eat flesh with its life, that is, its blood. ⁵ And for your lifeblood I will require a reckoning: from every beast I will require it, and from man. Whoever sheds the blood of man, by man shall his blood be shed, for God made man in His own image.'",
+            "⁶ God established the rainbow as the sign of the covenant — the promise that judgment would never again come by water. The rainbow stretched across the sky as a reminder of mercy that triumphs over judgment. One day, judgment would come by fire. And one day, there would be another ark — the cross, the only place of safety for all who would enter."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gen-babel",
+      "title": "The Tower of Babel",
+      "passage": "Genesis 11:1-9",
+      "chapters": "11",
+      "sections": [
+        {
+          "heading": "One Language, One Plan",
+          "verses": "11:1-4",
+          "paragraphs": [
+            "¹ Now the whole earth had one language and the same words. After the flood, humanity was united in speech and purpose. They journeyed eastward and found a plain in the land of Shinar — the ancient land of Babylon, in Mesopotamia — and settled there.",
+            "² They said to one another: 'Come, let us make bricks and burn them thoroughly.' They had brick for stone and bitumen for mortar. Human technology had advanced again. ³ Then they said: 'Come, let us build ourselves a city and a tower with its top in the heavens. Let us make a name for ourselves, lest we be dispersed over the face of the whole earth.'",
+            "The tower was likely a ziggurat — a stepped temple tower reaching toward the sky, common in Mesopotamian cities. But the heart of the project was rebellion: 'Let us make a name for ourselves.' They did not want to fill the earth as God had commanded. They wanted to gather, to centralize, to exalt themselves. Babel was humanity's attempt to be like God — the first was the forbidden fruit; this was a tower of human pride."
+          ]
+        },
+        {
+          "heading": "The Lord Scatters",
+          "verses": "11:5-9",
+          "paragraphs": [
+            "⁴ The Lord came down to see the city and the tower that the children of man had built. The irony is beautiful: they were building a tower to reach heaven, and God had to 'come down' even to see it. Their tower was nothing to the One who dwells in the highest heavens.",
+            "⁵ The Lord said, 'Behold, they are one people, and they have all one language, and this is only the beginning of what they will do. Nothing that they propose to do will now be impossible for them. ⁶ Come, let us go down and there confuse their language, so that they may not understand one another's speech.'",
+            "God's intervention was both judgment and mercy. It was judgment — their proud project was halted. But it was also mercy — He scattered them to fill the earth as He had commanded. What they would not do willingly, He accomplished through confusion.",
+            "⁷ So the Lord dispersed them from there over the face of all the earth. They stopped building the city. ⁸ Therefore its name was called Babel, because there the Lord confused the language of all the earth. And from there the Lord scattered them abroad over the face of all the earth.",
+            "The name Babel sounds like the Hebrew word for 'confusion,' but it also echoes the name of Babylon — the city that would later become the archetypal enemy of God's people. The Tower of Babel stands as a monument to human pride and a reminder that the only way to heaven is not by building our own tower, but by the stairway that Jacob would later see — the ladder whose top reached to heaven, the Son of Man who would bridge the gap between earth and heaven."
+          ]
+        }
+      ]
+    }
+  ]
+}
