@@ -358,10 +358,15 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
       return;
     }
     
-    const params = new URLSearchParams(location.search);
-    params.set('book', currentBook);
-    params.set('chapter', currentChapter);
+    // In-place swap — update state directly, no page navigation
+    if (side === 'left') {
+      setLeftVersion(val);
+    } else {
+      setRightVersion(val || null);
+    }
     
+    // Sync URL quietly without triggering React Router navigation
+    const params = new URLSearchParams(location.search);
     if (side === 'left') {
       params.set('v1', val);
       if (rightVersion) params.set('v2', rightVersion);
@@ -369,8 +374,7 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
       params.set('v1', leftVersion);
       params.set('v2', val || 'none');
     }
-    
-    navigate(`/reader?${params.toString()}`);
+    window.history.replaceState(null, '', `#/reader?${params.toString()}`);
   };
 
   const goToNextChapter = () => {
