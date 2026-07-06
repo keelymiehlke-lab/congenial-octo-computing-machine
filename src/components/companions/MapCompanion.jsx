@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
+import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import {
   MapPin,
   Info,
@@ -9,14 +9,16 @@ import {
   X,
   ChevronDown,
   Clock,
-  Landmark
+  Landmark,
+  Camera,
+  Globe
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MapContainer, TileLayer, Marker, Popup, Polyline, useMap } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 
-// Fix Leaflet icon paths for Vite
+// Fix Leaflet icon paths
 delete L.Icon.Default.prototype._getIconUrl;
 L.Icon.Default.mergeOptions({
   iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
@@ -27,15 +29,11 @@ L.Icon.Default.mergeOptions({
 const JOURNEY_ROUTES = {
   abraham: {
     name: "Abraham's Journey", color: '#D4AF37',
-    points: [[30.9646,46.1044],[36.8667,39.0333],[36.2,36.15],[34.55,38.2667],[32.5,35.0],[31.7,35.2],[31.525,34.45],[30.0,31.25]]
+    points: [[30.962,46.103],[36.866,39.033],[36.2,36.15],[34.55,38.267],[32.5,35.0],[31.7,35.2],[31.525,34.45],[30.0,31.25]]
   },
   exodus: {
     name: 'Exodus Route', color: '#C0392B',
     points: [[30.0,31.25],[30.6,32.3],[29.5,33.0],[28.5,34.0],[29.5,35.0],[28.5,33.9]]
-  },
-  paul: {
-    name: "Paul's First Journey", color: '#3498DB',
-    points: [[34.9,32.5],[34.8,32.5],[34.95,33.4],[35.15,33.7],[35.2,34.0],[35.3,33.5]]
   }
 };
 
@@ -55,19 +53,21 @@ const TYPE_COLORS = {
   imperial_city: { color: '#E74C3C', label: 'Imperial City' },
 };
 
+const HISTORICAL_PERIODS = [
+  { id: 'all', label: 'All Periods' },
+  { id: 'patriarchal', label: 'Patriarchal (2000-1500 BC)' },
+  { id: 'exodus', label: 'Exodus / Conquest (1500-1200 BC)' },
+  { id: 'monarchy', label: 'Monarchy (1050-586 BC)' },
+  { id: 'exilic', label: 'Exilic / Post-Exilic (586-400 BC)' },
+  { id: 'intertestamental', label: 'Intertestamental (400-4 BC)' },
+  { id: 'roman', label: 'Roman Period (63 BC-AD 476)' },
+];
+
 function createIcon(bgColor, text) {
   return L.divIcon({
     className: '',
     html: `<div style="width:30px;height:30px;background:${bgColor};border:3px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;font-size:11px;color:white;font-weight:bold;cursor:pointer;">${text}</div>`,
-    iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -18],
-  });
-}
-
-function createEventIcon(color) {
-  return L.divIcon({
-    className: '',
-    html: `<div style="width:20px;height:20px;background:${color};border:2px solid #fff;border-radius:4px;box-shadow:0 2px 6px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;font-size:9px;color:white;font-weight:bold;cursor:pointer;">&#9881;</div>`,
-    iconSize: [20, 20], iconAnchor: [10, 10], popupAnchor: [0, -14],
+    iconSize: [30,30], iconAnchor: [15,15], popupAnchor: [0,-18],
   });
 }
 
@@ -75,9 +75,15 @@ function MapBoundsFitter({ bounds }) {
   const map = useMap();
   useEffect(() => {
     if (bounds && bounds.length > 1) {
-      try { map.fitBounds(bounds, { padding: [40, 40] }); } catch (e) {}
+      try { map.fitBounds(bounds, { padding: [40,40] }); } catch (e) {}
     }
   }, [bounds, map]);
+  return null;
+}
+
+function getCoords(loc) {
+  if (loc.latitude != null && loc.longitude != null) return [loc.latitude, loc.longitude];
+  if (loc.coordinates && Array.isArray(loc.coordinates) && loc.coordinates.length >= 2) return [loc.coordinates[0], loc.coordinates[1]];
   return null;
 }
 
@@ -86,10 +92,10 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
   const [findings, setFindings] = useState([]);
   const [historicalData, setHistoricalData] = useState(null);
   const [selectedLoc, setSelectedLoc] = useState(null);
-  const [selectedFinding, setSelectedFinding] = useState(null);
   const [activeLayer, setActiveLayer] = useState('biblical');
   const [activeRoute, setActiveRoute] = useState(null);
   const [layerFilter, setLayerFilter] = useState(null);
+  const [historicalPeriod, setHistoricalPeriod] = useState('all');
   const [loading, setLoading] = useState(true);
   const [showRouteDropdown, setShowRouteDropdown] = useState(false);
 
@@ -108,7 +114,7 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
 
   const locationMarkers = useMemo(() => {
     const filtered = layerFilter ? locations.filter(l => l.type === layerFilter) : locations;
-    return filtered.filter(l => l.latitude && l.longitude);
+    return filtered.filter(l => getCoords(l) !== null);
   }, [locations, layerFilter]);
 
   const routeBounds = useMemo(() => {
@@ -119,13 +125,11 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
 
   const handleMarkerClick = useCallback((loc) => {
     setSelectedLoc(loc);
-    setSelectedFinding(null);
   }, []);
 
-  const handleEventClick = useCallback((event) => {
-    setSelectedFinding(event);
-    setSelectedLoc(null);
-  }, []);
+  const layerLabel = activeLayer === 'biblical' ? 'Biblical World — Ancient Near East'
+    : activeLayer === 'historical' ? 'Historical Development Overlay'
+    : 'Modern Middle East — Today';
 
   if (loading) return (
     <div className="p-8 text-center animate-pulse opacity-50">
@@ -134,55 +138,41 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
     </div>
   );
 
-  const archaeologicalSummary = historicalData?.archaeological_summary;
-  const mapRegions = historicalData?.map_regions || [];
-  const timelineAlignments = historicalData?.timeline_alignments || [];
-
   return (
     <div className="flex flex-col h-full">
-      {/* Layer Switcher — Biblical / Historical / Modern */}
+      {/* Layer Switcher */}
       <div className="flex bg-taupe/10 p-1 m-4 rounded-lg">
         <button
-          onClick={() => { setActiveLayer('biblical'); setSelectedLoc(null); setSelectedFinding(null); }}
+          onClick={() => { setActiveLayer('biblical'); setSelectedLoc(null); }}
           className={`flex-1 py-1.5 rounded-md text-[10px] font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-1.5 ${activeLayer === 'biblical' ? 'bg-gold text-white shadow-md' : 'opacity-60'}`}
-        >
-          <Book size={14} /> Biblical
-        </button>
+        ><Book size={14} /> Biblical</button>
         <button
-          onClick={() => { setActiveLayer('historical'); setSelectedLoc(null); setSelectedFinding(null); }}
+          onClick={() => { setActiveLayer('historical'); setSelectedLoc(null); }}
           className={`flex-1 py-1.5 rounded-md text-[10px] font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-1.5 ${activeLayer === 'historical' ? 'bg-gold text-white shadow-md' : 'opacity-60'}`}
-        >
-          <Clock size={14} /> Historical
-        </button>
+        ><Clock size={14} /> Historical</button>
         <button
-          onClick={() => { setActiveLayer('modern'); setSelectedLoc(null); setSelectedFinding(null); }}
+          onClick={() => { setActiveLayer('modern'); setSelectedLoc(null); }}
           className={`flex-1 py-1.5 rounded-md text-[10px] font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-1.5 ${activeLayer === 'modern' ? 'bg-gold text-white shadow-md' : 'opacity-60'}`}
-        >
-          <MapPin size={14} /> Modern
-        </button>
+        ><MapPin size={14} /> Modern</button>
       </div>
 
       <div className="flex-1 overflow-y-auto custom-scrollbar px-4 pb-8">
-        {/* Layer-specific filter controls */}
+        {/* Layer-aware header */}
+        <h3 className="font-serif text-sm font-bold mb-3 text-center opacity-70">{layerLabel}</h3>
+
+        {/* Layer-specific controls */}
         {activeLayer === 'biblical' && (
           <div className="flex flex-wrap gap-1.5 mb-3">
-            <button
-              onClick={() => setLayerFilter(null)}
+            <button onClick={() => setLayerFilter(null)}
               className={`px-2.5 py-1 text-[8px] font-bold uppercase tracking-wider rounded-full border transition-all ${!layerFilter ? 'bg-gold text-white border-gold' : 'bg-white/50 dark:bg-black/20 border-taupe/20 opacity-60 hover:opacity-100'}`}
-            >
-              <Layers size={10} className="inline mr-1" /> All ({locations.length})
-            </button>
+            ><Layers size={10} className="inline mr-1" /> All ({locations.length})</button>
             {Object.entries(TYPE_COLORS).map(([key, val]) => {
               const count = locations.filter(l => l.type === key).length;
               if (count === 0) return null;
               return (
-                <button
-                  key={key}
-                  onClick={() => setLayerFilter(key === layerFilter ? null : key)}
+                <button key={key} onClick={() => setLayerFilter(key === layerFilter ? null : key)}
                   className={`px-2.5 py-1 text-[8px] font-bold uppercase tracking-wider rounded-full border transition-all ${layerFilter === key ? 'bg-gold text-white border-gold' : 'bg-white/50 dark:bg-black/20 border-taupe/10 opacity-60 hover:opacity-100'}`}
-                >
-                  {val.label} ({count})
-                </button>
+                >{val.label} ({count})</button>
               );
             })}
           </div>
@@ -190,54 +180,43 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
 
         {activeLayer === 'historical' && (
           <div className="flex flex-wrap gap-1.5 mb-3">
-            {archaeologicalSummary && (
-              <div className="w-full mb-1 p-2 rounded-lg bg-gold/[0.03] border border-gold/10">
-                <p className="text-[9px] leading-relaxed opacity-70">{archaeologicalSummary}</p>
-              </div>
-            )}
-            <span className="text-[8px] uppercase tracking-widest font-bold opacity-40 px-1 py-1">Archaeological Findings ({findings.length})</span>
+            {HISTORICAL_PERIODS.map(p => (
+              <button key={p.id} onClick={() => setHistoricalPeriod(p.id)}
+                className={`px-2.5 py-1 text-[8px] font-bold uppercase tracking-wider rounded-full border transition-all ${historicalPeriod === p.id ? 'bg-gold text-white border-gold' : 'bg-white/50 dark:bg-black/20 border-taupe/10 opacity-60 hover:opacity-100'}`}
+              >{p.label}</button>
+            ))}
           </div>
         )}
 
         {activeLayer === 'modern' && (
           <div className="flex flex-wrap gap-1.5 mb-3">
-            <span className="text-[8px] uppercase tracking-widest font-bold opacity-40 px-1 py-1">Modern geography context for {locations.length} locations</span>
+            <span className="text-[8px] uppercase tracking-widest font-bold opacity-40 px-1 py-1">
+              Modern geography data for {locations.length} locations
+            </span>
           </div>
         )}
 
-        {/* Journey Selector (shown for Biblical & Historical) */}
+        {/* Journey Selector (Biblical & Historical) */}
         {(activeLayer === 'biblical' || activeLayer === 'historical') && (
           <div className="relative mb-3">
-            <button
-              onClick={() => setShowRouteDropdown(!showRouteDropdown)}
+            <button onClick={() => setShowRouteDropdown(!showRouteDropdown)}
               className="w-full flex items-center justify-between gap-2 px-3 py-2 text-[10px] font-bold uppercase tracking-wider rounded-lg bg-white/50 dark:bg-black/20 border border-taupe/20 hover:border-gold transition-all"
             >
-              <span className="flex items-center gap-2">
-                <Route size={14} className="text-gold" />
-                {activeRoute ? JOURNEY_ROUTES[activeRoute].name : 'Select Journey Route'}
-              </span>
+              <span className="flex items-center gap-2"><Route size={14} className="text-gold" />{activeRoute ? JOURNEY_ROUTES[activeRoute].name : 'Select Journey Route'}</span>
               <ChevronDown size={14} className={`transition-transform ${showRouteDropdown ? 'rotate-180' : ''}`} />
             </button>
             <AnimatePresence>
               {showRouteDropdown && (
-                <motion.div
-                  initial={{ opacity: 0, y: -5 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -5 }}
+                <motion.div initial={{ opacity: 0, y: -5 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -5 }}
                   className="absolute top-full left-0 right-0 mt-1 bg-white dark:bg-midnight border border-taupe/20 rounded-xl shadow-xl z-20 overflow-hidden"
                 >
                   <button onClick={() => { setActiveRoute(null); setShowRouteDropdown(false); }}
                     className={`w-full text-left px-3 py-2 text-[10px] font-bold uppercase tracking-wider hover:bg-gold/5 transition-all ${!activeRoute ? 'bg-gold/10 text-gold' : ''}`}
                   >None</button>
                   {Object.entries(JOURNEY_ROUTES).map(([key, route]) => (
-                    <button
-                      key={key}
-                      onClick={() => { setActiveRoute(key); setShowRouteDropdown(false); }}
+                    <button key={key} onClick={() => { setActiveRoute(key); setShowRouteDropdown(false); }}
                       className={`w-full text-left px-3 py-2 text-[10px] font-bold uppercase tracking-wider hover:bg-gold/5 transition-all flex items-center gap-2 ${activeRoute === key ? 'bg-gold/10 text-gold' : ''}`}
-                    >
-                      <span className="w-2 h-2 rounded-full" style={{ backgroundColor: route.color }} />
-                      {route.name}
-                    </button>
+                    ><span className="w-2 h-2 rounded-full" style={{backgroundColor: route.color}} /> {route.name}</button>
                   ))}
                 </motion.div>
               )}
@@ -246,242 +225,208 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
         )}
 
         {/* Map */}
-        <div className="w-full aspect-[4/3] rounded-2xl border-2 border-taupe/20 overflow-hidden shadow-lg z-0" style={{ minHeight: '280px' }}>
-          <MapContainer center={[32, 37]} zoom={5} minZoom={3} maxZoom={10} className="w-full h-full" zoomControl={false}>
-            <TileLayer
-              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-            />
+        <div className="w-full aspect-[4/3] rounded-2xl border-2 border-taupe/20 overflow-hidden shadow-lg z-0" style={{minHeight:'280px'}}>
+          <MapContainer center={[32,37]} zoom={5} minZoom={3} maxZoom={10} className="w-full h-full" zoomControl={false}>
+            <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
             <MapBoundsFitter bounds={routeBounds} />
 
-            {/* Biblical Layer: Location Markers */}
+            {/* Biblical: location markers */}
             {activeLayer === 'biblical' && locationMarkers.map((loc) => {
+              const coords = getCoords(loc);
+              if (!coords) return null;
               const typeInfo = TYPE_COLORS[loc.type] || { color: '#D4AF37' };
               return (
-                <Marker
-                  key={loc.id}
-                  position={[loc.latitude, loc.longitude]}
-                  icon={createIcon(typeInfo.color, loc.name.charAt(0).toUpperCase())}
+                <Marker key={loc.id} position={coords} icon={createIcon(typeInfo.color, loc.name.charAt(0).toUpperCase())}
                   eventHandlers={{ click: () => handleMarkerClick(loc) }}
                 >
-                  <Popup>
-                    <div style={{ fontFamily: 'serif', minWidth: 180 }}>
-                      <strong style={{ fontSize: 14 }}>{loc.name}</strong>
-                      <div style={{ fontSize: 10, opacity: 0.6, marginTop: 2 }}>
-                        {typeInfo.label}{loc.modern_country ? ` — ${loc.modern_country}` : ''}
-                      </div>
-                      <p style={{ fontSize: 12, marginTop: 6, lineHeight: 1.4 }}>
-                        {loc.description?.length > 120 ? loc.description.substring(0, 120) + '...' : loc.description || ''}
-                      </p>
-                    </div>
-                  </Popup>
+                  <Popup><div style={{fontFamily:'serif',minWidth:180}}>
+                    <strong style={{fontSize:14}}>{loc.ancientName || loc.name}</strong>
+                    <div style={{fontSize:10,opacity:0.6,marginTop:2}}>{typeInfo.label}{loc.modernCountry ? ` — ${loc.modernCountry}` : ''}</div>
+                    <p style={{fontSize:12,marginTop:6,lineHeight:1.4}}>{loc.description?.substring(0,120)}...</p>
+                  </div></Popup>
                 </Marker>
               );
             })}
 
-            {/* Historical Layer: Archaeology findings */}
-            {activeLayer === 'historical' && findings.filter(f => f.latitude && f.longitude).map((f) => (
-              <Marker
-                key={f.id}
-                position={[f.latitude, f.longitude]}
-                icon={createEventIcon('#D4AF37')}
-                eventHandlers={{ click: () => handleEventClick(f) }}
-              >
-                <Popup>
-                  <div style={{ fontFamily: 'serif', minWidth: 180 }}>
-                    <strong style={{ fontSize: 14 }}>{f.name}</strong>
-                    {f.era && <div style={{ fontSize: 10, opacity: 0.6, marginTop: 2 }}>{f.era}</div>}
-                    <p style={{ fontSize: 12, marginTop: 6 }}>
-                      {f.significance?.substring(0, 120)}...
-                    </p>
-                  </div>
-                </Popup>
-              </Marker>
-            ))}
+            {/* Historical: markers with sepia/bronze tones */}
+            {activeLayer === 'historical' && locationMarkers.map((loc) => {
+              const coords = getCoords(loc);
+              if (!coords) return null;
+              return (
+                <Marker key={loc.id} position={coords} icon={createIcon('#A67B5B', loc.name.charAt(0))}
+                  eventHandlers={{ click: () => handleMarkerClick(loc) }}
+                >
+                  <Popup><div style={{fontFamily:'serif',minWidth:180}}>
+                    <strong style={{fontSize:14}}>{loc.ancientName || loc.name}</strong>
+                    <div style={{fontSize:10,opacity:0.6,marginTop:2}}>{loc.region}</div>
+                    <p style={{fontSize:12,marginTop:6,lineHeight:1.4}}>{loc.archaeology?.substring(0,100)}...</p>
+                  </div></Popup>
+                </Marker>
+              );
+            })}
 
-            {/* Modern Layer: Location markers with modern focus */}
-            {activeLayer === 'modern' && locationMarkers.map((loc) => (
-              <Marker
-                key={loc.id}
-                position={[loc.latitude, loc.longitude]}
-                icon={createIcon('#3498DB', loc.name.charAt(0).toUpperCase())}
-                eventHandlers={{ click: () => handleMarkerClick(loc) }}
-              >
-                <Popup>
-                  <div style={{ fontFamily: 'serif', minWidth: 180 }}>
-                    <strong style={{ fontSize: 14 }}>{loc.name}</strong>
-                    <div style={{ fontSize: 10, opacity: 0.6, marginTop: 2 }}>
-                      {loc.modern_country || loc.type}
-                    </div>
-                    {loc.ancient_region && <div style={{ fontSize: 10, opacity: 0.4, marginTop: 2 }}>{loc.ancient_region}</div>}
-                  </div>
-                </Popup>
-              </Marker>
-            ))}
+            {/* Modern: blue/gray markers */}
+            {activeLayer === 'modern' && locationMarkers.map((loc) => {
+              const coords = getCoords(loc);
+              if (!coords) return null;
+              return (
+                <Marker key={loc.id} position={coords} icon={createIcon('#5D6D7E', loc.name.charAt(0))}
+                  eventHandlers={{ click: () => handleMarkerClick(loc) }}
+                >
+                  <Popup><div style={{fontFamily:'serif',minWidth:180}}>
+                    <strong style={{fontSize:14}}>{loc.name}</strong>
+                    <div style={{fontSize:10,opacity:0.6,marginTop:2}}>{loc.modernCountry}{loc.modernCity ? ` — ${loc.modernCity}` : ''}</div>
+                    {loc.population && <div style={{fontSize:10,opacity:0.4,marginTop:2}}>{loc.population}</div>}
+                  </div></Popup>
+                </Marker>
+              );
+            })}
 
-            {/* Journey Route Polyline */}
+            {/* Journey Route */}
             {activeRoute && JOURNEY_ROUTES[activeRoute] && (
-              <Polyline
-                positions={JOURNEY_ROUTES[activeRoute].points}
-                pathOptions={{ color: JOURNEY_ROUTES[activeRoute].color, weight: 3, opacity: 0.8, dashArray: '8, 8' }}
-              />
+              <Polyline positions={JOURNEY_ROUTES[activeRoute].points}
+                pathOptions={{color: JOURNEY_ROUTES[activeRoute].color, weight: 3, opacity: 0.8, dashArray: '8, 8'}} />
             )}
           </MapContainer>
         </div>
 
-        {!selectedLoc && !selectedFinding && locationMarkers.length > 0 && (
-          <p className="text-[9px] uppercase tracking-widest text-center opacity-30 mt-3">
-            Click a {activeLayer === 'historical' ? 'artifact' : 'marker'} to view details
-          </p>
+        {!selectedLoc && locationMarkers.length > 0 && (
+          <p className="text-[9px] uppercase tracking-widest text-center opacity-30 mt-3">Click a marker to view details</p>
         )}
 
         {/* Detail Panel */}
         <AnimatePresence>
-          {(selectedLoc || selectedFinding) && (
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: 20 }}
+          {selectedLoc && (
+            <motion.div initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} exit={{opacity:0,y:20}}
               className="mt-4 p-5 bg-gold/5 border border-gold/20 rounded-2xl space-y-4"
             >
-              {/* Location details */}
-              {selectedLoc && (
+              <div className="flex justify-between items-start">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-gold/20 flex items-center justify-center">
+                    <MapPin className="text-gold" size={20} />
+                  </div>
+                  <div>
+                    <h3 className="font-serif text-lg font-bold">{activeLayer === 'modern' ? selectedLoc.name : (selectedLoc.ancientName || selectedLoc.name)}</h3>
+                    {selectedLoc.region && <span className="text-[9px] uppercase tracking-wider opacity-50 font-bold">{selectedLoc.region}</span>}
+                  </div>
+                </div>
+                <button onClick={() => setSelectedLoc(null)} className="p-1.5 hover:bg-gold/10 rounded-full transition-colors"><X size={16} /></button>
+              </div>
+
+              {/* Biblical layer detail */}
+              {activeLayer === 'biblical' && (
                 <>
-                  <div className="flex justify-between items-start">
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl bg-gold/20 flex items-center justify-center">
-                        <MapPin className="text-gold" size={20} />
-                      </div>
-                      <div>
-                        <h3 className="font-serif text-lg font-bold">{selectedLoc.name}</h3>
-                        {selectedLoc.type && (
-                          <span className="text-[9px] uppercase tracking-wider opacity-50 font-bold">
-                            {TYPE_COLORS[selectedLoc.type]?.label || selectedLoc.type}
-                          </span>
-                        )}
+                  <p className="text-sm leading-relaxed opacity-80">{selectedLoc.description}</p>
+                  {selectedLoc.archaeology && (
+                    <div className="p-3 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                      <h4 className="text-[9px] font-bold uppercase tracking-widest text-gold mb-1.5 flex items-center gap-1"><Landmark size={12} /> Archaeology</h4>
+                      <p className="text-[11px] leading-relaxed opacity-70">{selectedLoc.archaeology}</p>
+                    </div>
+                  )}
+                  {selectedLoc.scriptureReferences?.length > 0 && (
+                    <div className="pt-3 border-t border-gold/10">
+                      <h4 className="text-[9px] font-bold uppercase tracking-widest text-gold mb-2">Scripture References</h4>
+                      <div className="flex flex-wrap gap-1.5">
+                        {selectedLoc.scriptureReferences.map((ref, i) => (
+                          <span key={i} className="px-2 py-1 bg-gold/10 text-gold text-[9px] font-bold rounded-lg border border-gold/20">{ref}</span>
+                        ))}
                       </div>
                     </div>
-                    <button onClick={() => setSelectedLoc(null)} className="p-1.5 hover:bg-gold/10 rounded-full transition-colors"><X size={16} /></button>
+                  )}
+                  {/* Timeline indicator */}
+                  {selectedLoc.scriptureReferences?.length > 0 && (
+                    <div className="pt-2">
+                      <span className="text-[8px] font-mono opacity-40">Timeline: {selectedLoc.scriptureReferences[0]}</span>
+                    </div>
+                  )}
+                  {/* Buttons */}
+                  <div className="flex gap-3 pt-2">
+                    <button disabled className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/50 dark:bg-black/20 border border-taupe/20 text-[10px] font-bold uppercase tracking-wider opacity-40 cursor-not-allowed">
+                      📖 Story Mode <span className="text-[7px] opacity-60">(Coming soon)</span>
+                    </button>
+                    <button disabled className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/50 dark:bg-black/20 border border-taupe/20 text-[10px] font-bold uppercase tracking-wider opacity-40 cursor-not-allowed">
+                      🎥 Documentary Mode <span className="text-[7px] opacity-60">(Coming soon)</span>
+                    </button>
                   </div>
-
-                  {activeLayer === 'biblical' && (
-                    <>
-                      <p className="text-sm leading-relaxed opacity-80">{selectedLoc.description}</p>
-                      {selectedLoc.ancient_region && (
-                        <div className="flex items-center gap-2"><Compass size={12} className="opacity-40 shrink-0" /><span className="text-[10px] opacity-60">{selectedLoc.ancient_region}</span></div>
-                      )}
-                      {selectedLoc.related_scriptures?.length > 0 && (
-                        <div className="pt-3 border-t border-gold/10">
-                          <h4 className="text-[9px] font-bold uppercase tracking-widest text-gold mb-2 flex items-center gap-1.5"><Book size={12} /> Scripture References</h4>
-                          <div className="flex flex-wrap gap-1.5">
-                            {selectedLoc.related_scriptures.map((ref, i) => (
-                              <span key={i} className="px-2 py-1 bg-gold/10 text-gold text-[9px] font-bold rounded-lg border border-gold/20">{ref}</span>
-                            ))}
-                          </div>
-                        </div>
-                      )}
-                      {/* Archaeology for location */}
-                      {findings.filter(f => f.location && selectedLoc.name.toLowerCase().includes(f.location.split(',')[0].trim().toLowerCase())).slice(0, 2).map(f => (
-                        <div key={f.id} className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10 mt-2">
-                          <p className="text-[11px] font-bold flex items-center gap-1"><Landmark size={12} className="text-gold" /> {f.name}</p>
-                          <p className="text-[10px] opacity-60 mt-0.5">{f.significance?.substring(0, 80)}</p>
-                        </div>
-                      ))}
-                    </>
-                  )}
-
-                  {activeLayer === 'modern' && (
-                    <>
-                      <div className="grid grid-cols-2 gap-3">
-                        {selectedLoc.modern_country && (
-                          <div className="p-3 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                            <span className="text-[8px] uppercase tracking-widest opacity-40 font-bold">Country</span>
-                            <p className="text-sm font-medium mt-0.5">{selectedLoc.modern_country}</p>
-                          </div>
-                        )}
-                        {selectedLoc.ancient_region && (
-                          <div className="p-3 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                            <span className="text-[8px] uppercase tracking-widest opacity-40 font-bold">Ancient Region</span>
-                            <p className="text-sm font-medium mt-0.5">{selectedLoc.ancient_region}</p>
-                          </div>
-                        )}
-                      </div>
-                      <p className="text-sm leading-relaxed opacity-80 pt-3 border-t border-taupe/10">{selectedLoc.description}</p>
-                    </>
-                  )}
                 </>
               )}
 
-              {/* Finding detail (Historical layer) */}
-              {selectedFinding && (
+              {/* Historical layer detail */}
+              {activeLayer === 'historical' && (
                 <>
-                  <div className="flex justify-between items-start">
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl bg-gold/20 flex items-center justify-center">
-                        <Landmark className="text-gold" size={20} />
-                      </div>
-                      <div>
-                        <h3 className="font-serif text-lg font-bold">{selectedFinding.name}</h3>
-                        {selectedFinding.era && <span className="text-[9px] uppercase tracking-widest opacity-50 font-bold">{selectedFinding.era}</span>}
-                      </div>
+                  <p className="text-sm leading-relaxed opacity-80">{selectedLoc.description}</p>
+                  {selectedLoc.archaeology && (
+                    <div className="p-3 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                      <h4 className="text-[9px] font-bold uppercase tracking-widest text-gold mb-1.5 flex items-center gap-1"><Landmark size={12} /> Archaeological Significance</h4>
+                      <p className="text-[11px] leading-relaxed opacity-70">{selectedLoc.archaeology}</p>
                     </div>
-                    <button onClick={() => setSelectedFinding(null)} className="p-1.5 hover:bg-gold/10 rounded-full transition-colors"><X size={16} /></button>
-                  </div>
-                  <p className="text-sm leading-relaxed opacity-80">{selectedFinding.significance}</p>
-                  {selectedFinding.description && <p className="text-xs italic opacity-60">{selectedFinding.description}</p>}
-                  {selectedFinding.location && (
-                    <div className="flex items-center gap-2"><MapPin size={12} className="opacity-40" /><span className="text-[10px] opacity-60">{selectedFinding.location}</span></div>
                   )}
-                  {selectedFinding.related_scriptures?.length > 0 && (
+                  {selectedLoc.scriptureReferences?.length > 0 && (
                     <div className="pt-3 border-t border-gold/10">
-                      <h4 className="text-[9px] font-bold uppercase tracking-widest text-gold mb-2 flex items-center gap-1.5"><Book size={12} /> Related Scriptures</h4>
+                      <h4 className="text-[9px] font-bold uppercase tracking-widest text-gold mb-2">Historical References</h4>
                       <div className="flex flex-wrap gap-1.5">
-                        {selectedFinding.related_scriptures.map((ref, i) => (
-                          <span key={i} className="px-2 py-1 bg-gold/10 text-gold text-[9px] font-bold rounded-lg border border-gold/20">{ref}</span>
+                        {selectedLoc.scriptureReferences.map((ref, i) => (
+                          <span key={i} className="px-2 py-1 bg-amber-600/10 text-amber-700 dark:text-amber-400 text-[9px] font-bold rounded-lg border border-amber-200/30">{ref}</span>
                         ))}
                       </div>
                     </div>
                   )}
                 </>
               )}
+
+              {/* Modern layer detail */}
+              {activeLayer === 'modern' && (
+                <>
+                  <div className="grid grid-cols-2 gap-3">
+                    {selectedLoc.modernCountry && (
+                      <div className="p-3 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                        <span className="text-[8px] uppercase tracking-widest opacity-40 font-bold">Country</span>
+                        <p className="text-sm font-medium mt-0.5">{selectedLoc.modernCountry}</p>
+                      </div>
+                    )}
+                    {selectedLoc.modernCity && (
+                      <div className="p-3 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                        <span className="text-[8px] uppercase tracking-widest opacity-40 font-bold">Modern City</span>
+                        <p className="text-sm font-medium mt-0.5">{selectedLoc.modernCity}</p>
+                      </div>
+                    )}
+                    {selectedLoc.population && (
+                      <div className="p-3 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                        <span className="text-[8px] uppercase tracking-widest opacity-40 font-bold">Population</span>
+                        <p className="text-[11px] font-medium mt-0.5">{selectedLoc.population}</p>
+                      </div>
+                    )}
+                    {selectedLoc.languages?.length > 0 && (
+                      <div className="p-3 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                        <span className="text-[8px] uppercase tracking-widest opacity-40 font-bold">Languages</span>
+                        <p className="text-[11px] font-medium mt-0.5">{selectedLoc.languages.join(', ')}</p>
+                      </div>
+                    )}
+                  </div>
+                  {selectedLoc.modernDescription && (
+                    <div className="pt-3 border-t border-taupe/10">
+                      <p className="text-sm leading-relaxed opacity-80">{selectedLoc.modernDescription}</p>
+                    </div>
+                  )}
+                  {/* Photo */}
+                  {selectedLoc.imageUrl ? (
+                    <div className="rounded-xl overflow-hidden border border-taupe/20">
+                      <img src={selectedLoc.imageUrl} alt={selectedLoc.name} className="w-full h-32 object-cover" />
+                    </div>
+                  ) : (
+                    <div className="flex items-center justify-center h-24 rounded-xl bg-white/30 dark:bg-black/20 border border-taupe/10 opacity-40">
+                      <Camera size={20} className="mr-2" /> Photo coming soon
+                    </div>
+                  )}
+                  {/* Current events button */}
+                  <button disabled className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-white/50 dark:bg-black/20 border border-taupe/20 text-[10px] font-bold uppercase tracking-wider opacity-40 cursor-not-allowed">
+                    <Globe size={14} /> Current Events <span className="text-[7px] opacity-60">(Coming soon)</span>
+                  </button>
+                </>
+              )}
             </motion.div>
           )}
         </AnimatePresence>
-
-        {/* Historical layer extras: timeline alignments */}
-        {activeLayer === 'historical' && !selectedLoc && !selectedFinding && timelineAlignments.length > 0 && (
-          <div className="mt-4 space-y-2">
-            <h4 className="text-[9px] font-bold uppercase tracking-widest opacity-40 flex items-center gap-1.5"><Clock size={12} /> Timeline Alignments</h4>
-            {timelineAlignments.slice(0, 5).map((item, i) => (
-              <div key={i} className="p-2.5 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                <div className="flex items-center gap-2">
-                  {item.date && <span className="text-[8px] font-mono font-bold px-1 py-0.5 bg-gold/10 text-gold rounded">{item.date}</span>}
-                  {item.period && <span className="text-[8px] font-bold uppercase tracking-wider opacity-40">{item.period}</span>}
-                </div>
-                {item.event && <p className="text-[11px] mt-1">{item.event}</p>}
-                {item.reference && <span className="text-[8px] font-mono opacity-40">{item.reference}</span>}
-              </div>
-            ))}
-            {timelineAlignments.length > 5 && (
-              <p className="text-[8px] uppercase tracking-widest text-center opacity-30">+ {timelineAlignments.length - 5} more</p>
-            )}
-          </div>
-        )}
-
-        {/* Modern layer extras: region cards */}
-        {activeLayer === 'modern' && !selectedLoc && mapRegions.length > 0 && (
-          <div className="mt-4 space-y-2">
-            <h4 className="text-[9px] font-bold uppercase tracking-widest opacity-40 flex items-center gap-1.5"><Compass size={12} /> Regions</h4>
-            <div className="grid grid-cols-2 gap-2">
-              {mapRegions.slice(0, 4).map((region, i) => (
-                <div key={i} className="p-2.5 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                  {region.name && <p className="text-[11px] font-bold">{region.name}</p>}
-                  {region.significance && <p className="text-[9px] opacity-60 mt-0.5">{region.significance.substring(0, 60)}</p>}
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
       </div>
     </div>
   );
