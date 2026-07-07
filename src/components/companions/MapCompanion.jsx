@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import {
-  MapPin, Info, Book, Compass, Route, X, ChevronDown, Clock, Landmark, Camera, Globe, Flag, Footprints, Navigation, Layers, Search, SlidersHorizontal, CalendarDays, Pyramid
+  MapPin, Info, Book, Compass, Route, X, ChevronDown, Clock, Landmark, Camera, Globe, Flag, Footprints, Navigation, Layers, Search, User, Map as MapIcon, Clock3, Sparkles, ChevronLeft, ChevronRight, ArrowRight, ScrollText, TreePine
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { MapContainer, TileLayer, Marker, Popup, Polyline, useMap } from 'react-leaflet';
@@ -16,41 +16,42 @@ L.Icon.Default.mergeOptions({
 });
 
 // ── Exploration Modes ──
-const EXPLORATION_MODES = [
-  { id: 'journeys', label: 'Journeys', icon: Route, description: 'Follow biblical journeys' },
-  { id: 'explore', label: 'Explore', icon: Search, description: 'Browse all locations' },
-  { id: 'timeline', label: 'Timeline', icon: CalendarDays, description: 'Historical periods' },
-  { id: 'archaeology', label: 'Archaeology', icon: Pyramid, description: 'Archaeological findings' },
-  { id: 'modern', label: 'Modern', icon: Globe, description: 'Modern geography' },
+const EXPLORE_MODES = [
+  { id: 'journey', label: 'Journey', icon: Route, desc: 'Follow biblical routes' },
+  { id: 'person', label: 'Person', icon: User, desc: 'By biblical characters' },
+  { id: 'place', label: 'Place', icon: MapPin, desc: 'Single-location deep dive' },
+  { id: 'period', label: 'Time Period', icon: Clock3, desc: 'By historical era' },
+  { id: 'free', label: 'Free Explore', icon: Sparkles, desc: 'All markers visible' },
 ];
 
-// ── Journey Definitions ──
-const JOURNEYS = {
+// ── Journey Routes ──
+const JOURNEY_ROUTES = {
   abraham: {
-    id: 'abraham', name: "Abraham's Journey", color: '#D4AF37',
+    id: 'abraham', name: "Abraham's Journey", color: '#D4AF37', emoji: '🌟',
     subtitle: 'From Ur to the Promised Land', book: 'Genesis', chapters: '11–25',
     stopIds: ['ur', 'haran', 'shechem', 'bethel', 'hebron', 'gerar', 'beersheba', 'moriah'],
+    icon: '🌟',
   },
   jacob: {
-    id: 'jacob', name: "Jacob's Journey", color: '#2ECC71',
+    id: 'jacob', name: "Jacob's Journey", color: '#2ECC71', emoji: '🌿',
     subtitle: 'From Beersheba to Peniel and Back', book: 'Genesis', chapters: '28–35',
     stopIds: ['beersheba', 'bethel', 'jabbok_peniel', 'shechem', 'hebron'],
+    icon: '🌿',
   },
   exodus: {
-    id: 'exodus', name: 'Exodus Route', color: '#C0392B',
+    id: 'exodus', name: 'Exodus Route', color: '#C0392B', emoji: '🔥',
     subtitle: 'From Egypt to Mount Sinai', book: 'Exodus', chapters: '12–19',
     stopIds: ['egypt_goshen', 'wilderness_param', 'moriah'],
+    icon: '🔥',
   },
 };
 
 const HISTORICAL_PERIODS = [
-  { id: 'all', label: 'All Periods', color: '#D4AF37' },
-  { id: 'patriarchal', label: 'Patriarchal (2000–1500 BC)', color: '#8B6914' },
-  { id: 'exodus', label: 'Exodus / Conquest (1500–1200 BC)', color: '#C0392B' },
-  { id: 'monarchy', label: 'Monarchy (1050–586 BC)', color: '#2E86C1' },
-  { id: 'exilic', label: 'Exilic / Post-Exilic (586–400 BC)', color: '#7F8C8D' },
-  { id: 'intertestamental', label: 'Intertestamental (400–4 BC)', color: '#1ABC9C' },
-  { id: 'roman', label: 'Roman Period (63 BC–AD 476)', color: '#E74C3C' },
+  { id: 'patriarchal', label: 'Patriarchal', dateRange: '2000–1500 BC', color: '#8B6914', icon: '🌅', desc: 'Abraham, Isaac, Jacob — the founding families' },
+  { id: 'exodus', label: 'Exodus / Conquest', dateRange: '1500–1200 BC', color: '#C0392B', icon: '🔥', desc: 'Moses, Joshua, the Promised Land' },
+  { id: 'monarchy', label: 'Monarchy', dateRange: '1050–586 BC', color: '#2E86C1', icon: '👑', desc: 'Saul, David, Solomon — the united kingdom' },
+  { id: 'exilic', label: 'Exilic / Post-Exilic', dateRange: '586–400 BC', color: '#7F8C8D', icon: '📜', desc: 'Babylonian exile, return, rebuilding' },
+  { id: 'roman', label: 'Roman Period', dateRange: '63 BC–AD 476', color: '#E74C3C', icon: '🏛️', desc: 'Roman rule, Herodian dynasty, Jesus' },
 ];
 
 const TYPE_COLORS = {
@@ -69,11 +70,11 @@ const TYPE_COLORS = {
   imperial_city: { color: '#E74C3C', label: 'Imperial City' },
 };
 
-function createIcon(bgColor, text, size = 30) {
+function createIcon(bgColor, text, size = 30, extraClass = '') {
   const s = `${size}px`;
   return L.divIcon({
     className: '',
-    html: `<div style="width:${s};height:${s};background:${bgColor};border:3px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;font-size:11px;color:white;font-weight:bold;cursor:pointer;">${text}</div>`,
+    html: `<div style="width:${s};height:${s};background:${bgColor};border:3px solid #fff;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;font-size:11px;color:white;font-weight:bold;cursor:pointer;${extraClass}">${text}</div>`,
     iconSize: [size, size], iconAnchor: [size / 2, size / 2], popupAnchor: [0, -size / 2 - 2],
   });
 }
@@ -94,31 +95,49 @@ function getCoords(loc) {
   return null;
 }
 
+// ── Fuzzy location name → id matching ──
+function buildLocationMatcher(locations) {
+  const map = {};
+  locations.forEach(l => {
+    map[l.name.toLowerCase()] = l.id;
+    if (l.ancientName) map[l.ancientName.toLowerCase()] = l.id;
+    // Add word parts
+    const parts = l.name.toLowerCase().split(/[\s,()/]+/).filter(Boolean);
+    parts.forEach(p => { if (p.length > 2) map[p] = l.id; });
+    if (l.ancientName) {
+      const ancParts = l.ancientName.toLowerCase().split(/[\s,()/]+/).filter(Boolean);
+      ancParts.forEach(p => { if (p.length > 2) map[p] = l.id; });
+    }
+  });
+  return (name) => {
+    if (!name) return null;
+    const key = name.toLowerCase().trim();
+    if (map[key]) return map[key];
+    // Substring matching
+    for (const [k, id] of Object.entries(map)) {
+      if (key.includes(k) || k.includes(key)) return id;
+    }
+    return null;
+  };
+}
+
 const MapCompanion = ({ profile, currentBook, currentChapter }) => {
   const [locations, setLocations] = useState([]);
-  const [findings, setFindings] = useState([]);
+  const [characters, setCharacters] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Mode state
-  const [activeMode, setActiveMode] = useState('journeys');
+  // Mode
+  const [exploreMode, setExploreMode] = useState('journey');
 
-  // Journey state
-  const [selectedJourneyId, setSelectedJourneyId] = useState('abraham');
-  const [selectedStopIndex, setSelectedStopIndex] = useState(0);
-  const [showJourneyDropdown, setShowJourneyDropdown] = useState(false);
+  // Selection state
+  const [selectedJourneyId, setSelectedJourneyId] = useState(null);
+  const [selectedPersonId, setSelectedPersonId] = useState(null);
+  const [selectedPlaceId, setSelectedPlaceId] = useState(null);
+  const [selectedPeriodId, setSelectedPeriodId] = useState(null);
 
-  // Explore state
-  const [exploreSearch, setExploreSearch] = useState('');
-  const [exploreTypeFilter, setExploreTypeFilter] = useState(null);
-
-  // Timeline state
-  const [selectedPeriod, setSelectedPeriod] = useState('all');
-
-  // Archaeology state
-  const [selectedFindingId, setSelectedFindingId] = useState(null);
-
-  // Shared state
-  const [activeView, setActiveView] = useState('biblical');
+  // Navigation state
+  const [currentStopIndex, setCurrentStopIndex] = useState(0);
+  const [stopView, setStopView] = useState('scripture');
   const [selectedLoc, setSelectedLoc] = useState(null);
 
   const locationsById = useMemo(() => {
@@ -127,18 +146,22 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
     return map;
   }, [locations]);
 
+  const matchLocation = useMemo(() => buildLocationMatcher(locations), [locations]);
+
   useEffect(() => {
     Promise.all([
       fetch('/data/map_locations.json').then(r => r.json().catch(() => ({ locations: [] }))),
-      fetch('/data/archeology_findings.json').then(r => r.json().catch(() => ({ findings: [] }))),
-    ]).then(([mapData, archData]) => {
+      fetch('/data/character_profiles.json').then(r => r.json().catch(() => ({ characters: [] }))),
+    ]).then(([mapData, charData]) => {
       setLocations(mapData.locations || []);
-      setFindings(archData.findings || []);
+      setCharacters(charData.characters || []);
       setLoading(false);
     }).catch(() => setLoading(false));
   }, []);
 
-  // ── Derived data ──
+  // ── Derived data per mode ──
+
+  // Journey mode
   const selectedJourney = useMemo(() => JOURNEYS[selectedJourneyId], [selectedJourneyId]);
   const journeyStops = useMemo(() => {
     if (!selectedJourney) return [];
@@ -149,6 +172,38 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
     })).filter(s => s !== undefined);
   }, [selectedJourney, locationsById]);
 
+  // Person mode
+  const selectedPerson = useMemo(() => {
+    if (!selectedPersonId) return null;
+    return characters.find(c => c.id === selectedPersonId) || null;
+  }, [selectedPersonId, characters]);
+
+  const personStops = useMemo(() => {
+    if (!selectedPerson || !selectedPerson.locations) return [];
+    const matchedIds = new Set();
+    selectedPerson.locations.forEach(locName => {
+      const id = matchLocation(locName);
+      if (id) matchedIds.add(id);
+    });
+    const stops = [...matchedIds].map(id => locationsById[id]).filter(Boolean);
+    // Deduplicate by id
+    const seen = new Set();
+    return stops.filter(s => { if (seen.has(s.id)) return false; seen.add(s.id); return true; });
+  }, [selectedPerson, locationsById, matchLocation]);
+
+  // Place mode
+  const selectedPlace = useMemo(() => {
+    if (!selectedPlaceId) return null;
+    return locationsById[selectedPlaceId] || null;
+  }, [selectedPlaceId, locationsById]);
+
+  // Period mode
+  const periodLocations = useMemo(() => {
+    // All locations are relevant to some period; show all
+    return locations;
+  }, [locations]);
+
+  // ── Route polyline for journey mode ──
   const routePoints = useMemo(() => {
     if (!journeyStops.length) return [];
     return journeyStops.map(s => getCoords(s)).filter(Boolean);
@@ -162,56 +217,78 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
     return [[Math.min(...lats), Math.min(...lngs)], [Math.max(...lats), Math.max(...lngs)]];
   }, [routePoints]);
 
-  // Marker click handler — sets the selected location and switches to the detail view
+  // ── Current stop (for detail panel) ──
+  const currentStop = useMemo(() => {
+    if (selectedLoc) return selectedLoc;
+    if (exploreMode === 'journey' && journeyStops[currentStopIndex]) return journeyStops[currentStopIndex];
+    if (exploreMode === 'person' && personStops[currentStopIndex]) return personStops[currentStopIndex];
+    if (exploreMode === 'place' && selectedPlace) return selectedPlace;
+    return null;
+  }, [selectedLoc, exploreMode, journeyStops, currentStopIndex, personStops, selectedPlace]);
+
+  const totalStops = useMemo(() => {
+    if (exploreMode === 'journey') return journeyStops.length;
+    if (exploreMode === 'person') return personStops.length;
+    return 1;
+  }, [exploreMode, journeyStops, personStops]);
+
+  // ── Handlers ──
   const handleMarkerClick = useCallback((loc) => {
     setSelectedLoc(loc);
-    // If in journey mode, also update the stop index
-    if (activeMode === 'journeys') {
+    // Sync stop index if in journey or person mode
+    if (exploreMode === 'journey') {
       const idx = journeyStops.findIndex(s => s.id === loc.id);
-      if (idx >= 0) setSelectedStopIndex(idx);
+      if (idx >= 0) setCurrentStopIndex(idx);
     }
-  }, [activeMode, journeyStops]);
+    if (exploreMode === 'person') {
+      const idx = personStops.findIndex(s => s.id === loc.id);
+      if (idx >= 0) setCurrentStopIndex(idx);
+    }
+  }, [exploreMode, journeyStops, personStops]);
 
-  // ── Filtered locations per mode ──
-  const filteredLocations = useMemo(() => {
-    if (activeMode === 'journeys') {
-      return journeyStops;
-    }
-    if (activeMode === 'explore') {
-      let result = locations;
-      if (exploreTypeFilter) result = result.filter(l => l.type === exploreTypeFilter);
-      if (exploreSearch.trim()) {
-        const q = exploreSearch.toLowerCase();
-        result = result.filter(l =>
-          (l.name && l.name.toLowerCase().includes(q)) ||
-          (l.ancientName && l.ancientName.toLowerCase().includes(q)) ||
-          (l.region && l.region.toLowerCase().includes(q)) ||
-          (l.modernCountry && l.modernCountry.toLowerCase().includes(q))
-        );
-      }
-      return result;
-    }
-    if (activeMode === 'timeline') {
-      // Show all locations but filter could be applied per period
-      return locations;
-    }
-    if (activeMode === 'archaeology') {
-      return locations.filter(l => l.archaeology);
-    }
-    if (activeMode === 'modern') {
-      return locations;
-    }
-    return locations;
-  }, [activeMode, journeyStops, locations, exploreTypeFilter, exploreSearch]);
+  const handleSelectJourney = useCallback((id) => {
+    setSelectedJourneyId(id);
+    setCurrentStopIndex(0);
+    setSelectedLoc(null);
+  }, []);
 
-  // Selected location — for detail panel
-  const currentDetailStop = useMemo(() => {
-    if (selectedLoc) return selectedLoc;
-    if (activeMode === 'journeys' && journeyStops[selectedStopIndex]) return journeyStops[selectedStopIndex];
-    return null;
-  }, [selectedLoc, activeMode, journeyStops, selectedStopIndex]);
+  const handleSelectPerson = useCallback((id) => {
+    setSelectedPersonId(id);
+    setCurrentStopIndex(0);
+    setSelectedLoc(null);
+  }, []);
 
-  const modeLabel = EXPLORATION_MODES.find(m => m.id === activeMode)?.label || '';
+  const handleSelectPlace = useCallback((id) => {
+    setSelectedPlaceId(id);
+    setSelectedLoc(null);
+  }, []);
+
+  const handleSelectPeriod = useCallback((id) => {
+    setSelectedPeriodId(id === selectedPeriodId ? null : id);
+    setSelectedLoc(null);
+  }, [selectedPeriodId]);
+
+  const handleBack = useCallback(() => {
+    setSelectedJourneyId(null);
+    setSelectedPersonId(null);
+    setSelectedPlaceId(null);
+    setSelectedPeriodId(null);
+    setCurrentStopIndex(0);
+    setSelectedLoc(null);
+  }, []);
+
+  const handlePrev = useCallback(() => {
+    setCurrentStopIndex(i => Math.max(0, i - 1));
+    setSelectedLoc(null);
+  }, []);
+
+  const handleNext = useCallback(() => {
+    setCurrentStopIndex(i => Math.min(totalStops - 1, i + 1));
+    setSelectedLoc(null);
+  }, [totalStops]);
+
+  // ── Has a specific selection been made (showing detail)? ──
+  const hasSelection = selectedJourneyId || selectedPersonId || selectedPlaceId || selectedPeriodId;
 
   if (loading) return (
     <div className="p-8 text-center animate-pulse opacity-50">
@@ -222,350 +299,369 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
 
   return (
     <div className="flex flex-col h-full">
-      {/* ── Mode Switcher (5 modes) ── */}
+      {/* ── Mode Selector (5 pill buttons) ── */}
       <div className="flex bg-taupe/10 p-0.5 m-3 rounded-lg">
-        {EXPLORATION_MODES.map(mode => {
-          const isActive = activeMode === mode.id;
+        {EXPLORE_MODES.map(mode => {
+          const isActive = exploreMode === mode.id;
           const Icon = mode.icon;
           return (
-            <button
-              key={mode.id}
-              onClick={() => { setActiveMode(mode.id); setSelectedLoc(null); setSelectedFindingId(null); }}
-              className={`flex-1 py-1.5 rounded-md text-[8px] font-bold uppercase tracking-widest transition-all flex flex-col items-center gap-0.5 ${
+            <button key={mode.id} onClick={() => { setExploreMode(mode.id); handleBack(); }}
+              className={`flex-1 py-1.5 rounded-md text-[7px] font-bold uppercase tracking-widest transition-all flex flex-col items-center gap-0.5 ${
                 isActive ? 'bg-gold text-white shadow-md' : 'opacity-50 hover:opacity-80'
-              }`}
-              title={mode.description}
-            >
-              <Icon size={12} />
-              <span className="truncate">{mode.label}</span>
-            </button>
+              }`} title={mode.desc}
+            ><Icon size={11} /><span className="truncate">{mode.label}</span></button>
           );
         })}
       </div>
 
       <div className="flex-1 overflow-y-auto custom-scrollbar px-3 pb-8">
-        {/* ── MODE: Journeys ── */}
-        {activeMode === 'journeys' && (
-          <>
-            {/* Journey selector */}
-            <div className="relative mb-2">
-              <button
-                onClick={() => setShowJourneyDropdown(!showJourneyDropdown)}
-                className="w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-gold/10 dark:bg-gold/5 border border-gold/20 hover:border-gold/40 transition-all"
-              >
-                <span className="flex items-center gap-2">
-                  <Navigation size={14} className="text-gold" />
-                  <span className="font-bold text-[10px] uppercase tracking-wider">
-                    {selectedJourney ? selectedJourney.name : 'Select a Journey'}
-                  </span>
-                  {selectedJourney && (
-                    <span className="text-[7px] opacity-50 font-mono">{selectedJourney.book} {selectedJourney.chapters}</span>
-                  )}
-                </span>
-                <ChevronDown size={12} className={`text-gold transition-transform ${showJourneyDropdown ? 'rotate-180' : ''}`} />
-              </button>
-              <AnimatePresence>
-                {showJourneyDropdown && (
-                  <motion.div initial={{ opacity: 0, y: -5 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -5 }}
-                    className="absolute top-full left-0 right-0 mt-1 bg-white dark:bg-midnight border border-taupe/20 rounded-xl shadow-xl z-30 overflow-hidden"
-                  >
-                    <div className="p-1">
-                      {Object.values(JOURNEYS).map(j => (
-                        <button key={j.id} onClick={() => { setSelectedJourneyId(j.id); setSelectedStopIndex(0); setSelectedLoc(null); setShowJourneyDropdown(false); }}
-                          className={`w-full flex items-center gap-2 px-3 py-2 text-[9px] font-bold uppercase tracking-wider rounded-lg hover:bg-gold/5 transition-all ${selectedJourneyId === j.id ? 'bg-gold/10 text-gold' : ''}`}
-                        >
-                          <span className="w-2 h-2 rounded-full" style={{ backgroundColor: j.color }} />
-                          <span className="flex-1 text-left">{j.name}</span>
-                          <span className="text-[7px] opacity-40 font-mono">{j.stopIds.length} stops</span>
-                        </button>
-                      ))}
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
-
-            {/* Stop track */}
-            <div className="flex items-center gap-1 overflow-x-auto custom-scrollbar pb-2" style={{ scrollbarWidth: 'thin', scrollSnapType: 'x proximity' }}>
-              {journeyStops.map((stop, i) => {
-                const isSelected = i === selectedStopIndex && !selectedLoc;
-                const stopName = stop.ancientName || stop.name;
-                return (
-                  <button key={stop.id || i} onClick={() => { setSelectedStopIndex(i); setSelectedLoc(null); }}
-                    className={`flex-shrink-0 flex items-center gap-1 px-2 py-1 text-[8px] font-bold uppercase tracking-wider rounded-full border transition-all scroll-snap-align-start ${
-                      isSelected ? 'bg-gold text-white border-gold shadow-md' : 'bg-white/60 dark:bg-black/20 border-taupe/10 opacity-60 hover:opacity-100'
-                    }`}
-                  >
-                    <span className="text-[6px] opacity-70">{i + 1}.</span>
-                    <span>{stopName}</span>
-                  </button>
-                );
-              })}
-            </div>
-          </>
-        )}
-
-        {/* ── MODE: Explore ── */}
-        {activeMode === 'explore' && (
-          <div className="space-y-2 mb-2">
-            <div className="relative">
-              <Search size={12} className="absolute left-2.5 top-1/2 -translate-y-1/2 opacity-30" />
-              <input type="text" value={exploreSearch} onChange={e => setExploreSearch(e.target.value)}
-                placeholder="Search locations..."
-                className="w-full pl-7 pr-3 py-2 text-[10px] bg-white/50 dark:bg-black/20 border border-taupe/20 rounded-lg focus:border-gold focus:outline-none transition-colors"
-              />
-            </div>
-            <div className="flex flex-wrap gap-1">
-              <button onClick={() => setExploreTypeFilter(null)}
-                className={`px-2 py-1 text-[7px] font-bold uppercase tracking-wider rounded-full border transition-all ${!exploreTypeFilter ? 'bg-gold text-white border-gold' : 'bg-white/50 dark:bg-black/20 border-taupe/10 opacity-60 hover:opacity-100'}`}
-              >All ({locations.length})</button>
-              {Object.entries(TYPE_COLORS).map(([key, val]) => {
-                const count = locations.filter(l => l.type === key).length;
-                if (count === 0) return null;
-                return (
-                  <button key={key} onClick={() => setExploreTypeFilter(key === exploreTypeFilter ? null : key)}
-                    className={`px-2 py-1 text-[7px] font-bold uppercase tracking-wider rounded-full border transition-all ${exploreTypeFilter === key ? 'bg-gold text-white border-gold' : 'bg-white/50 dark:bg-black/20 border-taupe/10 opacity-60 hover:opacity-100'}`}
-                  >{val.label} ({count})</button>
-                );
-              })}
-            </div>
-          </div>
-        )}
-
-        {/* ── MODE: Timeline ── */}
-        {activeMode === 'timeline' && (
-          <div className="flex flex-wrap gap-1 mb-2">
-            {HISTORICAL_PERIODS.map(p => (
-              <button key={p.id} onClick={() => setSelectedPeriod(p.id)}
-                className={`px-2 py-1 text-[7px] font-bold uppercase tracking-wider rounded-full border transition-all ${selectedPeriod === p.id ? 'bg-gold text-white border-gold' : 'bg-white/50 dark:bg-black/20 border-taupe/10 opacity-60 hover:opacity-100'}`}
-              >{p.label}</button>
-            ))}
-          </div>
-        )}
-
-        {/* ── MODE: Archaeology ── */}
-        {activeMode === 'archaeology' && (
-          <div className="mb-2">
-            <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold mb-1.5">
-              {findings.filter(f => locationsById[f.locationId]?.archaeology).length} sites with archaeological findings
-            </p>
-          </div>
-        )}
-
-        {/* ── MODE: Modern ── */}
-        {activeMode === 'modern' && (
-          <div className="mb-2">
-            <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold">
-              {locations.filter(l => l.modernCountry).length} locations across {new Set(locations.filter(l => l.modernCountry).map(l => l.modernCountry)).size} modern countries
-            </p>
-          </div>
-        )}
-
-        {/* ── Map ── */}
-        <div className="w-full aspect-[4/3] rounded-2xl border-2 border-taupe/20 overflow-hidden shadow-lg z-0" style={{ minHeight: '220px' }}>
-          <MapContainer center={[32, 37]} zoom={5} minZoom={3} maxZoom={10} className="w-full h-full" zoomControl={false}>
-            <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
-            <MapBoundsFitter bounds={activeMode === 'journeys' ? routeBounds : null} />
-
-            {/* All location markers */}
-            {filteredLocations.map((loc) => {
-              const coords = getCoords(loc);
-              if (!coords) return null;
-              const isSelected = currentDetailStop && loc.id === currentDetailStop.id;
-              const typeInfo = TYPE_COLORS[loc.type] || { color: '#D4AF37' };
-              const markerColor = activeMode === 'modern' ? '#5D6D7E'
-                : activeMode === 'archaeology' ? '#A67B5B'
-                : activeMode === 'timeline' ? (selectedPeriod === 'all' ? typeInfo.color : '#7F8C8D')
-                : isSelected ? '#D4AF37' : typeInfo.color;
-
-              return (
-                <Marker key={loc.id} position={coords}
-                  icon={createIcon(markerColor, loc.name.charAt(0), isSelected ? 34 : 26)}
-                  eventHandlers={{ click: () => handleMarkerClick(loc) }}
+        {/* ── SELECTION VIEW (card grid) ── */}
+        {!hasSelection && exploreMode === 'journey' && (
+          <div className="space-y-2">
+            <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold px-1">Choose a journey</p>
+            <div className="grid grid-cols-1 gap-2">
+              {Object.values(JOURNEY_ROUTES).map(j => (
+                <button key={j.id} onClick={() => handleSelectJourney(j.id)}
+                  className="flex items-center gap-3 p-3 rounded-xl bg-white/60 dark:bg-black/20 border border-taupe/10 hover:border-gold/30 hover:bg-gold/[0.02] transition-all text-left"
                 >
-                  <Popup><div style={{ fontFamily: 'serif', minWidth: 160 }}>
-                    <strong style={{ fontSize: 14 }}>{loc.ancientName || loc.name}</strong>
-                    <div style={{ fontSize: 10, opacity: 0.6, marginTop: 2 }}>{loc.region}</div>
-                    <p style={{ fontSize: 12, marginTop: 6, lineHeight: 1.4 }}>{loc.description?.substring(0, 100)}...</p>
-                  </div></Popup>
-                </Marker>
-              );
-            })}
-
-            {/* Journey route polyline */}
-            {activeMode === 'journeys' && routePoints.length > 1 && (
-              <Polyline positions={routePoints}
-                pathOptions={{ color: selectedJourney?.color || '#D4AF37', weight: 3, opacity: 0.7, dashArray: '6, 6' }} />
-            )}
-          </MapContainer>
-        </div>
-
-        {!currentDetailStop && filteredLocations.length > 0 && (
-          <p className="text-[8px] uppercase tracking-widest text-center opacity-30 mt-2">Click a marker to view details</p>
+                  <span className="text-xl">{j.emoji}</span>
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-[11px] font-bold">{j.name}</span>
+                      <span className="px-1.5 py-0.5 text-[7px] font-mono bg-gold/10 rounded-full text-gold">{j.stopIds.length} stops</span>
+                    </div>
+                    <p className="text-[9px] opacity-50 mt-0.5">{j.subtitle}</p>
+                    <p className="text-[7px] opacity-30 font-mono mt-0.5">{j.book} {j.chapters}</p>
+                  </div>
+                  <ArrowRight size={14} className="opacity-30" />
+                </button>
+              ))}
+            </div>
+          </div>
         )}
 
-        {/* ── Detail Panel ── */}
-        {currentDetailStop && (
+        {!hasSelection && exploreMode === 'person' && (
+          <div className="space-y-2">
+            <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold px-1">Choose a character</p>
+            <div className="grid grid-cols-1 gap-2">
+              {characters.filter(c => c.locations && c.locations.length > 0).map(c => {
+                const matchedLocs = c.locations.map(l => matchLocation(l)).filter(Boolean);
+                if (matchedLocs.length === 0) return null;
+                return (
+                  <button key={c.id} onClick={() => handleSelectPerson(c.id)}
+                    className="flex items-center gap-3 p-3 rounded-xl bg-white/60 dark:bg-black/20 border border-taupe/10 hover:border-gold/30 hover:bg-gold/[0.02] transition-all text-left"
+                  >
+                    <div className="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center text-[13px] font-bold text-gold flex-shrink-0">
+                      {c.name.charAt(0)}
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <div className="flex items-center gap-1.5">
+                        <span className="text-[11px] font-bold">{c.name}</span>
+                        <span className="px-1.5 py-0.5 text-[7px] font-mono bg-gold/10 rounded-full text-gold">{matchedLocs.length} locations</span>
+                      </div>
+                      <p className="text-[9px] opacity-50 mt-0.5 truncate">{c.role}</p>
+                    </div>
+                    <ArrowRight size={14} className="opacity-30" />
+                  </button>
+                );
+              }).filter(Boolean)}
+            </div>
+          </div>
+        )}
+
+        {!hasSelection && exploreMode === 'place' && (
+          <div className="space-y-2">
+            <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold px-1">Choose a location</p>
+            <div className="grid grid-cols-1 gap-2">
+              {locations.map(l => (
+                <button key={l.id} onClick={() => handleSelectPlace(l.id)}
+                  className="flex items-center gap-3 p-3 rounded-xl bg-white/60 dark:bg-black/20 border border-taupe/10 hover:border-gold/30 hover:bg-gold/[0.02] transition-all text-left"
+                >
+                  <div className="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center flex-shrink-0">
+                    <MapPin size={14} className="text-gold" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-[11px] font-bold">{l.ancientName || l.name}</span>
+                    </div>
+                    <p className="text-[9px] opacity-50 mt-0.5">{l.region}{l.modernCountry ? ` — ${l.modernCountry}` : ''}</p>
+                  </div>
+                  <ArrowRight size={14} className="opacity-30" />
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {!hasSelection && exploreMode === 'period' && (
+          <div className="space-y-2">
+            <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold px-1">Choose a time period</p>
+            <div className="grid grid-cols-1 gap-2">
+              {HISTORICAL_PERIODS.map(p => (
+                <button key={p.id} onClick={() => handleSelectPeriod(p.id)}
+                  className="flex items-center gap-3 p-3 rounded-xl bg-white/60 dark:bg-black/20 border border-taupe/10 hover:border-gold/30 hover:bg-gold/[0.02] transition-all text-left"
+                >
+                  <span className="text-xl">{p.icon}</span>
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className="text-[11px] font-bold">{p.label}</span>
+                      <span className="px-1.5 py-0.5 text-[7px] font-mono bg-gold/10 rounded-full text-gold">{p.dateRange}</span>
+                    </div>
+                    <p className="text-[9px] opacity-50 mt-0.5">{p.desc}</p>
+                  </div>
+                  <ArrowRight size={14} className="opacity-30" />
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {!hasSelection && exploreMode === 'free' && (
+          <div className="mb-2">
+            <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold px-1">Tap any marker on the map</p>
+          </div>
+        )}
+
+        {/* ── DETAIL VIEW (after selection) ── */}
+        {hasSelection && (
           <>
-            {/* View Switcher (Biblical / Historical / Modern) */}
-            <div className="mt-3 mb-1">
-              <div className="flex items-center gap-2 mb-1">
-                <span className="text-[8px] uppercase tracking-widest font-bold opacity-40">
-                  {currentDetailStop.ancientName || currentDetailStop.name}
-                </span>
-                <span className="flex-1 border-t border-taupe/10" />
+            {/* Back button */}
+            <button onClick={handleBack}
+              className="flex items-center gap-1 text-[8px] uppercase tracking-widest font-bold opacity-40 hover:opacity-80 transition-all mb-2"
+            ><ChevronLeft size={12} /> Back to {EXPLORE_MODES.find(m => m.id === exploreMode)?.label}</button>
+
+            {/* Journey navigation bar */}
+            {(exploreMode === 'journey' || exploreMode === 'person') && totalStops > 1 && (
+              <div className="mb-3 p-3 rounded-xl bg-white/50 dark:bg-black/20 border border-taupe/10">
+                <div className="flex items-center justify-between mb-2">
+                  <span className="text-[8px] uppercase tracking-widest font-bold opacity-50">
+                    {exploreMode === 'journey' ? selectedJourney?.name : selectedPerson?.name}
+                  </span>
+                  <span className="text-[9px] font-mono opacity-40">
+                    Stop {currentStopIndex + 1} of {totalStops}
+                  </span>
+                </div>
+                {/* Progress bar */}
+                <div className="w-full h-1.5 rounded-full bg-taupe/10 mb-2 overflow-hidden">
+                  <div className="h-full rounded-full bg-gold transition-all duration-300"
+                    style={{ width: `${((currentStopIndex + 1) / totalStops) * 100}%` }} />
+                </div>
+                {/* Stop name */}
+                <p className="text-[10px] font-bold mb-2">
+                  {currentStop?.ancientName || currentStop?.name || 'Unknown location'}
+                </p>
+                {/* Previous / Next */}
+                <div className="flex gap-2">
+                  <button onClick={handlePrev} disabled={currentStopIndex === 0}
+                    className="flex-1 flex items-center justify-center gap-1 py-1.5 rounded-lg bg-white/60 dark:bg-black/20 border border-taupe/20 text-[8px] font-bold uppercase tracking-wider transition-all disabled:opacity-30 hover:bg-gold/5"
+                  ><ChevronLeft size={11} /> Previous</button>
+                  <button onClick={handleNext} disabled={currentStopIndex >= totalStops - 1}
+                    className="flex-1 flex items-center justify-center gap-1 py-1.5 rounded-lg bg-white/60 dark:bg-black/20 border border-taupe/20 text-[8px] font-bold uppercase tracking-wider transition-all disabled:opacity-30 hover:bg-gold/5"
+                  >Next <ChevronRight size={11} /></button>
+                </div>
               </div>
-              <div className="flex bg-taupe/10 p-0.5 rounded-lg">
-                {[
-                  { id: 'biblical', label: 'Biblical', icon: Book },
-                  { id: 'historical', label: 'Historical', icon: Clock },
-                  { id: 'modern', label: 'Modern', icon: Globe },
-                ].map(v => (
-                  <button key={v.id} onClick={() => setActiveView(v.id)}
-                    className={`flex-1 py-1.5 rounded-md text-[8px] font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-1 ${
-                      activeView === v.id ? 'bg-gold text-white shadow-md' : 'opacity-50 hover:opacity-80'
-                    }`}
-                  ><v.icon size={11} /> {v.label}</button>
-                ))}
+            )}
+
+            {/* Place or Period: show location name */}
+            {(exploreMode === 'place' || exploreMode === 'period') && currentStop && (
+              <div className="mb-3 p-3 rounded-xl bg-white/50 dark:bg-black/20 border border-taupe/10">
+                <p className="text-[10px] font-bold">{currentStop.ancientName || currentStop.name}</p>
+                <p className="text-[8px] opacity-40">{currentStop.region}</p>
               </div>
+            )}
+
+            {/* Map */}
+            <div className="w-full aspect-[4/3] rounded-2xl border-2 border-taupe/20 overflow-hidden shadow-lg z-0" style={{ minHeight: '200px' }}>
+              <MapContainer center={[32, 37]} zoom={5} minZoom={3} maxZoom={10} className="w-full h-full" zoomControl={false}>
+                <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+                <MapBoundsFitter bounds={exploreMode === 'journey' ? routeBounds : (currentStop ? [[currentStop.coordinates[0], currentStop.coordinates[1]], [currentStop.coordinates[0], currentStop.coordinates[1]]] : null)} />
+
+                {/* Journey route polyline */}
+                {exploreMode === 'journey' && routePoints.length > 1 && (
+                  <Polyline positions={routePoints}
+                    pathOptions={{ color: selectedJourney?.color || '#D4AF37', weight: 3, opacity: 0.7, dashArray: '6, 6' }} />
+                )}
+
+                {/* Person route polyline */}
+                {exploreMode === 'person' && personStops.length > 1 && (
+                  <Polyline positions={personStops.map(s => getCoords(s)).filter(Boolean)}
+                    pathOptions={{ color: '#2ECC71', weight: 3, opacity: 0.5, dashArray: '4, 6' }} />
+                )}
+
+                {/* Markers */}
+                {(exploreMode === 'free' ? locations : 
+                  exploreMode === 'journey' ? journeyStops :
+                  exploreMode === 'person' ? personStops :
+                  exploreMode === 'place' && currentStop ? [currentStop] :
+                  exploreMode === 'period' ? locations : []
+                ).map((loc) => {
+                  const coords = getCoords(loc);
+                  if (!coords) return null;
+                  const isCurrent = currentStop && loc.id === currentStop.id;
+                  const isPast = exploreMode === 'journey' && journeyStops.findIndex(s => s.id === loc.id) < currentStopIndex;
+                  const isFuture = exploreMode === 'journey' && journeyStops.findIndex(s => s.id === loc.id) > currentStopIndex;
+
+                  let color = TYPE_COLORS[loc.type]?.color || '#D4AF37';
+                  let size = 26;
+                  let extra = '';
+
+                  if (isCurrent) { color = '#D4AF37'; size = 34; extra = 'box-shadow:0 0 12px rgba(212,175,55,0.6) !important;'; }
+                  else if (isPast) { color = '#2ECC71'; size = 20; }
+                  else if (isFuture) { color = '#95A5A6'; size = 20; }
+
+                  return (
+                    <Marker key={loc.id} position={coords}
+                      icon={createIcon(color, loc.name.charAt(0), size, extra)}
+                      eventHandlers={{ click: () => handleMarkerClick(loc) }}
+                    >
+                      <Popup><div style={{ fontFamily: 'serif', minWidth: 160 }}>
+                        <strong style={{ fontSize: 14 }}>{loc.ancientName || loc.name}</strong>
+                        <div style={{ fontSize: 10, opacity: 0.6, marginTop: 2 }}>{loc.region}</div>
+                        <p style={{ fontSize: 12, marginTop: 6, lineHeight: 1.4 }}>{loc.description?.substring(0, 100)}...</p>
+                      </div></Popup>
+                    </Marker>
+                  );
+                })}
+              </MapContainer>
             </div>
 
-            {/* Content */}
-            <motion.div key={`${currentDetailStop.id}-${activeView}`} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
-              className="p-4 bg-gold/5 dark:bg-gold/[0.03] border border-gold/20 rounded-2xl space-y-3"
-            >
-              {/* Header */}
-              <div className="flex items-start gap-2.5">
-                <div className="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center flex-shrink-0">
-                  {activeView === 'biblical' ? <Book size={14} className="text-gold" />
-                    : activeView === 'historical' ? <Landmark size={14} className="text-gold" />
-                    : <Globe size={14} className="text-gold" />}
+            {/* ── Three View Pills ── */}
+            {currentStop && (
+              <div className="mt-3">
+                <div className="flex bg-taupe/10 p-0.5 rounded-lg">
+                  {[
+                    { id: 'scripture', label: 'Scripture', icon: Book },
+                    { id: 'history', label: 'History', icon: Landmark },
+                    { id: 'modern', label: 'Modern', icon: Globe },
+                  ].map(v => (
+                    <button key={v.id} onClick={() => setStopView(v.id)}
+                      className={`flex-1 py-1.5 rounded-md text-[8px] font-bold uppercase tracking-widest transition-all flex items-center justify-center gap-1 ${
+                        stopView === v.id ? 'bg-gold text-white shadow-md' : 'opacity-50 hover:opacity-80'
+                      }`}
+                    ><v.icon size={11} /> {v.label}</button>
+                  ))}
                 </div>
-                <div className="flex-1 min-w-0">
-                  <h3 className="font-serif text-sm font-bold truncate">
-                    {activeView === 'modern' ? currentDetailStop.name : (currentDetailStop.ancientName || currentDetailStop.name)}
-                  </h3>
-                  <div className="flex items-center gap-1.5 text-[7px] uppercase tracking-wider opacity-40 font-bold">
-                    <span>{currentDetailStop.region || 'Unspecified'}</span>
-                    {activeMode === 'journeys' && currentDetailStop.stopNumber && (
-                      <><span>·</span><span>Stop {currentDetailStop.stopNumber} of {journeyStops.length}</span></>
-                    )}
+
+                {/* ── Detail Content ── */}
+                <motion.div key={`${currentStop.id}-${stopView}`} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
+                  className="mt-3 p-4 bg-gold/5 dark:bg-gold/[0.03] border border-gold/20 rounded-2xl space-y-3"
+                >
+                  <div className="flex items-center gap-2.5">
+                    <div className="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center flex-shrink-0">
+                      {stopView === 'scripture' ? <Book size={14} className="text-gold" />
+                        : stopView === 'history' ? <Landmark size={14} className="text-gold" />
+                        : <Globe size={14} className="text-gold" />}
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-serif text-sm font-bold truncate">
+                        {stopView === 'modern' ? currentStop.name : (currentStop.ancientName || currentStop.name)}
+                      </h3>
+                      <p className="text-[7px] uppercase tracking-wider opacity-40 font-bold">{currentStop.region}</p>
+                    </div>
                   </div>
-                </div>
-                <button onClick={() => setSelectedLoc(null)} className="p-1 hover:bg-gold/10 rounded-full transition-colors"><X size={14} /></button>
+
+                  {/* 📖 Scripture view */}
+                  {stopView === 'scripture' && (
+                    <>
+                      <p className="text-[12px] leading-relaxed opacity-80">{currentStop.description}</p>
+                      {currentStop.significance && (
+                        <div className="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-900/10 border border-amber-200/20">
+                          <p className="text-[10px] leading-relaxed italic opacity-70">"{currentStop.significance}"</p>
+                        </div>
+                      )}
+                      {currentStop.scriptureReferences?.length > 0 && (
+                        <div className="pt-2 border-t border-gold/10">
+                          <h4 className="text-[8px] font-bold uppercase tracking-widest text-gold mb-1.5">Scripture References</h4>
+                          <div className="flex flex-wrap gap-1">
+                            {currentStop.scriptureReferences.map((ref, i) => (
+                              <span key={i} className="px-1.5 py-0.5 bg-gold/10 text-gold text-[8px] font-bold rounded-lg border border-gold/20">{ref}</span>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                      <button className="w-full flex items-center justify-center gap-1.5 py-2 rounded-xl border-2 border-gold/30 text-gold text-[8px] font-bold uppercase tracking-wider hover:bg-gold/5 transition-all">
+                        <Book size={11} /> Read the Story
+                      </button>
+                    </>
+                  )}
+
+                  {/* 🏛️ History view */}
+                  {stopView === 'history' && (
+                    <>
+                      <div className="p-2.5 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                        <h4 className="text-[8px] font-bold uppercase tracking-widest text-gold mb-1 flex items-center gap-1"><Clock size={10} /> Historical Period</h4>
+                        <p className="text-[10px] leading-relaxed opacity-70">{currentStop.region} — {currentStop.significance || 'A key location in biblical history.'}</p>
+                      </div>
+                      {currentStop.archaeology && (
+                        <div className="p-2.5 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                          <h4 className="text-[8px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400 mb-1 flex items-center gap-1"><Landmark size={10} /> Archaeology</h4>
+                          <p className="text-[10px] leading-relaxed opacity-70">{currentStop.archaeology}</p>
+                        </div>
+                      )}
+                      {currentStop.scriptureReferences?.length > 0 && (
+                        <div className="border-t border-taupe/10 pt-2">
+                          <h4 className="text-[8px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400 mb-1.5">Historical References</h4>
+                          <div className="flex flex-wrap gap-1">
+                            {currentStop.scriptureReferences.map((ref, i) => (
+                              <span key={i} className="px-1.5 py-0.5 bg-amber-50 dark:bg-amber-900/10 text-amber-700 dark:text-amber-400 text-[8px] font-bold rounded-lg border border-amber-200/30">{ref}</span>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </>
+                  )}
+
+                  {/* 🌍 Modern view */}
+                  {stopView === 'modern' && (
+                    <>
+                      <div className="grid grid-cols-2 gap-2">
+                        {currentStop.modernCountry && (
+                          <div className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                            <span className="text-[6px] uppercase tracking-widest opacity-40 font-bold">Country</span>
+                            <p className="text-[10px] font-medium mt-0.5">{currentStop.modernCountry}</p>
+                          </div>
+                        )}
+                        {currentStop.modernCity && (
+                          <div className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                            <span className="text-[6px] uppercase tracking-widest opacity-40 font-bold">Modern City</span>
+                            <p className="text-[10px] font-medium mt-0.5">{currentStop.modernCity}</p>
+                          </div>
+                        )}
+                        {currentStop.population && (
+                          <div className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                            <span className="text-[6px] uppercase tracking-widest opacity-40 font-bold">Population</span>
+                            <p className="text-[9px] font-medium mt-0.5">{currentStop.population}</p>
+                          </div>
+                        )}
+                        {currentStop.languages?.length > 0 && (
+                          <div className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
+                            <span className="text-[6px] uppercase tracking-widest opacity-40 font-bold">Languages</span>
+                            <p className="text-[9px] font-medium mt-0.5">{currentStop.languages.join(', ')}</p>
+                          </div>
+                        )}
+                      </div>
+                      {currentStop.modernDescription && (
+                        <div className="pt-2 border-t border-taupe/10">
+                          <p className="text-[12px] leading-relaxed opacity-80">{currentStop.modernDescription}</p>
+                        </div>
+                      )}
+                      {currentStop.imageUrl ? (
+                        <div className="rounded-xl overflow-hidden border border-taupe/20">
+                          <img src={currentStop.imageUrl} alt={currentStop.name} className="w-full h-24 object-cover" />
+                        </div>
+                      ) : (
+                        <div className="flex items-center justify-center h-16 rounded-xl bg-white/30 dark:bg-black/20 border border-taupe/10 opacity-40">
+                          <Camera size={14} className="mr-1.5" /> Photo coming soon
+                        </div>
+                      )}
+                      <button disabled className="w-full flex items-center justify-center gap-1.5 py-1.5 rounded-xl bg-white/50 dark:bg-black/20 border border-taupe/20 text-[8px] font-bold uppercase tracking-wider opacity-40 cursor-not-allowed">
+                        <Globe size={10} /> Current Events <span className="text-[6px] opacity-60">(Coming soon)</span>
+                      </button>
+                    </>
+                  )}
+                </motion.div>
               </div>
-
-              {/* Biblical View */}
-              {activeView === 'biblical' && (
-                <>
-                  <p className="text-[12px] leading-relaxed opacity-80">{currentDetailStop.description}</p>
-                  {currentDetailStop.significance && (
-                    <div className="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-900/10 border border-amber-200/20">
-                      <p className="text-[10px] leading-relaxed italic opacity-70">"{currentDetailStop.significance}"</p>
-                    </div>
-                  )}
-                  {currentDetailStop.archaeology && (
-                    <div className="p-2.5 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                      <h4 className="text-[8px] font-bold uppercase tracking-widest text-gold mb-1 flex items-center gap-1"><Landmark size={10} /> Archaeology</h4>
-                      <p className="text-[10px] leading-relaxed opacity-70">{currentDetailStop.archaeology}</p>
-                    </div>
-                  )}
-                  {currentDetailStop.scriptureReferences?.length > 0 && (
-                    <div className="pt-2 border-t border-gold/10">
-                      <h4 className="text-[8px] font-bold uppercase tracking-widest text-gold mb-1.5">Scripture References</h4>
-                      <div className="flex flex-wrap gap-1">
-                        {currentDetailStop.scriptureReferences.map((ref, i) => (
-                          <span key={i} className="px-1.5 py-0.5 bg-gold/10 text-gold text-[8px] font-bold rounded-lg border border-gold/20">{ref}</span>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                  <div className="flex gap-2 pt-1">
-                    <button disabled className="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/50 dark:bg-black/20 border border-taupe/20 text-[8px] font-bold uppercase tracking-wider opacity-40 cursor-not-allowed">
-                      📖 Story Mode <span className="text-[6px] opacity-60">(Soon)</span>
-                    </button>
-                    <button disabled className="flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/50 dark:bg-black/20 border border-taupe/20 text-[8px] font-bold uppercase tracking-wider opacity-40 cursor-not-allowed">
-                      🎥 Documentary <span className="text-[6px] opacity-60">(Soon)</span>
-                    </button>
-                  </div>
-                </>
-              )}
-
-              {/* Historical View */}
-              {activeView === 'historical' && (
-                <>
-                  <div className="p-2.5 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                    <h4 className="text-[8px] font-bold uppercase tracking-widest text-gold mb-1 flex items-center gap-1"><Clock size={10} /> Historical Period</h4>
-                    <p className="text-[10px] leading-relaxed opacity-70">{currentDetailStop.region} — {currentDetailStop.significance || 'A key location in biblical history.'}</p>
-                  </div>
-                  {currentDetailStop.archaeology && (
-                    <div className="p-2.5 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                      <h4 className="text-[8px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400 mb-1 flex items-center gap-1"><Landmark size={10} /> Archaeological Findings</h4>
-                      <p className="text-[10px] leading-relaxed opacity-70">{currentDetailStop.archaeology}</p>
-                    </div>
-                  )}
-                  {currentDetailStop.scriptureReferences?.length > 0 && (
-                    <div className="border-t border-taupe/10 pt-2">
-                      <h4 className="text-[8px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400 mb-1.5">Historical References</h4>
-                      <div className="flex flex-wrap gap-1">
-                        {currentDetailStop.scriptureReferences.map((ref, i) => (
-                          <span key={i} className="px-1.5 py-0.5 bg-amber-50 dark:bg-amber-900/10 text-amber-700 dark:text-amber-400 text-[8px] font-bold rounded-lg border border-amber-200/30">{ref}</span>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </>
-              )}
-
-              {/* Modern View */}
-              {activeView === 'modern' && (
-                <>
-                  <div className="grid grid-cols-2 gap-2">
-                    {currentDetailStop.modernCountry && (
-                      <div className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                        <span className="text-[6px] uppercase tracking-widest opacity-40 font-bold">Country</span>
-                        <p className="text-[10px] font-medium mt-0.5">{currentDetailStop.modernCountry}</p>
-                      </div>
-                    )}
-                    {currentDetailStop.modernCity && (
-                      <div className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                        <span className="text-[6px] uppercase tracking-widest opacity-40 font-bold">Modern City</span>
-                        <p className="text-[10px] font-medium mt-0.5">{currentDetailStop.modernCity}</p>
-                      </div>
-                    )}
-                    {currentDetailStop.population && (
-                      <div className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                        <span className="text-[6px] uppercase tracking-widest opacity-40 font-bold">Population</span>
-                        <p className="text-[9px] font-medium mt-0.5">{currentDetailStop.population}</p>
-                      </div>
-                    )}
-                    {currentDetailStop.languages?.length > 0 && (
-                      <div className="p-2 rounded-xl bg-white/40 dark:bg-black/20 border border-taupe/10">
-                        <span className="text-[6px] uppercase tracking-widest opacity-40 font-bold">Languages</span>
-                        <p className="text-[9px] font-medium mt-0.5">{currentDetailStop.languages.join(', ')}</p>
-                      </div>
-                    )}
-                  </div>
-                  {currentDetailStop.modernDescription && (
-                    <div className="pt-2 border-t border-taupe/10">
-                      <p className="text-[12px] leading-relaxed opacity-80">{currentDetailStop.modernDescription}</p>
-                    </div>
-                  )}
-                  {currentDetailStop.imageUrl ? (
-                    <div className="rounded-xl overflow-hidden border border-taupe/20">
-                      <img src={currentDetailStop.imageUrl} alt={currentDetailStop.name} className="w-full h-24 object-cover" />
-                    </div>
-                  ) : (
-                    <div className="flex items-center justify-center h-16 rounded-xl bg-white/30 dark:bg-black/20 border border-taupe/10 opacity-40">
-                      <Camera size={14} className="mr-1.5" /> Photo coming soon
-                    </div>
-                  )}
-                  <button disabled className="w-full flex items-center justify-center gap-1.5 py-1.5 rounded-xl bg-white/50 dark:bg-black/20 border border-taupe/20 text-[8px] font-bold uppercase tracking-wider opacity-40 cursor-not-allowed">
-                    <Globe size={10} /> Current Events <span className="text-[6px] opacity-60">(Coming soon)</span>
-                  </button>
-                </>
-              )}
-            </motion.div>
+            )}
           </>
         )}
       </div>
