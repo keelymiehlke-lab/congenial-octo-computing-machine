@@ -17,7 +17,9 @@ import {
   Compass,
   MessageCircle,
   PenTool,
-  Trash2
+  Trash2,
+  Calendar,
+  GraduationCap
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Paywall from '../components/Paywall';
@@ -26,12 +28,6 @@ import { cn } from '../utils';
 import CompanionDock from '../components/CompanionDock';
 import CompanionPanel from '../components/CompanionPanel';
 import { getCompanionComponent } from '../components/companionRegistry';
-
-// Real Companions
-import MapCompanion from '../components/companions/MapCompanion';
-import StoryCompanion from '../components/companions/StoryCompanion';
-import SearchCompanion from '../components/companions/SearchCompanion';
-import JourneyCompanion from '../components/companions/JourneyCompanion';
 
 const CommunityCompanion = () => (
   <div className="p-8 text-center space-y-4 opacity-50">
@@ -62,7 +58,9 @@ const COLORS = [
 
 const VersionSelector = ({ versions, currentVersion, onChange, side, profile }) => {
   const [isOpen, setIsOpen] = useState(false);
+  const [dropdownPos, setDropdownPos] = useState({ top: 0, left: 0 });
   const containerRef = useRef(null);
+  const buttonRef = useRef(null);
 
   const philosophies = ['Formal', 'Dynamic', 'Paraphrase'];
   
@@ -76,12 +74,21 @@ const VersionSelector = ({ versions, currentVersion, onChange, side, profile }) 
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
+  const toggleDropdown = () => {
+    if (!isOpen && buttonRef.current) {
+      const rect = buttonRef.current.getBoundingClientRect();
+      setDropdownPos({ top: rect.bottom + 8, left: rect.left });
+    }
+    setIsOpen(!isOpen);
+  };
+
   const currentV = currentVersion ? (versions.find(v => v.id === currentVersion) || versions[0]) : null;
 
   return (
     <div className="relative" ref={containerRef}>
       <button 
-        onClick={() => setIsOpen(!isOpen)}
+        ref={buttonRef}
+        onClick={toggleDropdown}
         className="flex items-center gap-2 px-3 py-1.5 rounded-lg hover:bg-gold/10 transition-colors text-sm font-bold text-gold group"
       >
         <BookOpen size={16} className="opacity-60 group-hover:opacity-100" />
@@ -95,7 +102,8 @@ const VersionSelector = ({ versions, currentVersion, onChange, side, profile }) 
             initial={{ opacity: 0, y: 10, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.95 }}
-            className="absolute top-full left-0 mt-2 w-64 bg-white dark:bg-midnight border border-taupe/20 dark:border-soft-white/10 rounded-2xl shadow-2xl z-50 overflow-hidden"
+            className="w-64 bg-white dark:bg-midnight border border-taupe/20 dark:border-soft-white/10 rounded-2xl shadow-2xl overflow-hidden"
+            style={{ position: 'fixed', top: dropdownPos.top, left: dropdownPos.left, zIndex: 9999 }}
           >
             <div className="p-2 space-y-4 max-h-[70vh] overflow-y-auto custom-scrollbar">
               {philosophies.map(phi => {
@@ -437,7 +445,11 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
   const renderActiveCompanion = () => {
     const Component = getCompanionComponent(activeCompanion);
     if (!Component) return null;
-    return <Component profile={profile} currentBook={currentBook} currentChapter={currentChapter} />;
+    return (
+      <React.Suspense fallback={<div className="p-8 text-center"><div className="w-8 h-8 border-2 border-gold border-t-transparent rounded-full animate-spin mx-auto" /></div>}>
+        <Component profile={profile} currentBook={currentBook} currentChapter={currentChapter} />
+      </React.Suspense>
+    );
   };
 
   return (
@@ -518,6 +530,8 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
               </div>
             </div>
             <div className="flex items-center gap-2">
+              <button onClick={() => navigate('/studies')} className="p-2 hover:bg-taupe/10 rounded-full transition-colors" title="Topical Studies"><GraduationCap size={20} /></button>
+              <button onClick={() => navigate('/devotional')} className="p-2 hover:bg-taupe/10 rounded-full transition-colors" title="Daily Devotional"><Calendar size={20} /></button>
               <button onClick={toggleTheme} className="p-2 hover:bg-taupe/10 rounded-full transition-colors">{isDarkMode ? <Sun size={20} /> : <Moon size={20} />}</button>
               <button className="p-2 hover:bg-taupe/10 rounded-full transition-colors"><Settings size={20} /></button>
             </div>

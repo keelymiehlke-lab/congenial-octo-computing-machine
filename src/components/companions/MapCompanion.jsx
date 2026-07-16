@@ -54,6 +54,15 @@ const HISTORICAL_PERIODS = [
   { id: 'roman', label: 'Roman Period', dateRange: '63 BC–AD 476', color: '#E74C3C', icon: '🏛️', desc: 'Roman rule, Herodian dynasty, Jesus' },
 ];
 
+
+
+// Narrative hooks for each journey
+const journeyDescriptions = {
+  abraham: "At seventy-five years old, Abraham received a call that would change everything. He left behind his country, his people, and his father's household to journey to a land he had never seen. His steps trace the foundation of faith itself.",
+  jacob: "Jacob fled his home as a fugitive, carrying nothing but a birthright he had seized and a brother who wanted him dead. But on a lonely night with a stone for a pillow, he met God.",
+  exodus: "For four hundred years, Israel cried out in slavery. Then God answered with fire, with water, and with a pillar of cloud. The Exodus is the birth of a nation.",
+};
+
 const TYPE_COLORS = {
   biblical_land: { color: '#2ECC71', label: 'Biblical Land' },
   mesopotamian_city: { color: '#E67E22', label: 'Mesopotamian City' },
@@ -138,6 +147,7 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
   // Navigation state
   const [currentStopIndex, setCurrentStopIndex] = useState(0);
   const [stopView, setStopView] = useState('scripture');
+  const [journeyPhase, setJourneyPhase] = useState('intro');
   const [selectedLoc, setSelectedLoc] = useState(null);
 
   const locationsById = useMemo(() => {
@@ -162,7 +172,7 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
   // ── Derived data per mode ──
 
   // Journey mode
-  const selectedJourney = useMemo(() => JOURNEYS[selectedJourneyId], [selectedJourneyId]);
+  const selectedJourney = useMemo(() => JOURNEY_ROUTES[selectedJourneyId], [selectedJourneyId]);
   const journeyStops = useMemo(() => {
     if (!selectedJourney) return [];
     return selectedJourney.stopIds.map((id, i) => ({
@@ -248,6 +258,7 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
 
   const handleSelectJourney = useCallback((id) => {
     setSelectedJourneyId(id);
+    setJourneyPhase('intro');
     setCurrentStopIndex(0);
     setSelectedLoc(null);
   }, []);
@@ -278,17 +289,30 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
   }, []);
 
   const handlePrev = useCallback(() => {
-    setCurrentStopIndex(i => Math.max(0, i - 1));
+    if (journeyPhase === 'stops') {
+      setCurrentStopIndex(i => Math.max(0, i - 1));
+    } else if (journeyPhase === 'conclusion') {
+      setJourneyPhase('stops');
+      setCurrentStopIndex(totalStops - 1);
+    }
     setSelectedLoc(null);
-  }, []);
+  }, [journeyPhase, totalStops]);
 
   const handleNext = useCallback(() => {
-    setCurrentStopIndex(i => Math.min(totalStops - 1, i + 1));
+    if (journeyPhase === 'intro') {
+      setJourneyPhase('stops');
+      setCurrentStopIndex(0);
+    } else if (currentStopIndex >= totalStops - 1) {
+      setJourneyPhase('conclusion');
+    } else {
+      setCurrentStopIndex(i => i + 1);
+    }
     setSelectedLoc(null);
-  }, [totalStops]);
+  }, [journeyPhase, currentStopIndex, totalStops]);
 
   // ── Has a specific selection been made (showing detail)? ──
-  const hasSelection = selectedJourneyId || selectedPersonId || selectedPlaceId || selectedPeriodId;
+  // Free Explore is treated as "always having a selection" so the map renders immediately
+  const hasSelection = selectedJourneyId || selectedPersonId || selectedPlaceId || selectedPeriodId || exploreMode === 'free';
 
   if (loading) return (
     <div className="p-8 text-center animate-pulse opacity-50">
@@ -314,7 +338,9 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
         })}
       </div>
 
-      <div className="flex-1 overflow-y-auto custom-scrollbar px-3 pb-8">
+      <div className="flex-1 overflow-y-auto custom-scrollbar px-3"
+        style={{ paddingBottom: 'calc(2rem + env(safe-area-inset-bottom, 0px))' }}
+      >
         {/* ── SELECTION VIEW (card grid) ── */}
         {!hasSelection && exploreMode === 'journey' && (
           <div className="space-y-2">
@@ -416,19 +442,22 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
           </div>
         )}
 
-        {!hasSelection && exploreMode === 'free' && (
-          <div className="mb-2">
-            <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold px-1">Tap any marker on the map</p>
-          </div>
-        )}
-
         {/* ── DETAIL VIEW (after selection) ── */}
         {hasSelection && (
           <>
-            {/* Back button */}
-            <button onClick={handleBack}
-              className="flex items-center gap-1 text-[8px] uppercase tracking-widest font-bold opacity-40 hover:opacity-80 transition-all mb-2"
-            ><ChevronLeft size={12} /> Back to {EXPLORE_MODES.find(m => m.id === exploreMode)?.label}</button>
+            {/* Back button — not needed for Free Explore since the map is always live */}
+            {exploreMode !== 'free' && (
+              <button onClick={handleBack}
+                className="flex items-center gap-1 text-[8px] uppercase tracking-widest font-bold opacity-40 hover:opacity-80 transition-all mb-2"
+              ><ChevronLeft size={12} /> Back to {EXPLORE_MODES.find(m => m.id === exploreMode)?.label}</button>
+            )}
+
+            {/* Free Explore: show hint when no marker tapped yet */}
+            {exploreMode === 'free' && !currentStop && (
+              <div className="mb-2">
+                <p className="text-[8px] uppercase tracking-widest opacity-40 font-bold px-1">Tap any marker on the map</p>
+              </div>
+            )}
 
             {/* Journey navigation bar */}
             {(exploreMode === 'journey' || exploreMode === 'person') && totalStops > 1 && (
@@ -473,7 +502,7 @@ const MapCompanion = ({ profile, currentBook, currentChapter }) => {
             {/* Map */}
             <div className="w-full aspect-[4/3] rounded-2xl border-2 border-taupe/20 overflow-hidden shadow-lg z-0" style={{ minHeight: '200px' }}>
               <MapContainer center={[32, 37]} zoom={5} minZoom={3} maxZoom={10} className="w-full h-full" zoomControl={false}>
-                <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+                <TileLayer attribution='&copy; <a href="https://carto.com/">CARTO</a> &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png" />
                 <MapBoundsFitter bounds={exploreMode === 'journey' ? routeBounds : (currentStop ? [[currentStop.coordinates[0], currentStop.coordinates[1]], [currentStop.coordinates[0], currentStop.coordinates[1]]] : null)} />
 
                 {/* Journey route polyline */}

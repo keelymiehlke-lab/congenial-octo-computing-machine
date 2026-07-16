@@ -8,6 +8,7 @@ import MapExplorer from './pages/MapExplorer';
 import Storybook from './pages/Storybook';
 import ExtendedLibrary from './pages/ExtendedLibrary';
 import Devotional from './pages/Devotional';
+import Studies from './pages/Studies';
 import TitlePage from './components/TitlePage';
 
 const TITLE_PAGE_PREF_KEY = 'living_scroll_show_title';
@@ -125,6 +126,12 @@ function App() {
             path="/devotional" 
             element={
               <Devotional profile={userProfile} />
+            } 
+          />
+          <Route 
+            path="/studies" 
+            element={
+              <Studies profile={userProfile} />
             } 
           />
           <Route 

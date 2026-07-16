@@ -11,7 +11,8 @@ import {
   ChevronRight,
   TrendingUp,
   Sparkles,
-  LogOut
+  LogOut,
+  GraduationCap
 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
@@ -39,6 +40,7 @@ const Home = ({ profile, toggleTheme, isDarkMode }) => {
 
         <div className="hidden md:flex items-center gap-8 text-sm font-bold uppercase tracking-widest opacity-70">
           <button onClick={() => navigate('/reader')} className="hover:text-gold transition-colors">Reader</button>
+          <button onClick={() => navigate('/studies')} className="hover:text-gold transition-colors uppercase">Studies</button>
           <button onClick={() => navigate('/devotional')} className="hover:text-gold transition-colors uppercase">Devotional</button>
           <a href="#" className="hover:text-gold transition-colors">Library</a>
           <button onClick={() => navigate('/map')} className="hover:text-gold transition-colors uppercase">History</button>
@@ -117,6 +119,37 @@ const Home = ({ profile, toggleTheme, isDarkMode }) => {
             <div className="flex items-center gap-2 font-bold uppercase tracking-widest text-[10px] text-gold group-hover:gap-3 transition-all">
               Unroll the Scroll of Grace <ChevronRight size={14} />
             </div>
+          </div>
+        </div>
+
+        {/* Studies Quick Entry */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div 
+            onClick={() => navigate('/studies')}
+            className="md:col-span-2 rounded-3xl bg-midnight dark:bg-deep-navy border-2 border-gold/20 p-8 text-white cursor-pointer transition-transform hover:scale-[1.01] active:scale-[0.99]"
+          >
+            <div className="space-y-4">
+              <span className="inline-block px-3 py-1 rounded-md bg-gold/20 text-gold text-[10px] font-bold uppercase tracking-widest border border-gold/30">
+                Deepen Your Faith
+              </span>
+              <h2 className="font-serif text-2xl md:text-3xl font-bold max-w-md">
+                Topical Studies
+              </h2>
+              <p className="opacity-70 text-sm leading-relaxed max-w-lg">
+                Explore Scripture through guided studies on identity, relationships, faith, and life's hardest questions.
+              </p>
+            </div>
+            <div className="flex items-center gap-2 font-bold uppercase tracking-widest text-xs text-gold mt-6 group-hover:gap-4 transition-all">
+              Browse Studies <ChevronRight size={16} />
+            </div>
+          </div>
+
+          <div onClick={() => navigate('/studies')}>
+            <SectionCard 
+              icon={<GraduationCap size={20} />} 
+              title="Browse Topics" 
+              desc="6 categories · 6 studies"
+            />
           </div>
         </div>
 

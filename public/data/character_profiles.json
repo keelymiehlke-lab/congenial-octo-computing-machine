@@ -1,0 +1,1334 @@
+{
+  "characters": [
+    {
+      "id": "adam",
+      "name": "Adam",
+      "alsoKnownAs": [],
+      "role": "First Man / Patriarch",
+      "keyVerse": "Genesis 1:27",
+      "summary": "The first human being, created by God from the dust of the ground and placed in the Garden of Eden. His disobedience brought sin and death into the world, yet through him the promise of a Redeemer was first given.",
+      "narrative": "God knelt in the dust and shaped him. Not from nothing, but from the earth itself — ordinary clay, moist and dark, gathered from the ground that would one day yield thorns and thistles. Fingers working, forming, smoothing. The curve of a shoulder. The line of a spine. The quiet architecture of a human frame emerging between divine hands. When the form was complete, God leaned down and breathed into the clay nostrils, and the dust became a living soul.\n\nAdam opened his eyes to see the face of God.\n\nHe walked in the garden without fear. He named every creature — the lion with its golden mane, the eagle riding thermals, the serpent coiled in the branches. Each name was a discovery, a poem, an act of dominion. But among all of them, there was no one like him. No one to share the weight of wonder. And so God gave him Eve.\n\nWhen the serpent spoke, Adam stood silent. He watched Eve take the fruit, and when she offered it, he took it. He did not argue. He did not protest. He simply reached out his hand and ate. In that one act, the harmony of creation shattered. When God came walking in the cool of the day, Adam hid among the trees — the first man to feel shame, the first to know fear.\n\nGod found him, as God always finds the hiding. 'Where are you?' Not a question of location, but of relationship. Adam blamed the woman. He blamed God. He did not blame himself. And yet, even in the judgment, God spoke a promise — that one would come from the woman who would crush the serpent’s head.\n\nAdam named his wife Eve, mother of all the living, and they walked out of the garden together into a world of thorns and sweat and labor. He tilled the ground. He buried his son Abel. He lived 930 years, and then he returned to the dust from which he was taken.",
+      "timeline": [
+        {
+          "event": "Created by God",
+          "reference": "Genesis 1:26-27; 2:7",
+          "age": "0"
+        },
+        {
+          "event": "Placed in Eden",
+          "reference": "Genesis 2:8-15",
+          "age": "0"
+        },
+        {
+          "event": "Names the animals",
+          "reference": "Genesis 2:19-20",
+          "age": "unknown"
+        },
+        {
+          "event": "The Fall",
+          "reference": "Genesis 3:1-7",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Cain",
+          "reference": "Genesis 4:1",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Seth",
+          "reference": "Genesis 4:25",
+          "age": "130"
+        },
+        {
+          "event": "Death",
+          "reference": "Genesis 5:5",
+          "age": "930"
+        }
+      ],
+      "themes": [
+        "Creation",
+        "Image of God",
+        "Fall",
+        "Responsibility",
+        "Covenant"
+      ],
+      "family": {
+        "father": null,
+        "mother": null,
+        "spouse": "Eve",
+        "children": [
+          "Cain",
+          "Abel",
+          "Seth"
+        ]
+      },
+      "locations": [
+        "Eden",
+        "Land of Nod (east of Eden)"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 1:26-5:5"
+    },
+    {
+      "id": "eve",
+      "name": "Eve",
+      "alsoKnownAs": [],
+      "role": "First Woman / Mother of All Living",
+      "keyVerse": "Genesis 3:20",
+      "summary": "The first woman, created from Adam's rib as his companion and helper. Her encounter with the serpent led to the Fall, yet she received the first promise of redemption and became the mother of all humanity.",
+      "narrative": "She was born from the side of a sleeping man. Not from the ground like Adam, not from nothing like the light. God took a rib from Adam’s side while he slept, and from that bone He built a woman. When Adam woke and saw her, he forgot to breathe.\n\nThe garden was perfect — every tree pleasant to the sight, every fruit good for food. Eve walked in that perfection, naked and unashamed, with no knowledge of evil, no experience of fear. She spoke with the serpent who questioned what God had said, and she found herself caught between the word of God and the whisper of doubt.\n\nHer hand reached out. Her teeth broke the skin. The juice burst across her tongue. She gave to Adam, and he ate with her. In that moment, she did not become like God as the serpent had promised. She became aware — aware of her nakedness, aware of her vulnerability, aware that something had broken. When God walked in the garden that evening, she hid.\n\nGod pronounced judgment: multiplied pain in childbirth, desire and struggle in marriage. But He also spoke a promise — that her offspring would crush the serpent’s head. She held that promise close. When Cain was born, she said, 'I have gotten a man with the help of the Lord.' When Abel was murdered, she wept. When Seth was born, she saw that God had appointed another seed to carry the promise.\n\nShe left the garden with Adam, her hand in his, and walked into a world of thorns and pain. She became the mother of all the living, as her name declared. And somewhere, deep in her heart, she believed that one day, her offspring would crush the head of the serpent.",
+      "timeline": [
+        {
+          "event": "Created by God",
+          "reference": "Genesis 2:21-22",
+          "age": "0"
+        },
+        {
+          "event": "The Temptation and Fall",
+          "reference": "Genesis 3:1-7",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Cain",
+          "reference": "Genesis 4:1",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Abel",
+          "reference": "Genesis 4:2",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Seth",
+          "reference": "Genesis 4:25",
+          "age": "unknown"
+        }
+      ],
+      "themes": [
+        "Creation",
+        "Temptation",
+        "The Fall",
+        "Motherhood",
+        "Promise"
+      ],
+      "family": {
+        "father": null,
+        "mother": null,
+        "spouse": "Adam",
+        "children": [
+          "Cain",
+          "Abel",
+          "Seth"
+        ]
+      },
+      "locations": [
+        "Eden"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 2:18-4:26"
+    },
+    {
+      "id": "cain",
+      "name": "Cain",
+      "alsoKnownAs": [],
+      "role": "Firstborn Son / First Murderer",
+      "keyVerse": "Genesis 4:7",
+      "summary": "The firstborn son of Adam and Eve, Cain became the first murderer when jealousy over God's rejection of his offering drove him to kill his brother Abel. He was marked by God and became a wanderer.",
+      "narrative": "Eve held him close and named him Cain — 'acquired' — as if she had taken hold of something precious. He was the first child born into a world that had known only perfection and loss. He grew into a farmer, broad-shouldered and patient, his hands calloused from breaking the cursed ground.\n\nWhen it came time to bring an offering to the Lord, Cain brought the fruit of his labor — baskets of grain, ripe figs, the best of his harvest. His brother Abel brought the firstborn of his flock. God accepted Abel’s offering but not Cain’s. The text does not say the fruit was inferior. It says the heart was not right. Cain’s face fell. His jaw clenched. Anger burned in his chest.\n\nGod spoke to Cain directly: 'Why are you angry? If you do what is right, you will be accepted. But sin is crouching at your door. It desires to have you, but you must rule over it.' Cain heard the warning. He understood it. And he turned away.\n\nHe lured Abel to the field. The wheat was tall. The sun was high. And Cain raised his hand against his brother. The first murder. The first human death not at the hand of God, but at the hand of a brother. When God asked where Abel was, Cain answered with the coldest words ever spoken: 'Am I my brother’s keeper?'\n\nGod pronounced judgment: the ground would no longer yield to Cain’s labor. He would be a fugitive, a wanderer. But even in judgment, God showed mercy — He placed a mark on Cain to protect him from vengeance. Cain walked east, built a city, and his descendants became the founders of music, metallurgy, and livestock. Civilization grew from the ground that had drunk Abel’s blood.",
+      "timeline": [
+        {
+          "event": "Born to Adam and Eve",
+          "reference": "Genesis 4:1",
+          "age": "0"
+        },
+        {
+          "event": "Offering rejected by God",
+          "reference": "Genesis 4:3-5",
+          "age": "adult"
+        },
+        {
+          "event": "Murder of Abel",
+          "reference": "Genesis 4:8",
+          "age": "adult"
+        },
+        {
+          "event": "Marked by God and banished",
+          "reference": "Genesis 4:11-15",
+          "age": "adult"
+        },
+        {
+          "event": "Built a city in Nod",
+          "reference": "Genesis 4:16-17",
+          "age": "adult"
+        }
+      ],
+      "themes": [
+        "Jealousy",
+        "Sin",
+        "Judgment",
+        "Mercy",
+        "Brotherhood"
+      ],
+      "family": {
+        "father": "Adam",
+        "mother": "Eve",
+        "spouse": "unnamed",
+        "children": [
+          "Enoch (son of Cain)"
+        ]
+      },
+      "locations": [
+        "Eden region",
+        "Land of Nod"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 4:1-17"
+    },
+    {
+      "id": "abel",
+      "name": "Abel",
+      "alsoKnownAs": [],
+      "role": "Shepherd / First Martyr",
+      "keyVerse": "Genesis 4:4",
+      "summary": "The second son of Adam and Eve, Abel was a shepherd whose righteous offering was accepted by God. He was murdered by his brother Cain and is remembered in Scripture as the first martyr and a man of faith.",
+      "narrative": "Abel came second. His mother named him 'breath' or 'vapor,' as if she sensed how quickly he would pass through this world. He grew into a shepherd, quiet and watchful, following his flocks through the hills, sleeping under the stars. His hands were gentle on the lambs, but his spirit was steady.\n\nThe only story we have of Abel is the one that ends his life. He brought an offering to the Lord — the firstborn of his flock, the fat portions, the choicest cuts. He knelt beside the animal, one hand on its warm flank. He did not look away. His offering rose on the fire, and the Lord accepted it. The writer of Hebrews would later say that by faith Abel offered a better sacrifice than Cain. Faith. That is what distinguished Abel. He believed that the blood of a substitute was necessary.\n\nCain’s offering sat cold on the stones. His face hardened. He called Abel to the field. The wheat was tall and dry. A bird sang somewhere high above. Abel walked beside his brother, unsuspecting, perhaps talking about the lambs or the weather. He never finished his sentence. The stone met his skull, and he fell into the wheat, his blood soaking into the ground that had received the first sacrifice.\n\nAbel’s blood cried out from the earth. God heard it. He still hears it. Abel never spoke again, but his voice has not stopped speaking. The writer of Hebrews says he still speaks, though he is dead — a witness to the faith that offers what is precious to God, a foreshadowing of another death, another blood that would cry out not for vengeance but for forgiveness.",
+      "timeline": [
+        {
+          "event": "Born to Adam and Eve",
+          "reference": "Genesis 4:2",
+          "age": "0"
+        },
+        {
+          "event": "Offering accepted by God",
+          "reference": "Genesis 4:4",
+          "age": "adult"
+        },
+        {
+          "event": "Murdered by Cain",
+          "reference": "Genesis 4:8",
+          "age": "adult"
+        },
+        {
+          "event": "His blood cries from the ground",
+          "reference": "Genesis 4:10",
+          "age": "dead"
+        }
+      ],
+      "themes": [
+        "Faith",
+        "Sacrifice",
+        "Righteousness",
+        "Martyrdom",
+        "Innocence"
+      ],
+      "family": {
+        "father": "Adam",
+        "mother": "Eve",
+        "spouse": null,
+        "children": []
+      },
+      "locations": [
+        "Field near Eden"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 4:2-10; Hebrews 11:4"
+    },
+    {
+      "id": "noah",
+      "name": "Noah",
+      "alsoKnownAs": [],
+      "role": "Preacher of Righteousness / Builder of the Ark",
+      "keyVerse": "Genesis 6:8-9",
+      "summary": "The only righteous man in a world consumed by violence, Noah found favor with God, built the ark at God's command, and became the second father of the human race through whom creation was preserved.",
+      "narrative": "The world had become a wound. Violence filled the earth like water filling a basin. Every thought of every heart was only evil, all the time. And God looked at what His creation had become, and He was grieved. But there was one man who did not bow. One man who still walked with God.\n\nNoah was a farmer, a father, a man of the soil. He was not perfect, but he was faithful. When God told him to build an ark — a massive vessel of gopher wood, three hundred cubits long, covered in pitch — he obeyed. He had never seen rain. He had never built a boat. He lived far from any sea. And he began to build.\n\nFor decades, Noah preached. He warned of coming judgment. He called the people to repentance. They laughed. They mocked. They kept building their cities and forging their weapons. Noah kept building the ark. When the animals came — two by two, male and female, lions beside lambs, wolves beside goats — Noah stood at the door and welcomed them in. Then God shut the door.\n\nThe rain fell. The fountains of the deep burst forth. The ark rose on the waters, floating over the graves of everything that had been. For 150 days the waters prevailed. For 40 days the rain fell. And God remembered Noah. He sent a wind. The waters subsided. The ark rested on Ararat.\n\nWhen Noah stepped onto the wet ground, the rainbow stretched across the sky — a bow laid down, a promise never again to destroy the earth by flood. Noah built an altar and worshiped. God established His covenant with him and with every living creature. Noah lived 350 years after the flood and died at 950. The world was clean. The world was new.",
+      "timeline": [
+        {
+          "event": "Born to Lamech",
+          "reference": "Genesis 5:28-29",
+          "age": "0"
+        },
+        {
+          "event": "Commanded to build the ark",
+          "reference": "Genesis 6:13-22",
+          "age": "unknown"
+        },
+        {
+          "event": "Entered the ark",
+          "reference": "Genesis 7:1-10",
+          "age": "600"
+        },
+        {
+          "event": "Flood begins",
+          "reference": "Genesis 7:11-24",
+          "age": "600"
+        },
+        {
+          "event": "Flood ends; leaves the ark",
+          "reference": "Genesis 8:13-19",
+          "age": "601"
+        },
+        {
+          "event": "Covenant established",
+          "reference": "Genesis 9:1-17",
+          "age": "601"
+        },
+        {
+          "event": "Death",
+          "reference": "Genesis 9:29",
+          "age": "950"
+        }
+      ],
+      "themes": [
+        "Faith",
+        "Obedience",
+        "Judgment",
+        "Grace",
+        "Covenant"
+      ],
+      "family": {
+        "father": "Lamech",
+        "mother": null,
+        "spouse": "unnamed",
+        "children": [
+          "Shem",
+          "Ham",
+          "Japheth"
+        ]
+      },
+      "locations": [
+        "Land of Shinar",
+        "Mount Ararat"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 5:28-9:29"
+    },
+    {
+      "id": "abraham",
+      "name": "Abraham",
+      "alsoKnownAs": [
+        "Abram"
+      ],
+      "role": "Father of the Faithful / Patriarch",
+      "keyVerse": "Genesis 12:1-3",
+      "summary": "Called by God to leave his homeland, Abraham became the father of the nation of Israel through whom all nations would be blessed. His life is defined by faith, covenant, and obedience.",
+      "narrative": "He was seventy-five years old when the voice came. Not a young man, not a man with nothing to lose. He had a wife, a household, a settled life in Haran. And God said: Leave. Go to a land I will show you. Abraham packed everything he owned — his tents, his flocks, his servants, his aging wife Sarah, and his nephew Lot — and he went. He did not know where. He only knew who had called.\n\nAbraham’s life was a series of altar-moments. He built an altar at Shechem, where God appeared and promised the land. He built an altar between Bethel and Ai, and called on the name of the Lord. He built an altar at Hebron, where he settled under the oaks of Mamre. Everywhere he went, he marked the ground with worship.\n\nBut the promise was slow. God told Abraham his descendants would be as numerous as the stars. Abraham looked at the sky, and he believed. But years passed. He grew older. Sarah remained barren. Desperate, he took Hagar, Sarah’s servant, and fathered Ishmael — a son born not of faith but of impatience. God was silent for thirteen years.\n\nThen God spoke again. He changed Abram’s name to Abraham — 'father of a multitude.' He established circumcision as the sign of the covenant. And He promised that Sarah herself would bear a son. Abraham laughed. Sarah laughed. But Isaac was born — the son of the promise, the child of their old age, the laughter of God made flesh.\n\nThe greatest test came when Isaac was a boy. God said: Take your son, your only son Isaac, whom you love, and offer him as a burnt offering. Abraham did not argue. He rose early in the morning, split the wood, and set out for the mountain. For three days he walked. When Isaac asked where the lamb was, Abraham answered: 'God will provide for Himself the lamb.' On the mountain, Abraham bound his son and raised the knife. And the angel stopped him. God had provided the ram, and God had seen that Abraham would withhold nothing, not even his most precious gift.\n\nAbraham died at 175, 'an old man and full of years.' He was buried beside Sarah in the cave of Machpelah at Hebron. His descendants became as numerous as the stars. And through one of them, Jesus Christ, all the nations of the earth would indeed be blessed.",
+      "timeline": [
+        {
+          "event": "Called by God from Haran",
+          "reference": "Genesis 12:1-4",
+          "age": "75"
+        },
+        {
+          "event": "Covenant established (promise of descendants)",
+          "reference": "Genesis 15:1-21",
+          "age": "~85"
+        },
+        {
+          "event": "Ishmael born",
+          "reference": "Genesis 16:15-16",
+          "age": "86"
+        },
+        {
+          "event": "Covenant renewed; name changed to Abraham",
+          "reference": "Genesis 17:1-8",
+          "age": "99"
+        },
+        {
+          "event": "Isaac born",
+          "reference": "Genesis 21:1-5",
+          "age": "100"
+        },
+        {
+          "event": "Offering of Isaac (Akedah)",
+          "reference": "Genesis 22:1-19",
+          "age": "unknown"
+        },
+        {
+          "event": "Death and burial",
+          "reference": "Genesis 25:7-10",
+          "age": "175"
+        }
+      ],
+      "themes": [
+        "Faith",
+        "Covenant",
+        "Obedience",
+        "Promise",
+        "Sacrifice"
+      ],
+      "family": {
+        "father": "Terah",
+        "mother": null,
+        "spouse": "Sarah",
+        "children": [
+          "Isaac",
+          "Ishmael"
+        ]
+      },
+      "locations": [
+        "Ur",
+        "Haran",
+        "Canaan",
+        "Egypt",
+        "Gerar",
+        "Hebron (Mamre)",
+        "Moriah"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 11:27-25:11"
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah",
+      "alsoKnownAs": [
+        "Sarai"
+      ],
+      "role": "Matriarch / Mother of the Promise",
+      "keyVerse": "Genesis 21:1-2",
+      "summary": "The wife of Abraham and mother of Isaac, Sarah struggled with barrenness before receiving the promised son in her old age. Her journey from doubt to faith reveals the human side of the covenant story.",
+      "narrative": "She was beautiful enough that Abraham feared for his life in Egypt and Gerar, passing her off as his sister to save himself. She was also barren — a grief that cut deeper through every passing year, every festival of other women’s children, every silent moment between her and Abraham. In a world where a woman’s worth was measured by her womb, Sarah carried emptiness.\n\nWhen God promised Abraham a son, Sarah was past the age of childbearing. She overheard the three visitors tell Abraham that she would bear a child, and she laughed silently behind the tent flap. The Lord heard her. 'Is anything too hard for the Lord?' Sarah lied and said she did not laugh. But she had. It was the laugh of a woman who had buried her hope so long ago that she could not remember where she had placed it.\n\nYet Isaac was born. Sarah named him 'laughter' — because God had made her laugh, and everyone who heard would laugh with her. She looked at the wrinkled face of her newborn son, held him against her breast, and knew that nothing was too hard for the Lord.\n\nShe was not always gracious. She dealt harshly with Hagar when the servant woman conceived. She demanded that Abraham cast out Hagar and Ishmael. She was human, flawed, sometimes bitter. But she was also the mother of the promise, the one through whom the covenant line would run. She died at 127 in Hebron, and Abraham buried her in the cave of Machpelah — the first plot of the Promised Land they owned.",
+      "timeline": [
+        {
+          "event": "Marries Abram in Ur/Haran",
+          "reference": "Genesis 11:29-31",
+          "age": "unknown"
+        },
+        {
+          "event": "Goes to Egypt with Abram",
+          "reference": "Genesis 12:10-20",
+          "age": "unknown"
+        },
+        {
+          "event": "Gives Hagar to Abram",
+          "reference": "Genesis 16:1-4",
+          "age": "~76"
+        },
+        {
+          "event": "Isaac born",
+          "reference": "Genesis 21:1-7",
+          "age": "90"
+        },
+        {
+          "event": "Death and burial",
+          "reference": "Genesis 23:1-20",
+          "age": "127"
+        }
+      ],
+      "themes": [
+        "Faith",
+        "Barrenness",
+        "Promise",
+        "Motherhood",
+        "Laughter"
+      ],
+      "family": {
+        "father": null,
+        "mother": null,
+        "spouse": "Abraham",
+        "children": [
+          "Isaac"
+        ]
+      },
+      "locations": [
+        "Ur",
+        "Haran",
+        "Canaan",
+        "Egypt",
+        "Gerar",
+        "Hebron"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 11:27-23:20"
+    },
+    {
+      "id": "hagar",
+      "name": "Hagar",
+      "alsoKnownAs": [],
+      "role": "Egyptian Servant / Mother of Ishmael",
+      "keyVerse": "Genesis 16:13",
+      "summary": "An Egyptian slave who became Abraham's concubine and bore Ishmael. Twice driven into the wilderness, she encountered God as the One who sees and received a promise for her son.",
+      "narrative": "She was an Egyptian, likely acquired during Abraham and Sarah’s sojourn in Egypt. She had no name in her own land — she was a servant, property, a body to be used. When Sarah could not bear children, she gave Hagar to Abraham as a surrogate. Hagar conceived, and the dynamic shifted. The servant looked down on her barren mistress. Sarah responded with cruelty. Hagar ran.\n\nShe fled into the wilderness, alone, pregnant, with no destination and no hope. But God found her there — by a spring of water in the desert. An angel spoke to her: 'Hagar, servant of Sarai, where have you come from and where are you going?' He told her to return, promised that her descendants would be too numerous to count, and told her to name her son Ishmael — 'God hears' — because God had heard her affliction.\n\nShe was the first person in Scripture to give God a name: El Roi — 'the God who sees.' She said, 'Truly here I have seen him who looks after me.' A slave woman, alone in the desert, became the first to name the God of Israel as the God who sees the forgotten.\n\nYears later, after Isaac was born, Sarah demanded that Hagar and Ishmael be cast out. Abraham sent them away with bread and a skin of water. The water ran out in the wilderness. Hagar placed her son under a bush and sat at a distance, unable to watch him die. She wept. God heard the boy crying. The angel called to Hagar from heaven, opened her eyes to a well of water, and repeated the promise: Ishmael would become a great nation. Hagar found the water, filled the skin, and raised her son in the wilderness of Paran, where he became an archer. She found him a wife from Egypt, her own country.",
+      "timeline": [
+        {
+          "event": "Given to Abraham as concubine",
+          "reference": "Genesis 16:1-3",
+          "age": "unknown"
+        },
+        {
+          "event": "Flees from Sarah; meets angel at spring",
+          "reference": "Genesis 16:4-14",
+          "age": "unknown"
+        },
+        {
+          "event": "Ishmael born",
+          "reference": "Genesis 16:15-16",
+          "age": "unknown"
+        },
+        {
+          "event": "Cast out with Ishmael",
+          "reference": "Genesis 21:8-21",
+          "age": "unknown"
+        }
+      ],
+      "themes": [
+        "Suffering",
+        "Providence",
+        "God Who Sees",
+        "Wilderness",
+        "Mothers"
+      ],
+      "family": {
+        "father": null,
+        "mother": null,
+        "spouse": "Abraham (concubine)",
+        "children": [
+          "Ishmael"
+        ]
+      },
+      "locations": [
+        "Egypt",
+        "Canaan",
+        "Wilderness of Beersheba",
+        "Wilderness of Paran"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 16:1-16; 21:8-21"
+    },
+    {
+      "id": "ishmael",
+      "name": "Ishmael",
+      "alsoKnownAs": [],
+      "role": "Son of Abraham / Father of the Arab Nations",
+      "keyVerse": "Genesis 16:11-12",
+      "summary": "The firstborn son of Abraham through Hagar. Though not the son of the covenant, Ishmael received God's promise to become a great nation. He is the traditional ancestor of the Arab peoples.",
+      "narrative": "God named him before he was born. 'Ishmael' — God hears. Because God had heard the cry of his mother in the wilderness. He was circumcised at thirteen, the first male in Abraham’s household to receive the sign of the covenant alongside his father. But he was not the son of the promise. That place belonged to Isaac.\n\nIshmael grew up in Abraham’s tents. When Isaac was born, the household shifted. Sarah saw Ishmael mocking Isaac at the celebration of his weaning, and she demanded that Hagar and Ishmael be cast out. Abraham was distressed, but God told him to listen to Sarah: Isaac would carry the covenant line, but Ishmael would also become a great nation.\n\nCast into the wilderness with only bread and water, Ishmael nearly died. But God heard his cry and opened his mother’s eyes to a well. He grew up in the wilderness of Paran, becoming an archer, a man of the desert. He married an Egyptian woman, and from him came twelve tribal leaders, as God had promised. He lived to 137 years.\n\nAt the end of Abraham’s life, Ishmael returned to bury his father beside Isaac. The two sons of Abraham stood together at the cave of Machpelah, the son of the promise and the son of the wilderness, united in grief. Ishmael’s descendants spread across the Arabian peninsula. The voice of El Roi, the God who hears, still echoes in the deserts where his children dwell.",
+      "timeline": [
+        {
+          "event": "Born to Hagar",
+          "reference": "Genesis 16:15-16",
+          "age": "0"
+        },
+        {
+          "event": "Circumcised",
+          "reference": "Genesis 17:23-26",
+          "age": "13"
+        },
+        {
+          "event": "Cast out with Hagar",
+          "reference": "Genesis 21:8-21",
+          "age": "~14-17"
+        },
+        {
+          "event": "Marries an Egyptian",
+          "reference": "Genesis 21:21",
+          "age": "unknown"
+        },
+        {
+          "event": "Buries Abraham with Isaac",
+          "reference": "Genesis 25:9",
+          "age": "~90"
+        },
+        {
+          "event": "Death",
+          "reference": "Genesis 25:17",
+          "age": "137"
+        }
+      ],
+      "themes": [
+        "Promise",
+        "Wilderness",
+        "Providence",
+        "Firstborn",
+        "Nations"
+      ],
+      "family": {
+        "father": "Abraham",
+        "mother": "Hagar",
+        "spouse": "Egyptian woman",
+        "children": [
+          "Nebaioth",
+          "Kedar",
+          "Adbeel",
+          "Mibsam",
+          "Mishma",
+          "Dumah",
+          "Massa",
+          "Hadad",
+          "Tema",
+          "Jetur",
+          "Naphish",
+          "Kedemah"
+        ]
+      },
+      "locations": [
+        "Canaan",
+        "Wilderness of Beersheba",
+        "Wilderness of Paran"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 16:1-16; 17:18-26; 21:8-21; 25:12-18"
+    },
+    {
+      "id": "isaac",
+      "name": "Isaac",
+      "alsoKnownAs": [],
+      "role": "Son of the Promise / Patriarch",
+      "keyVerse": "Genesis 21:12",
+      "summary": "The long-awaited son of Abraham and Sarah, Isaac was the child of the covenant through whom God’s promises would continue. His life was marked by patient trust, quiet faithfulness, and the passing of the blessing.",
+      "narrative": "His name was Laughter. Sarah laughed when she heard she would bear him. Abraham laughed when God told him. And when Isaac was born, wrinkled and wailing in their old age, the laughter became flesh. He was the son they had waited a hundred years for.\n\nThe defining moment of Isaac’s early life came on a mountain in Moriah. His father built an altar, arranged the wood, bound him, and raised a knife. Isaac was not a child — he was strong enough to carry the wood, old enough to ask questions. He could have resisted. He did not. He trusted his father, and his father trusted God. The ram caught in the thicket saved his life, but Isaac was forever marked by that day.\n\nIsaac married Rebekah, chosen for him by Abraham’s servant, and he loved her deeply. He prayed for her when she was barren, and God answered. But the twin sons in her womb struggled against each other, and Rebekah received a prophecy: 'The older will serve the younger.' Isaac loved Esau, the hunter, the firstborn who brought him game. He did not know that his wife was already arranging the transfer of the blessing.\n\nIsaac grew old and blind. When he prepared to bless Esau, Rebekah dressed Jacob in goat skins and sent him in with stew. Isaac felt the hairy hands, smelled the fields on Jacob’s clothes, and blessed him with the blessing of the firstborn. When he discovered the deception, he trembled violently — but he did not take the blessing back. What God had blessed could not be unblessed.\n\nIsaac died at 180, 'old and full of days.' He was buried by Esau and Jacob in the cave of Machpelah, beside Abraham and Sarah. He was not as dramatic as his father, not as cunning as his son. He was the quiet bridge between them, a man who dug wells and kept the covenant and trusted the God who had provided the ram.",
+      "timeline": [
+        {
+          "event": "Born to Abraham and Sarah",
+          "reference": "Genesis 21:1-7",
+          "age": "0"
+        },
+        {
+          "event": "Weaned; Ishmael cast out",
+          "reference": "Genesis 21:8-21",
+          "age": "~3"
+        },
+        {
+          "event": "Offering on Mount Moriah",
+          "reference": "Genesis 22:1-19",
+          "age": "~12-20"
+        },
+        {
+          "event": "Marries Rebekah",
+          "reference": "Genesis 24:62-67",
+          "age": "40"
+        },
+        {
+          "event": "Birth of Esau and Jacob",
+          "reference": "Genesis 25:20-26",
+          "age": "60"
+        },
+        {
+          "event": "Blesses Jacob (deceived)",
+          "reference": "Genesis 27:1-40",
+          "age": "~137"
+        },
+        {
+          "event": "Death",
+          "reference": "Genesis 35:28-29",
+          "age": "180"
+        }
+      ],
+      "themes": [
+        "Promise",
+        "Faith",
+        "Patience",
+        "Blessing",
+        "Covenant"
+      ],
+      "family": {
+        "father": "Abraham",
+        "mother": "Sarah",
+        "spouse": "Rebekah",
+        "children": [
+          "Esau",
+          "Jacob"
+        ]
+      },
+      "locations": [
+        "Beersheba",
+        "Gerar",
+        "Hebron",
+        "Moriah",
+        "Negev"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 21-28; 35:27-29"
+    },
+    {
+      "id": "rebekah",
+      "name": "Rebekah",
+      "alsoKnownAs": [],
+      "role": "Matriarch / Wife of Isaac",
+      "keyVerse": "Genesis 25:23",
+      "summary": "Chosen by God to be Isaac's wife, Rebekah was a woman of initiative and faith who received a prophecy about her twin sons and acted decisively to secure Jacob's blessing.",
+      "narrative": "She was drawing water at the well when the servant of Abraham arrived. He asked for a drink, and she gave him water — not just a sip, but enough for all his camels, drawing bucket after bucket until the troughs were full. That was the sign. Before the servant had finished praying, God answered.\n\nRebekah left her family without hesitation. When asked if she would go with Abraham’s servant to marry a man she had never met, she said simply: 'I will go.' She rode across the desert on a camel, saw Isaac praying in the field at evening, and covered herself with a veil. Isaac loved her, and she comforted him after his mother’s death.\n\nBut Rebekah was barren for twenty years. Isaac prayed; she conceived — twins who struggled in her womb. She sought the Lord, and received an oracle: two nations, two peoples, and the older would serve the younger. She never forgot those words.\n\nWhen Isaac grew old and blind and prepared to bless Esau, Rebekah acted. She dressed Jacob in goatskins, prepared the meal, and sent him in to deceive his father. She believed the prophecy justified the deception. She was not passive — she engineered the entire plan, and when Esau threatened to kill Jacob, she sent him away to her brother Laban. She never saw her favorite son again. Rebekah disappears from the narrative after that, a woman who orchestrated the future but lost the son she loved.",
+      "timeline": [
+        {
+          "event": "Met by Abraham's servant at the well",
+          "reference": "Genesis 24:15-28",
+          "age": "young"
+        },
+        {
+          "event": "Marries Isaac",
+          "reference": "Genesis 24:62-67",
+          "age": "unknown"
+        },
+        {
+          "event": "Conceives Esau and Jacob",
+          "reference": "Genesis 25:21-26",
+          "age": "unknown"
+        },
+        {
+          "event": "Receives prophecy about twins",
+          "reference": "Genesis 25:22-23",
+          "age": "pregnant"
+        },
+        {
+          "event": "Arranges Jacob's deception",
+          "reference": "Genesis 27:5-17",
+          "age": "elderly"
+        },
+        {
+          "event": "Sends Jacob to Laban",
+          "reference": "Genesis 27:42-46",
+          "age": "elderly"
+        }
+      ],
+      "themes": [
+        "Providence",
+        "Deception",
+        "Motherhood",
+        "Initiative",
+        "Family"
+      ],
+      "family": {
+        "father": "Bethuel",
+        "mother": null,
+        "spouse": "Isaac",
+        "children": [
+          "Esau",
+          "Jacob"
+        ]
+      },
+      "locations": [
+        "Paddan-aram (Haran)",
+        "Negev",
+        "Beersheba",
+        "Hebron"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 24:1-67; 25:19-28; 27:1-46"
+    },
+    {
+      "id": "jacob",
+      "name": "Jacob",
+      "alsoKnownAs": [
+        "Israel"
+      ],
+      "role": "Patriarch / Father of the Twelve Tribes",
+      "keyVerse": "Genesis 32:28",
+      "summary": "The younger twin who supplanted his brother Esau, Jacob wrestled with God and was renamed Israel. His life was marked by deception, exile, labor, and ultimate reconciliation.",
+      "narrative": "He came into the world gripping his brother’s heel, as if even in the womb he was trying to pull ahead. His name meant 'heel-grabber' or 'deceiver.' He lived up to it. He tricked Esau out of his birthright for a bowl of stew. He deceived his blind father into giving him the blessing of the firstborn. He was a schemer, a supplanter, a man who took what was not his and ran.\n\nHe ran to Haran, where his uncle Laban lived. On the way, he stopped at a place called Luz, slept with a stone for a pillow, and dreamed of a ladder reaching from earth to heaven, with angels ascending and descending. God stood above it and repeated the promise given to Abraham: land, descendants, blessing. When Jacob woke, he was terrified. 'Surely the Lord is in this place, and I did not know it.' He named the place Bethel — House of God.\n\nIn Haran, Jacob met Rachel at a well, and he loved her. He worked seven years for her, and they 'seemed like a few days because of the love he had for her.' But Laban deceived him, giving him Leah first. Jacob worked another seven years for Rachel. He married both sisters, and they competed through childbearing, giving him twelve sons and a daughter.\n\nJacob prospered in Haran, outwitting Laban through selective breeding. But God told him to return to Canaan. He gathered his family and flocks and fled. When he heard that Esau was coming to meet him with 400 men, Jacob panicked. He sent gifts ahead, put his family in order, and spent the night alone by the Jabbok River.\n\nThere, a man wrestled with him until daybreak. Jacob would not let go. 'I will not let you go unless you bless me.' The man touched Jacob’s hip and dislocated it, but Jacob held on. 'Your name shall no longer be Jacob, but Israel, for you have striven with God and with men, and have prevailed.' Jacob limped into the morning, renamed, marked, blessed.\n\nHe met Esau not in violence but in tears. They embraced. The deception was behind them. Jacob settled in Canaan, buried his father Isaac, lost his beloved Rachel in childbirth, mourned Joseph as dead, and in his old age discovered that Joseph was alive in Egypt. He went down to Egypt, blessed Pharaoh, blessed his sons, and died at 147. His body was carried back to Canaan and buried in the cave of Machpelah.",
+      "timeline": [
+        {
+          "event": "Born gripping Esau's heel",
+          "reference": "Genesis 25:21-26",
+          "age": "0"
+        },
+        {
+          "event": "Buys Esau's birthright",
+          "reference": "Genesis 25:29-34",
+          "age": "unknown"
+        },
+        {
+          "event": "Deceives Isaac; flees to Haran",
+          "reference": "Genesis 27-28",
+          "age": "~40"
+        },
+        {
+          "event": "Dream of the ladder at Bethel",
+          "reference": "Genesis 28:10-22",
+          "age": "~40"
+        },
+        {
+          "event": "Marries Leah, then Rachel",
+          "reference": "Genesis 29:21-30",
+          "age": "~57"
+        },
+        {
+          "event": "Wrestles with God; renamed Israel",
+          "reference": "Genesis 32:22-32",
+          "age": "~97"
+        },
+        {
+          "event": "Reunites with Esau",
+          "reference": "Genesis 33:1-16",
+          "age": "~97"
+        },
+        {
+          "event": "Moves to Egypt",
+          "reference": "Genesis 46:1-7",
+          "age": "130"
+        },
+        {
+          "event": "Death",
+          "reference": "Genesis 49:33",
+          "age": "147"
+        }
+      ],
+      "themes": [
+        "Deception",
+        "Struggle",
+        "Blessing",
+        "Transformation",
+        "Reconciliation"
+      ],
+      "family": {
+        "father": "Isaac",
+        "mother": "Rebekah",
+        "spouse": "Leah, Rachel",
+        "children": [
+          "Reuben",
+          "Simeon",
+          "Levi",
+          "Judah",
+          "Dan",
+          "Naphtali",
+          "Gad",
+          "Asher",
+          "Issachar",
+          "Zebulun",
+          "Joseph",
+          "Benjamin",
+          "Dinah"
+        ]
+      },
+      "locations": [
+        "Beersheba",
+        "Bethel",
+        "Haran (Paddan-aram)",
+        "Peniel",
+        "Succoth",
+        "Shechem",
+        "Hebron",
+        "Goshen (Egypt)"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 25:19-35:29; 42-49"
+    },
+    {
+      "id": "esau",
+      "name": "Esau",
+      "alsoKnownAs": [
+        "Edom"
+      ],
+      "role": "Firstborn Son / Father of the Edomites",
+      "keyVerse": "Genesis 25:33-34",
+      "summary": "The firstborn of Isaac and Rebekah, Esau sold his birthright to Jacob for a bowl of stew and lost his blessing through deception. Though wronged, he embraced his brother in forgiveness.",
+      "narrative": "He came out red and hairy, and they named him Esau. He grew into a hunter, a man of the open country, skilled with a bow, impulsive and passionate. He was his father’s favorite — Isaac loved the taste of wild game, and Esau brought it. He lived in the moment, followed his appetites, and never looked back.\n\nOne day, Esau came in from the field exhausted and starving. Jacob was cooking lentil stew. Esau begged for some. Jacob saw his opportunity. 'Sell me your birthright first.' Esau shrugged: 'I am about to die; what good is a birthright to me?' He swore away his inheritance — the double portion, the leadership of the family, the sacred line of promise — for a bowl of red stew. The writer of Hebrews calls him 'godless' for that trade.\n\nWhen Isaac grew old and blind, Esau prepared to receive the blessing of the firstborn. He went hunting for his father’s favorite meal. While he was gone, Jacob deceived Isaac and stole the blessing. When Esau returned and discovered what had happened, he cried out with an exceedingly great and bitter cry: 'Bless me, even me also, O my father!' But the blessing had been given. Isaac trembled but could not take it back.\n\nEsau hated Jacob. He planned to kill him after Isaac died. Rebekah sent Jacob away. Esau married into the Canaanite families his parents despised, then took a wife from Ishmael’s line. He became the father of the Edomites, a nation that would live in the hill country of Seir and remain in conflict with Israel for centuries.\n\nBut the last image of Esau is one of grace. When Jacob returned to Canaan after twenty years, terrified of Esau’s revenge, Esau ran to meet him. Not with 400 soldiers. He ran to his brother, fell on his neck, and kissed him. They wept together. Esau had forgiven everything. He offered to accompany Jacob, to protect him, to share his wealth. Jacob insisted they separate, but they parted in peace. Esau is a picture of undeserved grace — the wronged brother who embraced instead of exacting vengeance.",
+      "timeline": [
+        {
+          "event": "Born to Isaac and Rebekah",
+          "reference": "Genesis 25:24-26",
+          "age": "0"
+        },
+        {
+          "event": "Sells birthright to Jacob",
+          "reference": "Genesis 25:29-34",
+          "age": "young adult"
+        },
+        {
+          "event": "Blessing stolen by Jacob",
+          "reference": "Genesis 27:1-40",
+          "age": "~77"
+        },
+        {
+          "event": "Marries Canaanite and Ishmaelite wives",
+          "reference": "Genesis 26:34-35; 28:6-9",
+          "age": "40+"
+        },
+        {
+          "event": "Reunites with Jacob",
+          "reference": "Genesis 33:1-16",
+          "age": "~97"
+        },
+        {
+          "event": "Genealogy of Edom recorded",
+          "reference": "Genesis 36:1-43",
+          "age": "unknown"
+        }
+      ],
+      "themes": [
+        "Birthright",
+        "Impulsiveness",
+        "Forgiveness",
+        "Grace",
+        "Rejection"
+      ],
+      "family": {
+        "father": "Isaac",
+        "mother": "Rebekah",
+        "spouse": "Judith, Basemath, Mahalath",
+        "children": [
+          "Eliphaz",
+          "Reuel",
+          "Jeush",
+          "Jalam",
+          "Korah"
+        ]
+      },
+      "locations": [
+        "Beersheba",
+        "Mount Seir (Edom)"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 25:19-34; 27:1-45; 32-33; 36"
+    },
+    {
+      "id": "rachel",
+      "name": "Rachel",
+      "alsoKnownAs": [],
+      "role": "Matriarch / Beloved Wife of Jacob",
+      "keyVerse": "Genesis 29:20",
+      "summary": "The beautiful younger daughter of Laban, Rachel was Jacob's beloved wife. Her struggle with barrenness, her rivalry with Leah, and her early death in childbirth mark her as one of the most poignant figures in Genesis.",
+      "narrative": "Jacob saw her at the well, and he loved her. She was beautiful in form and appearance, and when he learned she was his cousin, he kissed her and wept aloud. He loved her so much that seven years of labor for her hand 'seemed like a few days.' But on the wedding night, Laban gave him Leah instead. Jacob received Rachel a week later, but he had to promise another seven years of work.\n\nRachel was loved, but Leah bore children. Rachel was barren. The tension between the sisters was unbearable. Rachel envied Leah; Leah longed for Jacob’s affection. Rachel gave her servant Bilhah to Jacob as a surrogate, just as Sarah had done with Hagar. Bilhah bore two sons. Rachel named them, claiming them as her own. But it was not enough. 'Give me children, or I shall die,' she demanded of Jacob. He answered with exasperation: 'Am I in the place of God?'\n\nGod remembered Rachel. She conceived and bore Joseph. Her joy overflowed: 'God has taken away my reproach.' She named him Joseph — 'may he add' — already hoping for more. Years later, as Jacob prepared to leave Haran, Rachel stole her father’s household gods, perhaps seeking protection or perhaps claiming inheritance rights. When Laban pursued, she hid them by sitting on them and claiming she could not rise because of her period.\n\nRachel conceived again on the journey to Canaan. The birth was hard. As she struggled, the midwife told her she was having another son. With her last breath, she named him Ben-oni — 'son of my sorrow.' But Jacob renamed him Benjamin — 'son of my right hand.' Rachel died and was buried on the road to Bethlehem, not in the family tomb at Machpelah. Jacob set up a pillar over her grave, and it stands to this day. Rachel, the beloved, the barren who became fruitful, who died bringing forth life, remains one of the most tender figures in all of Scripture.",
+      "timeline": [
+        {
+          "event": "Met by Jacob at the well",
+          "reference": "Genesis 29:1-12",
+          "age": "young"
+        },
+        {
+          "event": "Marries Jacob",
+          "reference": "Genesis 29:28-30",
+          "age": "unknown"
+        },
+        {
+          "event": "Bilnah bears sons (surrogacy)",
+          "reference": "Genesis 30:1-8",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Joseph",
+          "reference": "Genesis 30:22-24",
+          "age": "unknown"
+        },
+        {
+          "event": "Steals Laban's household gods",
+          "reference": "Genesis 31:19-35",
+          "age": "unknown"
+        },
+        {
+          "event": "Death in childbirth (Benjamin)",
+          "reference": "Genesis 35:16-20",
+          "age": "unknown"
+        }
+      ],
+      "themes": [
+        "Love",
+        "Barrenness",
+        "Fertility",
+        "Sibling Rivalry",
+        "Sorrow"
+      ],
+      "family": {
+        "father": "Laban",
+        "mother": null,
+        "spouse": "Jacob",
+        "children": [
+          "Joseph",
+          "Benjamin"
+        ]
+      },
+      "locations": [
+        "Paddan-aram (Haran)",
+        "Bethel",
+        "Ephrath (Bethlehem)"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 29-31; 35:16-20"
+    },
+    {
+      "id": "leah",
+      "name": "Leah",
+      "alsoKnownAs": [],
+      "role": "Matriarch / First Wife of Jacob",
+      "keyVerse": "Genesis 29:31-32",
+      "summary": "The older, less favored daughter of Laban, Leah became Jacob's first wife through deception. Though unloved by her husband, God saw her affliction and blessed her with many children, including Judah, ancestor of the Messiah.",
+      "narrative": "Her eyes were weak, Scripture says. In a culture that prized beauty, Leah was not the one Jacob noticed. She was the older sister, the one given to a man who did not want her. Laban deceived Jacob into marrying her, and Jacob never forgave the trick. He loved Rachel. Leah knew it. She lived with it every day.\n\nBut the Lord saw that Leah was unloved, and He opened her womb. She bore Reuben — 'See, a son' — hoping that Jacob would finally love her. She bore Simeon — 'God has heard' — that she was unloved. She bore Levi — 'attached' — hoping her husband would become attached to her. She bore Judah — 'praise' — and stopped naming her sons as petitions to her husband. With Judah, she simply praised God.\n\nThe rivalry with Rachel deepened. Rachel gave her servant to Jacob; Leah responded by giving her servant Zilpah. The two sisters competed through childbearing, and Leah kept winning. She bore Issachar, Zebulun, and a daughter, Dinah. In total, she bore six of Jacob’s twelve sons — half the tribes of Israel.\n\nWhen Rachel died, Leah became the primary matriarch. She was buried in the cave of Machpelah beside Abraham and Sarah, Isaac and Rebekah, and eventually Jacob himself. Rachel was buried alone on the road to Bethlehem. The unloved wife received the honor of resting in the family tomb. And from Leah’s son Judah came the line of David — and from David, the Messiah. God saw the unloved woman and honored her beyond what she could have imagined.",
+      "timeline": [
+        {
+          "event": "Given to Jacob as wife (deceived by Laban)",
+          "reference": "Genesis 29:21-26",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Reuben",
+          "reference": "Genesis 29:32",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Simeon, Levi, Judah",
+          "reference": "Genesis 29:33-35",
+          "age": "unknown"
+        },
+        {
+          "event": "Zilpah bears Gad and Asher",
+          "reference": "Genesis 30:9-13",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Issachar, Zebulun, Dinah",
+          "reference": "Genesis 30:14-21",
+          "age": "unknown"
+        },
+        {
+          "event": "Death and burial in Machpelah",
+          "reference": "Genesis 49:31",
+          "age": "unknown"
+        }
+      ],
+      "themes": [
+        "Unloved",
+        "Fruitfulness",
+        "God Sees",
+        "Sibling Rivalry",
+        "Honor"
+      ],
+      "family": {
+        "father": "Laban",
+        "mother": null,
+        "spouse": "Jacob",
+        "children": [
+          "Reuben",
+          "Simeon",
+          "Levi",
+          "Judah",
+          "Issachar",
+          "Zebulun",
+          "Dinah"
+        ]
+      },
+      "locations": [
+        "Paddan-aram (Haran)",
+        "Canaan",
+        "Hebron (Machpelah)"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 29:21-35; 30:1-21; 49:31"
+    },
+    {
+      "id": "joseph",
+      "name": "Joseph",
+      "alsoKnownAs": [
+        "Zaphnath-paaneah"
+      ],
+      "role": "Dreamer / Vizier of Egypt",
+      "keyVerse": "Genesis 50:20",
+      "summary": "The favored son of Jacob who was sold into slavery by his brothers, Joseph rose to become the second most powerful man in Egypt. His story is one of suffering, faithfulness, and God's sovereignty over evil.",
+      "narrative": "Joseph dreamed, and the world hated him for it. He was seventeen, his father’s favorite, the son of Rachel, the one who got the coat of many colors. He dreamed of sheaves bowing and stars bowing, and he told his brothers. They hated him even more. They plotted to kill him, but Reuben intervened. They threw him into a pit, then sold him to passing traders for twenty pieces of silver. His robe, dipped in goat’s blood, was presented to Jacob as proof of his death.\n\nIn Egypt, Joseph was purchased by Potiphar, an officer of Pharaoh. God was with Joseph, and everything he did prospered. He rose to run Potiphar’s household. But Potiphar’s wife noticed Joseph and tried to seduce him. Day after day, he refused. 'How can I do this great wickedness and sin against God?' One day she grabbed him, and he fled — leaving his cloak behind. She used it to frame him. Joseph was thrown into prison.\n\nEven in prison, God was with Joseph. He interpreted the dreams of Pharaoh’s cupbearer and baker. The cupbearer was restored, as Joseph predicted. But he forgot Joseph for two full years.\n\nThen Pharaoh dreamed. Seven fat cows and seven lean cows. Seven plump ears and seven thin ears. None of Egypt’s wise men could interpret. The cupbearer remembered Joseph. Joseph was brought from the dungeon, shaved, dressed, and stood before the most powerful man in the world. 'I cannot interpret dreams,' Joseph said, 'but God will give Pharaoh a favorable answer.' He interpreted the dreams: seven years of abundance, followed by seven years of famine. He proposed a plan. Pharaoh was astonished. 'Can we find a man like this, in whom is the Spirit of God?' He set Joseph over all of Egypt. He was thirty years old.\n\nWhen the famine came, his brothers traveled to Egypt for grain. They bowed before Joseph — and the dream of the sheaves was fulfilled. Joseph tested them, concealed his identity, imprisoned Simeon, demanded Benjamin. When Judah offered himself in Benjamin’s place, Joseph broke. He cleared the room and wept so loudly that the whole household of Pharaoh heard. 'I am Joseph! Is my father still alive?'\n\nHe brought his family to Egypt, settled them in Goshen, and wept over his father. When Jacob died, the brothers feared Joseph would take revenge. Joseph wept again and said: 'You meant evil against me, but God meant it for good, to bring it about that many people should be kept alive.' He lived to 110, saw his great-grandchildren, and made them swear to carry his bones back to the Promised Land.",
+      "timeline": [
+        {
+          "event": "Born to Jacob and Rachel",
+          "reference": "Genesis 30:22-24",
+          "age": "0"
+        },
+        {
+          "event": "Sold into slavery by brothers",
+          "reference": "Genesis 37:12-28",
+          "age": "17"
+        },
+        {
+          "event": "Serves Potiphar; imprisoned by false accusation",
+          "reference": "Genesis 39:1-20",
+          "age": "~20"
+        },
+        {
+          "event": "Interprets dreams of cupbearer and baker",
+          "reference": "Genesis 40:1-23",
+          "age": "~28"
+        },
+        {
+          "event": "Interprets Pharaoh's dreams; becomes vizier",
+          "reference": "Genesis 41:1-46",
+          "age": "30"
+        },
+        {
+          "event": "Brothers come to Egypt for grain",
+          "reference": "Genesis 42:1-8",
+          "age": "~39"
+        },
+        {
+          "event": "Reveals identity to brothers",
+          "reference": "Genesis 45:1-15",
+          "age": "~39"
+        },
+        {
+          "event": "Jacob and family settle in Egypt",
+          "reference": "Genesis 46:1-7",
+          "age": "~39"
+        },
+        {
+          "event": "Death",
+          "reference": "Genesis 50:22-26",
+          "age": "110"
+        }
+      ],
+      "themes": [
+        "Providence",
+        "Suffering",
+        "Forgiveness",
+        "Faithfulness",
+        "Exaltation"
+      ],
+      "family": {
+        "father": "Jacob",
+        "mother": "Rachel",
+        "spouse": "Asenath",
+        "children": [
+          "Manasseh",
+          "Ephraim"
+        ]
+      },
+      "locations": [
+        "Canaan",
+        "Dothan",
+        "Egypt (Potiphar's house)",
+        "Prison",
+        "Pharaoh's palace",
+        "Goshen"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 37; 39-50"
+    },
+    {
+      "id": "judah",
+      "name": "Judah",
+      "alsoKnownAs": [],
+      "role": "Son of Jacob / Ancestor of the Messiah",
+      "keyVerse": "Genesis 49:10",
+      "summary": "The fourth son of Jacob and Leah, Judah initially acted callously toward Joseph but later transformed into a leader who offered himself as a substitute for Benjamin. From his line came King David and Jesus Christ.",
+      "narrative": "Judah was the one who proposed selling Joseph rather than killing him. It was not mercy — it was profit. 'What profit is it if we kill our brother? Let us sell him.' Twenty pieces of silver. That was his idea. He returned to his father with blood on his hands and silence in his mouth.\n\nJudah left his brothers, married a Canaanite woman, and had three sons. Two of them died, leaving Tamar, his daughter-in-law, without children. Judah promised her the third son but never delivered. Tamar tricked him into sleeping with her by disguising herself as a prostitute. When Judah discovered she was pregnant, he ordered her burned. Then she produced his seal and staff. 'By the man to whom these belong, I am pregnant.' Judah recognized them. 'She is more righteous than I.' It was a devastating self-accusation.\n\nYears later, when famine drove the brothers to Egypt, it was Judah who took responsibility. Joseph demanded that Benjamin be brought. Jacob refused. Judah spoke: 'Send the boy with me. I will be a pledge of his safety. If I do not bring him back, let me bear the blame forever.' Jacob relented.\n\nWhen Joseph framed Benjamin for theft and threatened to make him a slave, Judah stepped forward. He did not make excuses. He told the entire story — the missing brother, the dying father, the beloved son. And then he offered himself: 'Please let your servant remain instead of the boy as a servant to my lord, and let the boy go back with his brothers. For how can I go back to my father if the boy is not with me?' It was the same Judah who had sold Joseph, now offering to become a slave in place of a brother. That speech broke Joseph’s heart and led to the family’s reconciliation.\n\nOn his deathbed, Jacob blessed Judah: 'The scepter shall not depart from Judah, nor the ruler’s staff from between his feet, until tribute comes to him.' From Judah’s line came David, and from David’s line came Jesus, the Lion of the tribe of Judah. The brother who sold a slave became the ancestor of the King.",
+      "timeline": [
+        {
+          "event": "Born to Jacob and Leah",
+          "reference": "Genesis 29:35",
+          "age": "0"
+        },
+        {
+          "event": "Proposes selling Joseph",
+          "reference": "Genesis 37:26-28",
+          "age": "~20"
+        },
+        {
+          "event": "Marries Shuah's daughter; fathers sons",
+          "reference": "Genesis 38:1-11",
+          "age": "unknown"
+        },
+        {
+          "event": "Judged more righteous than Tamar",
+          "reference": "Genesis 38:12-26",
+          "age": "unknown"
+        },
+        {
+          "event": "Pledges safety for Benjamin",
+          "reference": "Genesis 43:1-10",
+          "age": "unknown"
+        },
+        {
+          "event": "Pleads before Joseph; offers himself as substitute",
+          "reference": "Genesis 44:18-34",
+          "age": "~40"
+        },
+        {
+          "event": "Blessed by Jacob (Messianic prophecy)",
+          "reference": "Genesis 49:8-12",
+          "age": "elderly"
+        }
+      ],
+      "themes": [
+        "Transformation",
+        "Leadership",
+        "Repentance",
+        "Substitution",
+        "Messianic Line"
+      ],
+      "family": {
+        "father": "Jacob",
+        "mother": "Leah",
+        "spouse": "Daughter of Shua, Tamar",
+        "children": [
+          "Er",
+          "Onan",
+          "Shelah",
+          "Perez",
+          "Zerah"
+        ]
+      },
+      "locations": [
+        "Canaan",
+        "Adullam",
+        "Timnah",
+        "Egypt"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 37:26-28; 38; 43-44; 49:8-12"
+    },
+    {
+      "id": "tamar",
+      "name": "Tamar",
+      "alsoKnownAs": [],
+      "role": "Daughter-in-law of Judah / Ancestor of the Messiah",
+      "keyVerse": "Genesis 38:26",
+      "summary": "A Canaanite woman who married into Judah's family, Tamar was twice widowed and denied her right to children. Through bold and unconventional action, she secured her place in the lineage of the Messiah.",
+      "narrative": "Tamar was given in marriage to Er, Judah’s firstborn. Er was wicked, and the Lord put him to death. According to custom, Judah gave her to Onan, the second son, to produce offspring for Er. Onan refused to give her children, and the Lord put him to death as well. Tamar was now twice widowed, still childless, and Judah’s last son was too young. Judah sent her back to her father’s house to wait. She waited. She watched as Shelah grew up, and Judah never called for her.\n\nTamar realized she had been abandoned. She was a widow with no children, no husband, no future. So she took matters into her own hands. She removed her widow’s clothes, veiled herself, and sat by the gate of Enaim. When Judah passed by, he took her for a prostitute. She demanded payment: his seal, his cord, and his staff. He agreed. She conceived.\n\nThree months later, Judah was told that Tamar was pregnant. He was furious. 'Bring her out, and let her be burned.' As they dragged her away, Tamar sent the seal and staff to Judah with a message: 'By the man to whom these belong, I am pregnant.' Judah recognized them. His anger collapsed into confession: 'She is more righteous than I, because I did not give her to my son Shelah.' He never slept with her again.\n\nTamar gave birth to twins, Perez and Zerah. Perez became the ancestor of David. Matthew’s genealogy of Jesus includes Tamar by name — one of only five women mentioned, alongside Rahab, Ruth, Bathsheba, and Mary. A Canaanite widow who was wronged and took desperate measures became the mother of the line that would bring the Messiah into the world. She is a testament to God’s ability to work through the broken, the overlooked, and the bold.",
+      "timeline": [
+        {
+          "event": "Marries Er (Judah's son)",
+          "reference": "Genesis 38:6",
+          "age": "young"
+        },
+        {
+          "event": "Er dies; given to Onan",
+          "reference": "Genesis 38:7-10",
+          "age": "young"
+        },
+        {
+          "event": "Onan dies; sent back to father's house",
+          "reference": "Genesis 38:11",
+          "age": "young"
+        },
+        {
+          "event": "Disguises herself; conceives by Judah",
+          "reference": "Genesis 38:12-18",
+          "age": "unknown"
+        },
+        {
+          "event": "Declared more righteous than Judah",
+          "reference": "Genesis 38:24-26",
+          "age": "unknown"
+        },
+        {
+          "event": "Birth of Perez and Zerah",
+          "reference": "Genesis 38:27-30",
+          "age": "unknown"
+        }
+      ],
+      "themes": [
+        "Justice",
+        "Boldness",
+        "Widowhood",
+        "Levitate Marriage",
+        "Messianic Line"
+      ],
+      "family": {
+        "father": null,
+        "mother": null,
+        "spouse": "Er, Onan, Judah",
+        "children": [
+          "Perez",
+          "Zerah"
+        ]
+      },
+      "locations": [
+        "Canaan",
+        "Enaim",
+        "Timnah"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 38:1-30; Ruth 4:18-22; Matthew 1:3"
+    },
+    {
+      "id": "melchizedek",
+      "name": "Melchizedek",
+      "alsoKnownAs": [],
+      "role": "King of Salem / Priest of God Most High",
+      "keyVerse": "Genesis 14:18-20",
+      "summary": "A mysterious figure who appears suddenly as both king of Salem (Jerusalem) and priest of God Most High. He blessed Abraham and received a tithe, later becoming a type of Christ in the book of Hebrews.",
+      "narrative": "He appears without warning, without genealogy, without origin or end. In the midst of Abraham’s rescue of Lot from a coalition of kings, Melchizedek steps onto the page, offers bread and wine, blesses Abraham, and disappears. He is king of Salem, which will one day be Jerusalem. He is priest of El Elyon — God Most High. And Abraham gives him a tenth of everything.\n\nThat is all Genesis tells us. But these few verses echo through Scripture. David would write of a priest-king in the order of Melchizedek. The writer of Hebrews would dedicate an entire chapter to him, calling him 'without father, without mother, without genealogy, having neither beginning of days nor end of life, but resembling the Son of God.' He is greater than Abraham, for Abraham paid him tithes. He is greater than Levi, for Levi was still in Abraham’s loins when Melchizedek blessed him.\n\nMelchizedek brought bread and wine — elements that would become central to the worship of Israel and the sacrament of the church. He blessed Abraham with a blessing that recognized God as the possessor of heaven and earth. And then he vanished, leaving behind only the tantalizing hint of a priesthood that was not based on lineage, not based on the Law, but based on the eternal order of the Son of God.\n\nIn Jesus, the priesthood of Melchizedek is fulfilled. Jesus is both King and Priest — a role no descendant of Aaron could hold. He offers not bread and wine but His own body and blood. He blesses not from a distant mountain but from the right hand of God. And like Melchizedek, He has no beginning and no end.",
+      "timeline": [
+        {
+          "event": "Meets Abraham after the battle",
+          "reference": "Genesis 14:17-18",
+          "age": "unknown"
+        },
+        {
+          "event": "Offers bread and wine; blesses Abraham",
+          "reference": "Genesis 14:18-19",
+          "age": "unknown"
+        },
+        {
+          "event": "Receives a tithe from Abraham",
+          "reference": "Genesis 14:20",
+          "age": "unknown"
+        }
+      ],
+      "themes": [
+        "Priesthood",
+        "Kingship",
+        "Messianic Type",
+        "Blessing",
+        "Tithe"
+      ],
+      "family": {
+        "father": null,
+        "mother": null,
+        "spouse": null,
+        "children": []
+      },
+      "locations": [
+        "Salem (Jerusalem)"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 14:17-20; Psalm 110:4; Hebrews 5-7"
+    },
+    {
+      "id": "laban",
+      "name": "Laban",
+      "alsoKnownAs": [],
+      "role": "Brother of Rebekah / Father of Leah and Rachel",
+      "keyVerse": "Genesis 29:25-26",
+      "summary": "The cunning brother of Rebekah and father of Leah and Rachel, Laban matched Jacob in deception. He exploited Jacob's labor for twenty years but was ultimately outwitted by the very cunning he had taught.",
+      "narrative": "Laban ran to meet Abraham’s servant at the well when he saw the gold ring and bracelets on his sister’s hands. He was hospitable, generous, and calculating. He saw an opportunity and took it. He gave Rebekah willingly when he saw the wealth.\n\nTwenty years later, Jacob arrived at Laban’s household, fleeing from Esau. Laban welcomed him. Jacob offered to work seven years for Rachel’s hand. Laban agreed. But on the wedding night, he switched Leah for Rachel, and in the morning, Jacob discovered he had been deceived. 'What is this you have done to me?' Jacob demanded. Laban shrugged: 'It is not our custom to give the younger before the firstborn.' He offered Rachel for another seven years of work. Jacob had no choice.\n\nThe years that followed were a masterclass in mutual deception. Jacob’s flocks grew through selective breeding. Laban changed his wages ten times. Each tried to outmaneuver the other. Jacob prospered despite Laban’s schemes, because God was with him. When Jacob finally fled, Laban pursued him. They made a covenant at Galeed, a heap of stones witnessing that neither would cross the boundary to harm the other. Laban kissed his daughters and grandchildren, blessed them, and returned home.\n\nLaban is a complex figure — hospitable and greedy, generous and exploitative. He was Jacob’s match in cunning, and perhaps Jacob learned his own skills of manipulation from his time with Laban. In the end, God used Laban to humble Jacob, to teach him what it felt like to be deceived, and to prepare him for the transformation that would come at Peniel.",
+      "timeline": [
+        {
+          "event": "Welcomes Abraham's servant",
+          "reference": "Genesis 24:29-33",
+          "age": "young"
+        },
+        {
+          "event": "Gives Rebekah to Isaac",
+          "reference": "Genesis 24:50-51",
+          "age": "young"
+        },
+        {
+          "event": "Welcomes Jacob; makes a deal",
+          "reference": "Genesis 29:13-20",
+          "age": "older"
+        },
+        {
+          "event": "Deceives Jacob with Leah",
+          "reference": "Genesis 29:21-26",
+          "age": "older"
+        },
+        {
+          "event": "Changes Jacob's wages repeatedly",
+          "reference": "Genesis 31:7",
+          "age": "elderly"
+        },
+        {
+          "event": "Pursues Jacob; makes covenant at Galeed",
+          "reference": "Genesis 31:22-55",
+          "age": "elderly"
+        }
+      ],
+      "themes": [
+        "Deception",
+        "Greed",
+        "Family",
+        "Covenant",
+        "Providence"
+      ],
+      "family": {
+        "father": "Bethuel",
+        "mother": null,
+        "spouse": null,
+        "children": [
+          "Leah",
+          "Rachel"
+        ]
+      },
+      "locations": [
+        "Paddan-aram (Haran)",
+        "Galeed (Mizpah)"
+      ],
+      "book": "Genesis",
+      "keyPassages": "Genesis 24:29-60; 29-31"
+    }
+  ]
+}
