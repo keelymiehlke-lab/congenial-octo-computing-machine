@@ -9,6 +9,9 @@ import Storybook from './pages/Storybook';
 import ExtendedLibrary from './pages/ExtendedLibrary';
 import Devotional from './pages/Devotional';
 import Studies from './pages/Studies';
+import Traditions from './pages/Traditions';
+import TraditionsCanons from './pages/TraditionsCanons';
+import TraditionsHistorical from './pages/TraditionsHistorical';
 import TitlePage from './components/TitlePage';
 
 const TITLE_PAGE_PREF_KEY = 'living_scroll_show_title';
@@ -132,6 +135,24 @@ function App() {
             path="/studies" 
             element={
               <Studies profile={userProfile} />
+            } 
+          />
+          <Route 
+            path="/traditions" 
+            element={
+              <Traditions profile={userProfile} />
+            } 
+          />
+          <Route 
+            path="/traditions/canons" 
+            element={
+              <TraditionsCanons profile={userProfile} />
+            } 
+          />
+          <Route 
+            path="/traditions/historical" 
+            element={
+              <TraditionsHistorical profile={userProfile} />
             } 
           />
           <Route 

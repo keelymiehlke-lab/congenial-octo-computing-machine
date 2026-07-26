@@ -8,7 +8,8 @@
       "abbreviation": "KJV",
       "philosophy": "Formal",
       "tier": "free",
-      "description": "Authorized Version (1611). Majestic Elizabethan English, historically authoritative."
+      "description": "Authorized Version (1611). Majestic Elizabethan English, historically authoritative.",
+      "hasDeuterocanon": true
     },
     {
       "id": "nasb",
@@ -16,7 +17,8 @@
       "abbreviation": "NASB",
       "philosophy": "Formal",
       "tier": "premium",
-      "description": "The most literal word-for-word modern English translation."
+      "description": "The most literal word-for-word modern English translation.",
+      "hasDeuterocanon": false
     },
     {
       "id": "esv",
@@ -24,7 +26,8 @@
       "abbreviation": "ESV",
       "philosophy": "Formal",
       "tier": "premium",
-      "description": "Essentially literal translation, balancing accuracy and readability."
+      "description": "Essentially literal translation, balancing accuracy and readability.",
+      "hasDeuterocanon": false
     },
     {
       "id": "asv",
@@ -32,7 +35,8 @@
       "abbreviation": "ASV",
       "philosophy": "Formal",
       "tier": "free",
-      "description": "1901 literal translation, precursor to many modern versions."
+      "description": "1901 literal translation, precursor to many modern versions.",
+      "hasDeuterocanon": false
     },
     {
       "id": "niv",
@@ -40,7 +44,8 @@
       "abbreviation": "NIV",
       "philosophy": "Dynamic",
       "tier": "premium",
-      "description": "The most popular modern translation, balancing word-for-word and thought-for-thought."
+      "description": "The most popular modern translation, balancing word-for-word and thought-for-thought.",
+      "hasDeuterocanon": false
     },
     {
       "id": "nlt",
@@ -48,7 +53,8 @@
       "abbreviation": "NLT",
       "philosophy": "Dynamic",
       "tier": "premium",
-      "description": "Highly readable, thought-for-thought translation in contemporary English."
+      "description": "Highly readable, thought-for-thought translation in contemporary English.",
+      "hasDeuterocanon": false
     },
     {
       "id": "web",
@@ -56,7 +62,8 @@
       "abbreviation": "WEB",
       "philosophy": "Dynamic",
       "tier": "free",
-      "description": "Modern English translation, entirely public domain."
+      "description": "Modern English translation, entirely public domain.",
+      "hasDeuterocanon": true
     },
     {
       "id": "msg",
@@ -64,7 +71,8 @@
       "abbreviation": "MSG",
       "philosophy": "Paraphrase",
       "tier": "premium",
-      "description": "A contemporary paraphrase that brings the Bible to life in modern idiom."
+      "description": "A contemporary paraphrase that brings the Bible to life in modern idiom.",
+      "hasDeuterocanon": false
     },
     {
       "id": "tlb",
@@ -72,7 +80,8 @@
       "abbreviation": "TLB",
       "philosophy": "Paraphrase",
       "tier": "premium",
-      "description": "A classic paraphrase focused on ease of understanding."
+      "description": "A classic paraphrase focused on ease of understanding.",
+      "hasDeuterocanon": false
     },
     {
       "id": "nrsv",
@@ -80,7 +89,8 @@
       "abbreviation": "NRSV",
       "philosophy": "Formal",
       "tier": "premium",
-      "description": "The standard academic and ecumenical translation."
+      "description": "The standard academic and ecumenical translation.",
+      "hasDeuterocanon": false
     }
   ]
 }

@@ -28,7 +28,6 @@ export const REGISTRY = {
   community:  null,           // Placeholder — component added when ready
   journey:    JourneyCompanion,
   people: CharacterProfilesCompanion,
-  cinematic:  null,           // Placeholder — component added when ready
   history:    null,           // Placeholder — component added when ready
   audio:      null,           // Placeholder — component added when ready
   plans:      null,           // Placeholder — component added when ready

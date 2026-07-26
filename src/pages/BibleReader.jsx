@@ -19,7 +19,8 @@ import {
   PenTool,
   Trash2,
   Calendar,
-  GraduationCap
+  GraduationCap,
+  Film
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Paywall from '../components/Paywall';
@@ -174,14 +175,20 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
     return canon.testament?.deuterocanon?.books || [];
   }, [canon]);
 
+  const historicalBooks = useMemo(() => {
+    if (!canon) return [];
+    return canon.testament?.historical_texts?.books || [];
+  }, [canon]);
+
   const navigationBooks = useMemo(() => {
     if (!canon) return [];
     return [
       ...canon.testament.old_testament.books,
       ...deuterocanonBooks,
-      ...canon.testament.new_testament.books
+      ...canon.testament.new_testament.books,
+      ...historicalBooks
     ];
-  }, [canon, deuterocanonBooks]);
+  }, [canon, deuterocanonBooks, historicalBooks]);
 
   const allBooks = navigationBooks;
 
@@ -259,8 +266,12 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
         const params = new URLSearchParams(window.location.hash.split('?')[1]);
         const v1 = params.get('v1');
         const v2 = params.get('v2');
+        const bookParam = params.get('book');
+        const chapterParam = params.get('chapter');
         if (v1) setLeftVersion(v1);
         if (v2) setRightVersion(v2 === 'none' ? null : v2);
+        if (bookParam) setCurrentBook(bookParam);
+        if (chapterParam) setCurrentChapter(parseInt(chapterParam, 10));
 
         setLoading(false);
       } catch (err) {
@@ -286,24 +297,59 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
       }
       try {
         setIsFetching(true);
+        // Use apiBookId for books that need a different name in the API
         const isDeuterocanon = deuterocanonBooks.some(b => b.id === currentBook);
-        if (isDeuterocanon) {
-          const bookInfo = deuterocanonBooks.find(b => b.id === currentBook);
-          const placeholderVerses = [{ verse: 1, text: bookInfo?.summary || 'The text of this book is being prepared for the Living Scroll.' }];
-          setBibleData(prev => ({ ...prev, [versionId]: { ...(prev?.[versionId] || {}), [currentBook]: { ...(prev?.[versionId]?.[currentBook] || {}), [`${currentChapter}`]: placeholderVerses } } }));
-          setFetchedChapters(prev => ({ ...prev, [cacheKey]: true }));
-          setIsFetching(false);
-          return;
+        const bookInfo = isDeuterocanon ? deuterocanonBooks.find(b => b.id === currentBook) : null;
+        const apiBookId = bookInfo?.apiBookId || currentBook;
+        // Some books only work with specific translations (e.g. 3 Maccabees → WEB)
+        const effectiveTranslation = bookInfo?.apiTranslation || apiTranslationId;
+
+        // Books with no API support — try static data first
+        if (bookInfo?.apiBookId === null) {
+          try {
+            const staticRes = await fetch(`/data/apocrypha/${currentBook}.json`);
+            if (staticRes.ok) {
+              const staticData = await staticRes.json();
+              const chapterVerses = staticData.chapters[`${currentChapter}`];
+              if (chapterVerses) {
+                const formattedVerses = chapterVerses.map((v, i) => ({ verse: i + 1, text: v }));
+                setBibleData(prev => ({ ...prev, [versionId]: { ...(prev?.[versionId] || {}), [currentBook]: { ...(prev?.[versionId]?.[currentBook] || {}), [`${currentChapter}`]: formattedVerses } } }));
+                setFetchedChapters(prev => ({ ...prev, [cacheKey]: true }));
+                setIsFetching(false);
+                return;
+              }
+            }
+          } catch (e) { /* fall through to API */ }
         }
-        const response = await fetch(`https://bible-api.com/${currentBook}+${currentChapter}?translation=${apiTranslationId}`);
+
+        const response = await fetch(`https://bible-api.com/${apiBookId}+${currentChapter}?translation=${effectiveTranslation}`);
         const data = await response.json();
         if (data.verses) {
           const formattedVerses = data.verses.map(v => ({ verse: v.verse, text: v.text.trim().replace(/\n/g, ' ') }));
           setBibleData(prev => ({ ...prev, [versionId]: { ...(prev?.[versionId] || {}), [currentBook]: { ...(prev?.[versionId]?.[currentBook] || {}), [`${currentChapter}`]: formattedVerses } } }));
           setFetchedChapters(prev => ({ ...prev, [cacheKey]: true }));
+        } else {
+          // API returned no verses — show placeholder for Deuterocanon and Historical books
+          const isDeuterocanon = deuterocanonBooks.some(b => b.id === currentBook);
+          const isHistorical = historicalBooks.some(b => b.id === currentBook);
+          if (isDeuterocanon || isHistorical) {
+            const allExtraBooks = [...deuterocanonBooks, ...historicalBooks];
+            const bookInfo = allExtraBooks.find(b => b.id === currentBook);
+            const placeholderVerses = [{ verse: 1, text: bookInfo?.summary || 'The text of this book is being prepared for the Living Scroll.' }];
+            setBibleData(prev => ({ ...prev, [versionId]: { ...(prev?.[versionId] || {}), [currentBook]: { ...(prev?.[versionId]?.[currentBook] || {}), [`${currentChapter}`]: placeholderVerses } } }));
+          }
+          setFetchedChapters(prev => ({ ...prev, [cacheKey]: true }));
         }
       } catch (err) {
         console.error(`Failed to fetch chapter ${cacheKey}`, err);
+        // Show summary for Historical books even on API failure
+        const isHistorical = historicalBooks.some(b => b.id === currentBook);
+        if (isHistorical) {
+          const bookInfo = historicalBooks.find(b => b.id === currentBook);
+          const placeholderVerses = [{ verse: 1, text: bookInfo?.summary || 'The text of this book is being prepared for the Living Scroll.' }];
+          setBibleData(prev => ({ ...prev, [versionId]: { ...(prev?.[versionId] || {}), [currentBook]: { ...(prev?.[versionId]?.[currentBook] || {}), [`${currentChapter}`]: placeholderVerses } } }));
+          setFetchedChapters(prev => ({ ...prev, [cacheKey]: true }));
+        }
       } finally {
         setIsFetching(false);
       }
@@ -474,6 +520,7 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
                 const isFirstOT = originalIndex === 0;
                 const isFirstDeuterocanon = originalIndex === (canon?.testament?.old_testament?.books?.length || 0);
                 const isFirstNT = originalIndex === ((canon?.testament?.old_testament?.books?.length || 0) + (canon?.testament?.deuterocanon?.books?.length || 0));
+                const isFirstHistorical = originalIndex === ((canon?.testament?.old_testament?.books?.length || 0) + (canon?.testament?.deuterocanon?.books?.length || 0) + (canon?.testament?.new_testament?.books?.length || 0));
                 const readinessLevel = getReadinessLevel(book.id);
 
                 return (
@@ -481,6 +528,7 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
                     {isFirstOT && searchQuery === '' && <SectionHeader label="Old Testament" sublabel="Law, History, Poetry & Prophets" />}
                     {isFirstDeuterocanon && searchQuery === '' && <SectionHeader label="Deuterocanon" sublabel="Catholic & Orthodox traditions" />}
                     {isFirstNT && searchQuery === '' && <SectionHeader label="New Testament" sublabel="The Gospels & Epistles" />}
+                    {isFirstHistorical && searchQuery === '' && <SectionHeader label="Historical" sublabel="Pseudepigrapha, Early Church & Qumran" />}
                     
                     <button onClick={() => { setCurrentBook(book.id); if (currentBook !== book.id) setCurrentChapter(1); }} className={cn("w-full text-left px-4 py-2.5 rounded-lg transition-all flex items-center justify-between group", currentBook === book.id ? "bg-gold text-white font-bold shadow-md" : "hover:bg-gold/10 hover:translate-x-1")}>
                       <div className="flex items-center gap-2">
@@ -530,6 +578,7 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
               </div>
             </div>
             <div className="flex items-center gap-2">
+              <button onClick={() => navigate('/cinema')} className="p-2 hover:bg-taupe/10 rounded-full transition-colors" title="Living Scroll Cinema"><Film size={20} /></button>
               <button onClick={() => navigate('/studies')} className="p-2 hover:bg-taupe/10 rounded-full transition-colors" title="Topical Studies"><GraduationCap size={20} /></button>
               <button onClick={() => navigate('/devotional')} className="p-2 hover:bg-taupe/10 rounded-full transition-colors" title="Daily Devotional"><Calendar size={20} /></button>
               <button onClick={toggleTheme} className="p-2 hover:bg-taupe/10 rounded-full transition-colors">{isDarkMode ? <Sun size={20} /> : <Moon size={20} />}</button>

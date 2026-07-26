@@ -12,7 +12,9 @@ import {
   TrendingUp,
   Sparkles,
   LogOut,
-  GraduationCap
+  GraduationCap,
+  Film,
+  BookOpen
 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
@@ -40,11 +42,13 @@ const Home = ({ profile, toggleTheme, isDarkMode }) => {
 
         <div className="hidden md:flex items-center gap-8 text-sm font-bold uppercase tracking-widest opacity-70">
           <button onClick={() => navigate('/reader')} className="hover:text-gold transition-colors">Reader</button>
+          <button onClick={() => navigate('/storytime')} className="hover:text-gold transition-colors uppercase">Story Time</button>
+          <button onClick={() => navigate('/cinema')} className="hover:text-gold transition-colors uppercase">Cinema</button>
           <button onClick={() => navigate('/studies')} className="hover:text-gold transition-colors uppercase">Studies</button>
           <button onClick={() => navigate('/devotional')} className="hover:text-gold transition-colors uppercase">Devotional</button>
           <a href="#" className="hover:text-gold transition-colors">Library</a>
-          <button onClick={() => navigate('/map')} className="hover:text-gold transition-colors uppercase">History</button>
-          <button onClick={() => navigate('/map')} className="hover:text-gold transition-colors uppercase">Map</button>
+<button onClick={() => navigate('/biblical-world')} className="hover:text-gold transition-colors uppercase">Biblical World</button>
+          <button onClick={() => navigate('/traditions')} className="hover:text-gold transition-colors uppercase">Traditions</button>
         </div>
 
         <div className="flex items-center gap-4">
@@ -176,18 +180,32 @@ const Home = ({ profile, toggleTheme, isDarkMode }) => {
               desc="Apocrypha & Gnostic texts"
             />
           </div>
-          <div onClick={() => navigate('/map')}>
+          <div onClick={() => navigate('/biblical-world')}>
             <SectionCard 
               icon={<History size={20} />} 
               title="Historical Context" 
               desc="Archaeological findings"
             />
           </div>
-          <div onClick={() => navigate('/map')}>
+          <div onClick={() => navigate('/biblical-world')}>
             <SectionCard 
               icon={<MapIcon size={20} />} 
               title="Interactive Map" 
               desc="Ancient Near East explorer"
+            />
+          </div>
+          <div onClick={() => navigate('/storytime')}>
+            <SectionCard 
+              icon={<BookOpen size={20} />} 
+              title="Story Time" 
+              desc="Illustrated book reading"
+            />
+          </div>
+          <div onClick={() => navigate('/traditions')}>
+            <SectionCard 
+              icon={<BookOpen size={20} />} 
+              title="Traditions" 
+              desc="Canon comparison & historical texts"
             />
           </div>
           <div onClick={() => navigate('/stories')}>
@@ -205,6 +223,37 @@ const Home = ({ profile, toggleTheme, isDarkMode }) => {
             />
           </div>
         </section>
+
+        {/* Cinema Entry */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div 
+            onClick={() => navigate('/cinema')}
+            className="md:col-span-2 rounded-3xl bg-deep-navy dark:bg-charcoal border-2 border-gold/20 p-8 text-white cursor-pointer transition-transform hover:scale-[1.01] active:scale-[0.99]"
+          >
+            <div className="space-y-4">
+              <span className="inline-block px-3 py-1 rounded-md bg-gold/20 text-gold text-[10px] font-bold uppercase tracking-widest border border-gold/30">
+                New
+              </span>
+              <h2 className="font-serif text-2xl md:text-3xl font-bold max-w-md">
+                Living Scroll Cinema
+              </h2>
+              <p className="opacity-70 text-sm leading-relaxed max-w-lg">
+                Experience 17 biblical episodes from Creation to Paul's missionary journeys — with connected Scripture, historical context, maps, and reflection.
+              </p>
+            </div>
+            <div className="flex items-center gap-2 font-bold uppercase tracking-widest text-xs text-gold mt-6 group-hover:gap-4 transition-all">
+              Browse Episodes <ChevronRight size={16} />
+            </div>
+          </div>
+
+          <div onClick={() => navigate('/cinema')}>
+            <SectionCard 
+              icon={<Film size={20} />} 
+              title="Browse Cinema" 
+              desc="17 OT & NT episodes"
+            />
+          </div>
+        </div>
 
         {/* Profile Footer */}
         <div className="pt-12 border-t border-taupe/20 dark:border-soft-white/10 flex flex-col md:flex-row justify-between items-center gap-6">

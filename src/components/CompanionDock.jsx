@@ -5,7 +5,6 @@ import {
   Search, 
   MessageCircle, 
   PenTool,
-  Film,
   StickyNote,
   User
 } from 'lucide-react';
@@ -15,7 +14,6 @@ export const COMPANIONS = [
   { id: 'world', icon: Compass, title: 'Biblical World', question: 'Where and when did this happen?' },
   { id: 'story', icon: BookOpen, title: 'Story', question: 'What happened?' },
   { id: 'people', icon: User, title: 'Characters', question: 'Who is in this story?' },
-  { id: 'cinematic', icon: Film, title: 'Cinematic', question: 'What might this have looked like?' },
   { id: 'search', icon: Search, title: 'Discovery', question: 'What else connects to this?' },
   { id: 'community', icon: MessageCircle, title: 'Community', question: 'How has God spoken to others?' },
   { id: 'notes', icon: StickyNote, title: 'Notes & Highlights', question: 'What am I learning?' },
