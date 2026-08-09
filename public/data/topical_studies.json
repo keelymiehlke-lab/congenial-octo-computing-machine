@@ -1,0 +1,317 @@
+{
+  "categories": [
+    {
+      "id": "women",
+      "name": "Women",
+      "order": 1,
+      "description": "Studies exploring the lives, faith, and calling of women in Scripture and today.",
+      "topics": [
+        {
+          "id": "identity-and-worth",
+          "name": "Identity and Worth",
+          "description": "Discovering our true identity as daughters of the King and women of inherent worth.",
+          "type": "single",
+          "totalDays": 1,
+          "days": [
+            {
+              "day": 1,
+              "title": "Created for a Purpose",
+              "introduction": "From the very beginning, Scripture affirms that women bear the image of God. This study explores the profound truth that our identity is not shaped by culture, achievement, or the opinions of others, but by the One who formed us with intention and love. We are not accidents — we are handcrafted masterpieces, created with dignity, purpose, and worth that cannot be diminished.",
+              "keyScripture": {
+                "passages": ["Genesis 1:26–28", "Psalm 139:13–18", "Ephesians 2:10", "1 Peter 2:9"],
+                "primaryText": "I praise you because I am fearfully and wonderfully made; your works are wonderful, I know that full well.",
+                "primaryRef": "Psalm 139:14"
+              },
+              "biblicalContext": "In a world where women in ancient cultures were often defined by their relationships to men—daughter, wife, mother—the biblical narrative breaks the mold. From the very first chapter of Genesis, women are included in the image of God (Genesis 1:27, 'male and female he created them'). Throughout Scripture, God chooses women as leaders, prophets, judges, and key figures in the story of redemption. This counter-cultural thread reveals that identity in God's kingdom is not hierarchical but sacred and equal.",
+              "guidedTeaching": "Consider three truths about your identity:\n\n**1. You are created.** Your existence is not random. Psalm 139 describes God knitting you together in your mother's womb — a picture of intimate, intentional creation. Before you took your first breath, you were known.\n\n**2. You are image-bearing.** Genesis 1 says both male and female bear God's image. This means you reflect something of God that no one else can. Your personality, your gifts, your perspective — these are not mistakes but divine design.\n\n**3. You are redeemed.** Ephesians 2:10 says we are God's 'workmanship' — the Greek word poiēma, from which we get 'poem.' You are God's poem, created anew in Christ for good works prepared in advance. Your past does not define you. Your worth does not rise and fall with your performance.\n\nIn a world that constantly tells you who you should be, let Scripture tell you who you already are.",
+              "reflectionQuestions": [
+                "What messages from culture have shaped how you see your identity?",
+                "How does knowing you were 'fearfully and wonderfully made' change how you view yourself?",
+                "Is there a part of your story you believe disqualifies you from being used by God? What would it look like to surrender that belief?",
+                "Who in your life reflects God's image in a way that inspires you?"
+              ],
+              "practicalApplication": "This week, write down one lie you have believed about your identity. Find a Scripture that directly counters that lie, write it on a card, and place it where you'll see it daily. Speak it aloud each morning.",
+              "prayer": "Father, thank you that I am not a mistake or an afterthought. You formed me with intention, love, and purpose. Help me to see myself the way you see me — as your beloved daughter, created in your image, redeemed by your Son, and filled with your Spirit. When the world tells me who to be, let your Word tell me who I am. In Jesus' name, amen.",
+              "closingScripture": "See what great love the Father has lavished on us, that we should be called children of God! And that is what we are! — 1 John 3:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "men",
+      "name": "Men",
+      "order": 2,
+      "description": "Studies on biblical manhood, character, leadership, and walking faithfully.",
+      "topics": [
+        {
+          "id": "character-and-integrity",
+          "name": "Character and Integrity",
+          "description": "Building a life of honesty, faithfulness, and moral courage that honors God.",
+          "type": "single",
+          "totalDays": 1,
+          "days": [
+            {
+              "day": 1,
+              "title": "The Unseen Foundation",
+              "introduction": "Integrity is what you do when no one is watching. In a world that often rewards image over substance, God calls men to build their lives on the solid foundation of character. This study examines what it means to be a person whose private life matches their public profession — a man whose yes is yes, whose word is true, and whose heart is fully devoted to God.",
+              "keyScripture": {
+                "passages": ["Proverbs 10:9", "Psalm 15:1–5", "Daniel 6:1–5", "Matthew 5:33–37"],
+                "primaryText": "Whoever walks in integrity walks securely, but whoever takes crooked paths will be found out.",
+                "primaryRef": "Proverbs 10:9"
+              },
+              "biblicalContext": "In the ancient world, a man's word was his bond — and integrity was the currency of trust. The Hebrew word for integrity, tom, means 'completeness, fullness, innocence, simplicity.' It describes a life that is whole and undivided, not fractured by duplicity. The Psalms picture integrity as the qualification for dwelling in God's presence (Psalm 15). Daniel provides the ultimate example: even his enemies could find no corruption in him, because he was trustworthy in both the small things and the great. Integrity was not merely personal piety; it was the foundation of a just society.",
+              "guidedTeaching": "Integrity is built in three dimensions:\n\n**1. Private integrity (character before God).** Who are you when the door is closed, the screen is dark, and no human eye can see? The man of God cultivates the same devotion in secret that he shows in public. This is where integrity begins — in the unseen habits of prayer, Scripture, and obedience.\n\n**2. Relational integrity (character before others).** Proverbs 10:9 says walking in integrity brings security — your word is reliable, your commitments hold, your relationships have no hidden agendas. This means keeping promises, paying debts, telling the truth even when it costs you, and refusing to flatter or deceive.\n\n**3. Structural integrity (character under pressure).** Like Daniel, the man of integrity is the same person whether he is in a palace or a lion's den. Pressure reveals character; it doesn't create it. The decisions you make in small, unnoticed moments build the moral muscle for the big tests.",
+              "reflectionQuestions": [
+                "In what areas of your life is your private reality different from your public image?",
+                "Think of a time when integrity cost you something. Was it worth it?",
+                "Who in your life has modeled integrity in a way that impacted you?",
+                "What is one small decision you face regularly where you compromise your integrity?",
+                "How would your relationships change if you committed to absolute honesty?"
+              ],
+              "practicalApplication": "Identify one area where you have been inconsistent — a promise not kept, a truth not told, a standard not held. This week, make it right. If it requires an apology, offer it. If it requires a change, make it. Write down the commitment and share it with a trusted friend who will hold you accountable.",
+              "prayer": "Lord, you search my heart and know me completely. I confess that I am tempted to wear masks — to be one person in public and another in private. Give me the courage to walk in integrity. Let my heart be undivided. Make me a man whose word is true, whose life is whole, and whose character honors you in every circumstance. In Jesus' name, amen.",
+              "closingScripture": "The integrity of the upright guides them, but the unfaithful are destroyed by their duplicity. — Proverbs 11:3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "couples",
+      "name": "Couples and Relationships",
+      "order": 3,
+      "description": "Studies on marriage, dating, communication, and building relationships that honor God.",
+      "topics": [
+        {
+          "id": "communication-and-conflict",
+          "name": "Communication and Conflict",
+          "description": "Learning to speak the truth in love, listen with humility, and find unity through faithful conflict.",
+          "type": "multi-day",
+          "totalDays": 3,
+          "days": [
+            {
+              "day": 1,
+              "title": "The Heart of Communication",
+              "introduction": "Every relationship has conflict. The question is not whether disagreements will come, but how we navigate them when they do. Scripture calls us to a radically different approach — one rooted in humility, patience, and love. This three-day series explores how to communicate in a way that builds bridges instead of walls, reflecting the character of Christ in our most difficult conversations.",
+              "keyScripture": {
+                "passages": ["James 1:19–20", "Proverbs 15:1", "Ephesians 4:29–32", "Proverbs 18:13"],
+                "primaryText": "My dear brothers and sisters, take note of this: Everyone should be quick to listen, slow to speak and slow to become angry, because human anger does not produce the righteousness that God desires.",
+                "primaryRef": "James 1:19–20"
+              },
+              "biblicalContext": "In the ancient world, honor and shame governed relationships. A public insult could damage a family's standing for generations. Yet Scripture consistently calls for a different way — one that values understanding over winning, reconciliation over being right. The book of Proverbs is filled with wisdom about words: 'A gentle answer turns away wrath' (15:1), 'The tongue has the power of life and death' (18:21). James warns that the tongue is a small fire that can set a forest ablaze. The early Christian communities, composed of diverse ethnic and social groups, had to learn this lesson deeply. Paul's instruction to 'speak the truth in love' (Ephesians 4:15) was not abstract theology — it was the daily practice of people learning to live as one body.",
+              "guidedTeaching": "Three biblical principles for communication:\n\n**1. Quick to listen, slow to speak.** James gives the order carefully. Listening is not just waiting for your turn to talk — it is seeking to truly understand your partner's heart. Proverbs 18:13 warns that answering before listening is folly and shame.\n\n**2. A gentle answer turns away wrath.** Your tone matters as much as your words. A harsh tone escalates; a gentle tone disarms. You can be right in what you say but wrong in how you say it.\n\n**3. Speak the truth in love.** Truth without love is brutality. Love without truth is sentimentality. The goal is not to win an argument but to grow closer to each other and to God. Ask yourself: Am I speaking to be helpful or to be hurtful? Am I building up or tearing down?",
+              "reflectionQuestions": [
+                "Think of your last disagreement. Were you quick to listen or quick to respond?",
+                "What triggers you to escalate rather than de-escalate in conflict?",
+                "Is there a topic you and your partner struggle to discuss without tension? What would change if you approached it with James 1:19 in mind?",
+                "How can you and your partner create a safe space for honest conversations?"
+              ],
+              "practicalApplication": "This week, before entering a potentially difficult conversation, pause and pray: 'Lord, make me quick to listen, slow to speak, and slow to become angry.' Practice this prayer before every significant conversation. Notice the difference it makes.",
+              "prayer": "Father, you have called us to live in relationship, and relationships require communication. Teach us to listen before we speak, to understand before we respond, and to love before we correct. Guard our tongues and soften our hearts. Let our words build up and not tear down. In Jesus' name, amen.",
+              "closingScripture": "A gentle answer turns away wrath, but a harsh word stirs up anger. — Proverbs 15:1"
+            },
+            {
+              "day": 2,
+              "title": "Conflict as a Path to Deeper Unity",
+              "introduction": "Most of us see conflict as a sign that something is wrong in our relationship. But what if conflict, handled well, is actually a door to deeper intimacy? This session explores how disagreement, when approached with humility and grace, can become one of the most powerful tools for growth in a relationship.",
+              "keyScripture": {
+                "passages": ["Matthew 18:15–17", "Ephesians 4:26–27", "Colossians 3:12–14", "Proverbs 27:17"],
+                "primaryText": "In your anger do not sin: Do not let the sun go down while you are still angry, and do not give the devil a foothold.",
+                "primaryRef": "Ephesians 4:26–27"
+              },
+              "biblicalContext": "Paul's instruction in Ephesians 4 is remarkable: he doesn't say 'do not be angry.' Anger is a real, human emotion. Instead, he says 'in your anger do not sin.' The issue is not the feeling but what we do with it. The early church was composed of people from vastly different backgrounds — Jews and Gentiles, rich and poor, slaves and free. Conflict was inevitable. Paul's solution was not to avoid conflict but to resolve it quickly ('do not let the sun go down while you are still angry'). The goal was not the absence of disagreement but the presence of reconciliation. Matthew 18 provides a clear process for addressing conflict directly, privately, and redemptively — a model that protects relationships rather than destroying them.",
+              "guidedTeaching": "Four principles for redemptive conflict:\n\n**1. Address conflict quickly.** 'Don't let the sun go down on your anger' is practical wisdom. Unresolved anger gives the enemy a foothold. Small grievances become bitter roots. Address issues while they are still small.\n\n**2. Speak directly, not about.** Matthew 18 says go to your brother or sister privately. Don't triangulate — don't complain to others about your partner. Take the courageous step of speaking directly with love.\n\n**3. Attack the problem, not the person.** The goal is to resolve the issue, not to win a fight. Use 'I feel' statements rather than 'you always' accusations. Own your part of the conflict.\n\n**4. Pursue reconciliation, not victory.** Sometimes the most loving thing is to release your 'right' to be right. Ask yourself: Is this worth winning if it damages our relationship?",
+              "reflectionQuestions": [
+                "What is your typical conflict style — fight, flight, freeze, or fix?",
+                "Is there an unresolved conflict in your relationship right now? What is one step you can take toward resolution today?",
+                "How do you distinguish between a disagreement worth pursuing and one worth releasing?",
+                "What would change if you saw every conflict as an opportunity for deeper intimacy?"
+              ],
+              "practicalApplication": "If there is a current conflict you have been avoiding, take one step toward resolution today. Write an honest but gentle note, initiate a conversation, or simply ask your partner: 'I want to understand your heart about this better. Can we talk?'",
+              "prayer": "Lord, conflict is hard. It's easier to avoid, to deflect, or to blame. Give us the courage to address disagreements with grace and honesty. Help us to see conflict not as a threat to our relationship but as a path to deeper understanding. Guard our tongues and keep our hearts soft. In Jesus' name, amen.",
+              "closingScripture": "As iron sharpens iron, so one person sharpens another. — Proverbs 27:17"
+            },
+            {
+              "day": 3,
+              "title": "Forgiveness and Restoration",
+              "introduction": "Every relationship will face moments of hurt — words spoken in anger, trust broken, expectations unmet. In these moments, we face a choice: build a wall or build a bridge. Forgiveness is the way of Christ, and it is the only path to lasting unity. This session explores what biblical forgiveness looks like and how to rebuild trust after conflict.",
+              "keyScripture": {
+                "passages": ["Colossians 3:12–14", "Matthew 18:21–35", "Ephesians 4:31–32", "1 Peter 4:8"],
+                "primaryText": "Bear with each other and forgive one another if any of you has a grievance against someone. Forgive as the Lord forgave you.",
+                "primaryRef": "Colossians 3:13"
+              },
+              "biblicalContext": "Peter asked Jesus how many times he should forgive someone — suggesting seven times, which was already generous by rabbinic standards. Jesus responded: seventy-seven times (or seventy times seven), meaning unlimited forgiveness. To drive the point home, Jesus told the parable of the unmerciful servant — a man who was forgiven an enormous debt (10,000 talents — literally unpayable) but refused to forgive a small debt. The parable reveals that our forgiveness of others is rooted in the far greater forgiveness we have received. To withhold forgiveness is to forget the cross. In the early church, this teaching was revolutionary in a culture of honor, shame, and vendetta.",
+              "guidedTeaching": "Three aspects of biblical forgiveness:\n\n**1. Forgiveness is a decision, not a feeling.** You may not feel like forgiving. But forgiveness is a choice — a decision to release the other person from the debt you believe they owe you. Feelings often follow obedience.\n\n**2. Forgiveness is not the same as trust.** You can forgive someone and still have boundaries. Forgiveness releases the past; trust is rebuilt over time through consistent behavior.\n\n**3. Forgiveness reflects the gospel.** Colossians 3:13 says 'forgive as the Lord forgave you.' How did Christ forgive you? Freely, fully, before you deserved it, and without holding your sins against you. That is the model.",
+              "reflectionQuestions": [
+                "Is there someone you need to forgive — not because they deserve it, but because you need freedom?",
+                "What is the difference between forgiving someone and trusting them again?",
+                "How does remembering the forgiveness you have received in Christ change the way you forgive others?",
+                "What would it look like to take a concrete step toward forgiveness this week?"
+              ],
+              "practicalApplication": "Write down the name of anyone you are holding a grudge against — or a hurt you have not fully released. In prayer, say their name and release them to God. You may need to do this multiple times, and that's okay. Forgiveness is a process. If appropriate and safe, consider speaking words of forgiveness to that person directly.",
+              "prayer": "Father, you have forgiven me so much — more than I can comprehend. Help me to extend that same forgiveness to others. Release me from the bitterness and resentment I have been carrying. Give me a heart of compassion, kindness, humility, gentleness, and patience — just as you have shown me. In Jesus' name, amen.",
+              "closingScripture": "Be kind and compassionate to one another, forgiving each other, just as in Christ God forgave you. — Ephesians 4:32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health and Hard Seasons",
+      "order": 4,
+      "description": "Studies for those navigating illness, pain, grief, and the difficult seasons of life — rooted in hope, not in medical advice.",
+      "topics": [
+        {
+          "id": "hope-in-chronic-illness",
+          "name": "Finding Hope in Chronic Illness",
+          "description": "Navigating the spiritual and emotional realities of long-term illness with faith, honesty, and hope.",
+          "type": "single",
+          "totalDays": 1,
+          "days": [
+            {
+              "day": 1,
+              "title": "Hope When Healing Doesn't Come",
+              "introduction": "Chronic illness is a unique kind of suffering — it is not a single event but a long, ongoing journey. The prayers for healing continue, the doctor visits accumulate, and the question 'Why?' lingers. This study is not about providing medical answers or promising that faith will cure you. It is about finding God in the midst of unanswered prayers and discovering that hope is not the absence of pain but the presence of Christ within it.",
+              "keyScripture": {
+                "passages": ["2 Corinthians 12:7–10", "Psalm 42:1–5", "Romans 8:18–25", "Isaiah 43:1–3"],
+                "primaryText": "My grace is sufficient for you, for my power is made perfect in weakness.",
+                "primaryRef": "2 Corinthians 12:9"
+              },
+              "biblicalContext": "Paul had a 'thorn in the flesh' — a chronic affliction he begged God to remove. We don't know exactly what it was, but we know it was persistent and painful. Paul prayed three times for healing, and God's answer was not removal but sufficient grace. This is a pivotal moment in Scripture because it redefines what healing looks like: sometimes God heals by removing the affliction, and sometimes he heals by giving strength to endure it. Throughout the Psalms, the writers model raw honesty about pain while also choosing to hope in God. Lament is not the opposite of faith — it is the language of faith in the midst of suffering.",
+              "guidedTeaching": "Three truths to hold onto:\n\n**1. Your suffering is not a sign of God's abandonment.** Illness is not punishment. Jesus made this clear in John 9 — the man born blind was not suffering because of sin. We live in a broken world where bodies fail. God's presence is not withdrawn when pain arrives; he is closest to the brokenhearted.\n\n**2. Grace is sufficient — even when it doesn't feel like it.** Paul learned that Christ's power was made perfect in weakness. This doesn't minimize your pain, but it reframes it. Your weakness becomes a space where God's strength can be displayed. The church has seen this for two thousand years: those who suffer deeply often know God most intimately.\n\n**3. Hope is not the same as optimism.** Optimism says 'I'll get better.' Hope says 'God is with me regardless.' Hope is anchored in the character of God, not in changing circumstances. Romans 8 describes creation groaning — and we groan with it — but we groan in hope, waiting for the final redemption when every tear will be wiped away.\n\n**Note:** This study is pastoral and Scripture-based. It does not replace professional medical care. If you are struggling with your health, please continue to seek appropriate medical support and counsel.",
+              "reflectionQuestions": [
+                "What has been the hardest part of your health journey — physically, emotionally, or spiritually?",
+                "Have you ever felt that your illness was a sign of God's distance? How does Scripture challenge that?",
+                "What does 'my grace is sufficient for you' mean to you in this season?",
+                "Is there a way God has sustained you through this journey that you might not have experienced otherwise?"
+              ],
+              "practicalApplication": "This week, write a short lament — a honest prayer expressing your pain, frustration, and questions to God. Don't edit it or make it sound pious. Read it aloud to God. Then, after you have expressed your lament, write one sentence of trust: 'But I will hope in you because...'",
+              "prayer": "Lord, this journey is hard. There are days I don't understand, days I am tired, days I wonder if you hear my prayers. But I choose to bring my honest questions to you — because you are big enough to hold them. Meet me in my weakness. Let your power be made perfect in my struggle. Sustain me with your grace. Hold me close. In Jesus' name, amen.",
+              "closingScripture": "But those who hope in the Lord will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint. — Isaiah 40:31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emotional-wellbeing",
+      "name": "Emotional Wellbeing",
+      "order": 5,
+      "description": "Studies addressing anxiety, fear, grief, and emotional health from a biblical perspective of hope and wholeness.",
+      "topics": [
+        {
+          "id": "anxiety-and-fear",
+          "name": "Anxiety and Fear",
+          "description": "Finding peace in a world of worry — learning to bring our fears to God and receive his peace.",
+          "type": "single",
+          "totalDays": 1,
+          "days": [
+            {
+              "day": 1,
+              "title": "Peace That Passes Understanding",
+              "introduction": "Anxiety is a universal human experience. It visits us in the middle of the night, it whispers worst-case scenarios, it tightens our chest and clouds our minds. Scripture does not shame us for feeling anxious — it meets us in our anxiety with an invitation: bring it to God. This study explores the biblical path from fear to peace, not by pretending our worries don't exist, but by entrusting them to the One who holds our future.",
+              "keyScripture": {
+                "passages": ["Philippians 4:4–9", "Matthew 6:25–34", "1 Peter 5:6–7", "Psalm 34:4–8"],
+                "primaryText": "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God. And the peace of God, which transcends all understanding, will guard your hearts and your minds in Christ Jesus.",
+                "primaryRef": "Philippians 4:6–7"
+              },
+              "biblicalContext": "Paul wrote Philippians from prison. He was awaiting trial, facing possible execution, separated from the people he loved. Yet this is the letter that contains the most joyful and peace-filled passages in Scripture. When Paul says 'do not be anxious,' he is not giving advice from a comfortable chair — he is writing from chains. The Greek word for 'anxious' (merimnaō) means to be divided, distracted, pulled in different directions. Anxiety fragments our attention. Paul's prescription is not 'try harder' but 'pray more' — specifically, prayer with thanksgiving. The result is not the absence of problems but the presence of a peace that 'transcends all understanding' — a peace that doesn't make sense given the circumstances. Jesus, in the Sermon on the Mount, also addressed worry directly: 'Do not worry about your life' — pointing to the birds and the lilies as evidence of God's faithful provision.",
+              "guidedTeaching": "Three biblical steps for managing anxiety:\n\n**1. Bring your anxiety to God in prayer.** Philippians 4:6 says 'in every situation, by prayer and petition, with thanksgiving, present your requests to God.' Notice the progression: prayer (general conversation), petition (specific requests), thanksgiving (remembering past faithfulness). Don't just worry — pray. Turn your worries into prayers.\n\n**2. Focus on what is true, noble, and right.** Philippians 4:8 gives us a filter for our thoughts. Anxiety often fixates on worst-case scenarios. Paul invites us to deliberately redirect our minds to what is true, honorable, just, pure, lovely, commendable, excellent, and praiseworthy. This is not denial — it is discernment.\n\n**3. Cast your cares because he cares for you.** 1 Peter 5:7 uses the image of casting or throwing — a deliberate, active release. You are not meant to carry the weight of the world on your shoulders. God invites you to transfer that weight to him.\n\n**Important:** This study is pastoral and Scripture-based. If you are experiencing severe anxiety, panic attacks, or depression, please seek support from a qualified mental health professional. God works through both prayer and physicians.",
+              "reflectionQuestions": [
+                "What worries have been occupying your mind most frequently?",
+                "What would change if you turned each worry into a specific prayer request?",
+                "What 'true, noble, right, pure, lovely, commendable' things can you choose to focus on today?",
+                "Is there a worry you have been carrying alone that you need to cast onto God?"
+              ],
+              "practicalApplication": "Make a list of everything you are anxious about right now. For each item, write a one-sentence prayer. Then read the list aloud to God. After praying, tear up or delete the list as a physical act of releasing your cares to him. Repeat this as often as needed — anxiety is not defeated in a single battle but in a daily war.",
+              "prayer": "Father, my heart is heavy with worries. I bring them to you one by one — things I cannot control, outcomes I cannot guarantee, fears that keep me awake at night. I choose to entrust them to you. Give me your peace — the peace that doesn't depend on my circumstances but on your unchanging faithfulness. Guard my heart and mind in Christ Jesus. In Jesus' name, amen.",
+              "closingScripture": "Cast all your anxiety on him because he cares for you. — 1 Peter 5:7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faith",
+      "name": "Faith and Spiritual Growth",
+      "order": 6,
+      "description": "Studies on deepening your relationship with God through prayer, Scripture, spiritual disciplines, and trusting him in every season.",
+      "topics": [
+        {
+          "id": "hearing-god-in-waiting",
+          "name": "Hearing God in Seasons of Waiting",
+          "description": "Learning to discern God's voice and rest in his presence when the answers aren't clear and the waiting stretches on.",
+          "type": "multi-day",
+          "totalDays": 3,
+          "days": [
+            {
+              "day": 1,
+              "title": "The Gift of Waiting",
+              "introduction": "We live in a world of instant everything — instant answers, instant downloads, instant gratification. But God is not bound by our timelines. Some of the most formative seasons of faith are the ones we would never choose: the waiting seasons. This three-day study explores how to hear God not in spite of the waiting, but through it.",
+              "keyScripture": {
+                "passages": ["Isaiah 40:28–31", "Psalm 27:13–14", "Lamentations 3:22–26", "Habakkuk 2:1–3"],
+                "primaryText": "The Lord is good to those who wait for him, to the soul who seeks him. It is good that one should wait quietly for the salvation of the Lord.",
+                "primaryRef": "Lamentations 3:25–26"
+              },
+              "biblicalContext": "The biblical word for 'wait' (qavah in Hebrew) means more than passive marking of time. It carries the sense of twisting or entwining — like a rope being braided. To wait on the Lord is to be intertwined with him, drawing strength from the connection. The prophets and psalmists knew long waiting. Abraham waited decades for Isaac. Israel waited four hundred years in Egypt. The exiles waited seventy years in Babylon. Simeon and Anna waited a lifetime to see the Messiah. In every case, the waiting was not empty time — it was formative time. God was preparing his people for what he was about to do.",
+              "guidedTeaching": "Three perspectives on waiting:\n\n**1. Waiting is not wasted time.** In our culture, waiting feels like an interruption. In Scripture, waiting is a posture of trust. Isaiah 40 says those who wait on the Lord renew their strength. The waiting itself is the process of renewal.\n\n**2. Waiting deepens our hearing.** When we are busy, we are often too distracted to hear God. Waiting strips away distractions. It creates space. It is in the quiet, patient posture that we begin to recognize God's voice more clearly.\n\n**3. Waiting is not passive.** Biblical waiting is active expectation — like a watchman scanning the horizon. You don't just sit; you stay alert. You continue to pray, to trust, to obey what you already know while you wait for what you don't yet understand.",
+              "reflectionQuestions": [
+                "What season of waiting are you in right now?",
+                "How have you seen God work in past seasons of waiting?",
+                "What would change if you saw your current waiting not as a delay but as an invitation to draw closer to God?",
+                "What distractions might be keeping you from hearing God in this season?"
+              ],
+              "practicalApplication": "Set aside 15 minutes of uninterrupted silence today. No phone, no music, no agenda. Simply sit in God's presence and say, 'Speak, Lord, your servant is listening.' If nothing comes, that's okay. The practice of silence itself trains your heart to hear.",
+              "prayer": "Lord, waiting is hard. I want answers, clarity, movement. But I choose to trust that you are working even when I cannot see it. Quiet my restless heart. Help me to wait not with frustration but with expectation. Speak to me in the silence. In Jesus' name, amen.",
+              "closingScripture": "Be still before the Lord and wait patiently for him. — Psalm 37:7"
+            },
+            {
+              "day": 2,
+              "title": "Recognizing His Voice",
+              "introduction": "How do we know when God is speaking? In a world of noise — opinions, advice, fears, desires — discerning the voice of the Shepherd from all the other voices is one of the most important skills of the Christian life. This session explores how to recognize and respond to God's voice with confidence and humility.",
+              "keyScripture": {
+                "passages": ["John 10:1–5, 14–16", "1 Kings 19:11–13", "Psalm 46:10", "Hebrews 1:1–2"],
+                "primaryText": "My sheep listen to my voice; I know them, and they follow me.",
+                "primaryRef": "John 10:27"
+              },
+              "biblicalContext": "The image of the shepherd and sheep would have been deeply familiar to Jesus' audience. In ancient Israel, shepherds led their flocks by voice. The sheep learned to recognize their shepherd's call and would not follow a stranger. Jesus uses this image to describe the relationship between himself and his followers. In 1 Kings 19, Elijah experienced God not in the powerful wind, earthquake, or fire — but in a 'gentle whisper.' This is a recurring pattern: God often speaks not in dramatic displays but in quiet, persistent nudges. Hebrews 1 tells us God has spoken in many ways — through prophets, through Scripture, and ultimately through his Son. Recognizing his voice requires familiarity — time spent in his presence and in his Word.",
+              "guidedTeaching": "Four ways God speaks:\n\n**1. Through Scripture.** This is the primary and most reliable way God speaks. Any prompting that contradicts Scripture is not from God. The more you know the Word, the better you recognize the voice of the Author.\n\n**2. Through the Holy Spirit's prompting.** A still, small voice — a sense of peace or conviction, a nudge in a particular direction. This requires learning to distinguish your own thoughts from the Spirit's leading over time.\n\n**3. Through circumstances and open/closed doors.** God often confirms his direction through circumstances — but circumstances alone are not enough. They must be weighed against Scripture, prayer, and wise counsel.\n\n**4. Through the body of Christ.** God speaks through other believers — through teaching, counsel, correction, and encouragement. Proverbs says there is wisdom in the multitude of counselors.",
+              "reflectionQuestions": [
+                "In what ways have you most clearly heard God speak in the past?",
+                "How do you distinguish between your own thoughts and God's voice?",
+                "What role does Scripture play in your ability to recognize God's voice?",
+                "Is there a prompting you have been sensing that you have not acted on? What holds you back?"
+              ],
+              "practicalApplication": "This week, practice the 'two-listening' exercise. When you pray, don't just speak — listen. After presenting your requests, sit silently for two minutes and ask: 'Lord, is there anything you want to say to me?' Write down whatever comes to mind — even if it seems ordinary. Over time, you will learn to distinguish his voice.",
+              "prayer": "Lord, you said your sheep know your voice. Teach me to recognize you among all the other voices competing for my attention. Help me to know Scripture so deeply that your voice is unmistakable. Give me discernment to distinguish your leading from my own desires. I am listening. Speak, Lord. In Jesus' name, amen.",
+              "closingScripture": "Call to me and I will answer you and tell you great and unsearchable things you do not know. — Jeremiah 33:3"
+            },
+            {
+              "day": 3,
+              "title": "Trusting When the Answers Don't Come",
+              "introduction": "Perhaps the hardest part of waiting is not the delay itself, but the silence — the sense that God is not answering, not speaking, not moving. What do we do when heaven seems silent? This final session explores how to trust God not only when we hear his voice but also when we cannot hear it at all.",
+              "keyScripture": {
+                "passages": ["Psalm 13:1–6", "Job 23:8–10", "Isaiah 55:8–9", "Mark 4:35–41"],
+                "primaryText": "For my thoughts are not your thoughts, neither are your ways my ways, declares the Lord.",
+                "primaryRef": "Isaiah 55:8"
+              },
+              "biblicalContext": "The Psalms are filled with raw, honest laments. 'How long, Lord? Will you forget me forever?' (Psalm 13). The psalmists did not pretend to have answers when God seemed silent. They voiced their pain. But they also chose to trust. Job said, 'Though he slay me, yet will I hope in him.' Even when he could not understand his circumstances, he refused to abandon his trust. In Mark 4, the disciples were terrified in the storm while Jesus slept. They cried out, 'Don't you care?' The storm was silenced, but the lesson remained: even when Jesus seems asleep, he is still Lord over the storm. The silence of God is not the absence of God. It is an invitation to deeper faith — faith that trusts not in what we feel but in who God is.",
+              "guidedTeaching": "Three anchors when God seems silent:\n\n**1. Anchor in what you know, not what you feel.** Feelings change. God's character does not. When you cannot sense his presence, remember his promises. Write down what you know to be true about God — from Scripture, from your own history with him — and read it aloud.\n\n**2. Lament is allowed — and encouraged.** God is not threatened by your honesty. The Psalms give you permission to say exactly how you feel. Lament is not a lack of faith; it is faith bringing its pain to God rather than walking away.\n\n**3. Trust is a choice you make daily.** Trust is not a feeling that washes over you. It is a decision you make — sometimes moment by moment — to believe that God is good, that he is working, and that he will fulfill his promises, even when you can't see how.",
+              "reflectionQuestions": [
+                "Have you experienced a season of spiritual silence? What was that like?",
+                "What promises from God can you cling to when you can't feel his presence?",
+                "How is trusting God in silence different from giving up on faith?",
+                "What is one thing you know to be true about God that you can hold onto today?"
+              ],
+              "practicalApplication": "Create a 'remembrance stone' — write down three times in your life when God was faithful, even in hindsight. Keep this list where you can see it. When silence comes, read it as a testimony that the same God who was faithful before is faithful now, even when you cannot hear him.",
+              "prayer": "Lord, silence is hard. I want to hear you, to feel you, to know you are near. When I cannot sense your presence, help me to trust your promises. Anchor my faith in what I know to be true about you, not in what I feel in the moment. You have been faithful before. I trust you to be faithful again. In Jesus' name, amen.",
+              "closingScripture": "Though the fig tree does not bud and there are no grapes on the vines, though the olive crop fails and the fields produce no food, though there are no sheep in the pen and no cattle in the stalls, yet I will rejoice in the Lord, I will be joyful in God my Savior. — Habakkuk 3:17–18"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

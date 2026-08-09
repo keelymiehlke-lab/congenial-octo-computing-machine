@@ -15,7 +15,4 @@ export default defineConfig({
     cors: true,
   },
   plugins: [react()],
-  define: {
-    localStorage: 'window.safeLocalStorage'
-  }
 })

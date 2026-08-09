@@ -8,11 +8,19 @@ import MapExplorer from './pages/MapExplorer';
 import Storybook from './pages/Storybook';
 import ExtendedLibrary from './pages/ExtendedLibrary';
 import Devotional from './pages/Devotional';
+import Studies from './pages/Studies';
+import Traditions from './pages/Traditions';
+import TraditionsCanons from './pages/TraditionsCanons';
+import TraditionsHistorical from './pages/TraditionsHistorical';
+import TitlePage from './components/TitlePage';
+
+const TITLE_PAGE_PREF_KEY = 'living_scroll_show_title';
 
 function App() {
   const [userProfile, setUserProfile] = useState(null);
   const [loading, setLoading] = useState(true);
   const [isDarkMode, setIsDarkMode] = useState(false);
+  const [showTitle, setShowTitle] = useState(false);
 
   useEffect(() => {
     const savedProfile = localStorage.getItem('canon_context_profile');
@@ -28,6 +36,15 @@ function App() {
     } else {
       setIsDarkMode(false);
       document.documentElement.classList.remove('dark');
+    }
+
+    // Title page: show on first visit, then check preference
+    const titleSeen = localStorage.getItem('living_scroll_title_seen');
+    const showTitlePref = localStorage.getItem(TITLE_PAGE_PREF_KEY);
+    if (!titleSeen) {
+      setShowTitle(true);
+    } else if (showTitlePref !== 'false') {
+      setShowTitle(true);
     }
     
     setLoading(false);
@@ -50,7 +67,17 @@ function App() {
     }
   };
 
+  const handleTitleEnter = () => {
+    setShowTitle(false);
+    // Navigate is handled by the router below
+  };
+
   if (loading) return null;
+
+  // Show the title page before anything else
+  if (showTitle) {
+    return <TitlePage onEnter={handleTitleEnter} />;
+  }
 
   return (
     <Router>
@@ -71,42 +98,66 @@ function App() {
           <Route 
             path="/reader" 
             element={
-              userProfile ? <BibleReader profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} /> : <Navigate to="/onboarding" />
+              <BibleReader profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} />
             } 
           />
           <Route 
             path="/stories" 
             element={
-              userProfile ? <Stories profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} /> : <Navigate to="/onboarding" />
+              <Stories profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} />
             } 
           />
           <Route 
             path="/map" 
             element={
-              userProfile ? <MapExplorer profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} /> : <Navigate to="/onboarding" />
+              <MapExplorer profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} />
             } 
           />
           <Route 
             path="/storybook" 
             element={
-              userProfile ? <Storybook profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} setProfile={saveProfile} /> : <Navigate to="/onboarding" />
+              <Storybook profile={userProfile} toggleTheme={toggleTheme} isDarkMode={isDarkMode} setProfile={saveProfile} />
             } 
           />
           <Route 
             path="/library" 
             element={
-              userProfile ? <ExtendedLibrary profile={userProfile} /> : <Navigate to="/onboarding" />
+              <ExtendedLibrary profile={userProfile} />
             } 
           />
           <Route 
             path="/devotional" 
             element={
-              userProfile ? <Devotional profile={userProfile} /> : <Navigate to="/onboarding" />
+              <Devotional profile={userProfile} />
+            } 
+          />
+          <Route 
+            path="/studies" 
+            element={
+              <Studies profile={userProfile} />
+            } 
+          />
+          <Route 
+            path="/traditions" 
+            element={
+              <Traditions profile={userProfile} />
+            } 
+          />
+          <Route 
+            path="/traditions/canons" 
+            element={
+              <TraditionsCanons profile={userProfile} />
+            } 
+          />
+          <Route 
+            path="/traditions/historical" 
+            element={
+              <TraditionsHistorical profile={userProfile} />
             } 
           />
           <Route 
             path="/" 
-            element={<Navigate to={userProfile ? "/home" : "/onboarding"} />} 
+            element={<Navigate to="/reader" />} 
           />
         </Routes>
       </div>

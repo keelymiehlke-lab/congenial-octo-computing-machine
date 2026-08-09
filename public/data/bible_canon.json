@@ -14,9 +14,23 @@
           "division": "Torah (Pentateuch)",
           "traditional_author": "Moses",
           "approximate_date": "1446-1406 BC (traditional)",
-          "summary": "The book of beginnings — creation of the world, the fall of man, the flood, the patriarchs Abraham, Isaac, Jacob, and Joseph.",
-          "key_themes": ["Creation", "Covenant", "Fall", "Redemption", "Patriarchs"],
-          "key_people": ["Adam", "Eve", "Noah", "Abraham", "Isaac", "Jacob", "Joseph"]
+          "summary": "The book of beginnings \u2014 creation of the world, the fall of man, the flood, the patriarchs Abraham, Isaac, Jacob, and Joseph.",
+          "key_themes": [
+            "Creation",
+            "Covenant",
+            "Fall",
+            "Redemption",
+            "Patriarchs"
+          ],
+          "key_people": [
+            "Adam",
+            "Eve",
+            "Noah",
+            "Abraham",
+            "Isaac",
+            "Jacob",
+            "Joseph"
+          ]
         },
         {
           "id": "exo",
@@ -26,8 +40,19 @@
           "traditional_author": "Moses",
           "approximate_date": "1446-1406 BC",
           "summary": "The liberation of Israel from Egyptian bondage, the giving of the Law at Sinai, and the construction of the Tabernacle.",
-          "key_themes": ["Redemption", "Law", "Covenant", "Divine Presence", "Passover"],
-          "key_people": ["Moses", "Aaron", "Pharaoh", "Joshua"]
+          "key_themes": [
+            "Redemption",
+            "Law",
+            "Covenant",
+            "Divine Presence",
+            "Passover"
+          ],
+          "key_people": [
+            "Moses",
+            "Aaron",
+            "Pharaoh",
+            "Joshua"
+          ]
         },
         {
           "id": "lev",
@@ -37,8 +62,19 @@
           "traditional_author": "Moses",
           "approximate_date": "1446-1406 BC",
           "summary": "The priestly manual of holiness, sacrifice, and worship for the nation of Israel.",
-          "key_themes": ["Holiness", "Sacrifice", "Atonement", "Purity", "Worship"],
-          "key_people": ["Moses", "Aaron", "Nadab", "Abihu"]
+          "key_themes": [
+            "Holiness",
+            "Sacrifice",
+            "Atonement",
+            "Purity",
+            "Worship"
+          ],
+          "key_people": [
+            "Moses",
+            "Aaron",
+            "Nadab",
+            "Abihu"
+          ]
         },
         {
           "id": "num",
@@ -48,8 +84,20 @@
           "traditional_author": "Moses",
           "approximate_date": "1446-1406 BC",
           "summary": "Israel's wilderness wanderings, census, rebellion, and journey toward the Promised Land.",
-          "key_themes": ["Wilderness", "Rebellion", "Faith", "Judgment", "Provision"],
-          "key_people": ["Moses", "Aaron", "Joshua", "Caleb", "Balaam"]
+          "key_themes": [
+            "Wilderness",
+            "Rebellion",
+            "Faith",
+            "Judgment",
+            "Provision"
+          ],
+          "key_people": [
+            "Moses",
+            "Aaron",
+            "Joshua",
+            "Caleb",
+            "Balaam"
+          ]
         },
         {
           "id": "deu",
@@ -59,8 +107,16 @@
           "traditional_author": "Moses",
           "approximate_date": "1406 BC",
           "summary": "Moses' final sermons to Israel, reiterating the Law and preparing the people for entrance into Canaan.",
-          "key_themes": ["Covenant Renewal", "Obedience", "Blessing and Curse", "Love for God"],
-          "key_people": ["Moses", "Joshua"]
+          "key_themes": [
+            "Covenant Renewal",
+            "Obedience",
+            "Blessing and Curse",
+            "Love for God"
+          ],
+          "key_people": [
+            "Moses",
+            "Joshua"
+          ]
         },
         {
           "id": "jos",
@@ -70,8 +126,17 @@
           "traditional_author": "Joshua (with later additions)",
           "approximate_date": "1406-1380 BC",
           "summary": "The conquest of Canaan under Joshua's leadership and the division of the land among the twelve tribes.",
-          "key_themes": ["Conquest", "Faith", "Covenant Faithfulness", "Rest"],
-          "key_people": ["Joshua", "Rahab", "Caleb"]
+          "key_themes": [
+            "Conquest",
+            "Faith",
+            "Covenant Faithfulness",
+            "Rest"
+          ],
+          "key_people": [
+            "Joshua",
+            "Rahab",
+            "Caleb"
+          ]
         },
         {
           "id": "jdg",
@@ -81,8 +146,18 @@
           "traditional_author": "Samuel (traditional)",
           "approximate_date": "1380-1050 BC",
           "summary": "The cyclical pattern of Israel's apostasy, oppression, cries for help, and deliverance through judges.",
-          "key_themes": ["Sin and Judgment", "Repentance", "Deliverance", "God's Mercy"],
-          "key_people": ["Deborah", "Gideon", "Samson", "Samuel"]
+          "key_themes": [
+            "Sin and Judgment",
+            "Repentance",
+            "Deliverance",
+            "God's Mercy"
+          ],
+          "key_people": [
+            "Deborah",
+            "Gideon",
+            "Samson",
+            "Samuel"
+          ]
         },
         {
           "id": "rut",
@@ -92,8 +167,17 @@
           "traditional_author": "Samuel (traditional)",
           "approximate_date": "11th century BC",
           "summary": "A story of loyalty and redemption set during the time of the Judges, featuring Ruth, Naomi, and Boaz.",
-          "key_themes": ["Loyalty", "Redemption", "Kinsman-Redeemer", "Providence"],
-          "key_people": ["Ruth", "Naomi", "Boaz"]
+          "key_themes": [
+            "Loyalty",
+            "Redemption",
+            "Kinsman-Redeemer",
+            "Providence"
+          ],
+          "key_people": [
+            "Ruth",
+            "Naomi",
+            "Boaz"
+          ]
         },
         {
           "id": "1sa",
@@ -103,8 +187,18 @@
           "traditional_author": "Samuel, Nathan, Gad (compiled by later scribes)",
           "approximate_date": "1050-970 BC",
           "summary": "The transition from judges to monarchy: Samuel, Saul's rise and fall, and David's anointing.",
-          "key_themes": ["Kingship", "Obedience", "God's Sovereignty", "Davidic Covenant"],
-          "key_people": ["Samuel", "Saul", "David", "Jonathan"]
+          "key_themes": [
+            "Kingship",
+            "Obedience",
+            "God's Sovereignty",
+            "Davidic Covenant"
+          ],
+          "key_people": [
+            "Samuel",
+            "Saul",
+            "David",
+            "Jonathan"
+          ]
         },
         {
           "id": "2sa",
@@ -114,8 +208,18 @@
           "traditional_author": "Samuel, Nathan, Gad (compiled by later scribes)",
           "approximate_date": "970-930 BC",
           "summary": "David's reign: military victories, the Davidic Covenant, his sin with Bathsheba, and family turmoil.",
-          "key_themes": ["Covenant", "Repentance", "Consequences of Sin", "Kingship"],
-          "key_people": ["David", "Bathsheba", "Nathan", "Absalom"]
+          "key_themes": [
+            "Covenant",
+            "Repentance",
+            "Consequences of Sin",
+            "Kingship"
+          ],
+          "key_people": [
+            "David",
+            "Bathsheba",
+            "Nathan",
+            "Absalom"
+          ]
         },
         {
           "id": "1ki",
@@ -125,8 +229,18 @@
           "traditional_author": "Jeremiah (traditional)",
           "approximate_date": "560-538 BC",
           "summary": "Solomon's reign, the building of the Temple, the division of the kingdom, and the early prophets.",
-          "key_themes": ["Wisdom", "Division", "Idolatry", "Prophecy"],
-          "key_people": ["Solomon", "Elijah", "Rehoboam", "Jeroboam"]
+          "key_themes": [
+            "Wisdom",
+            "Division",
+            "Idolatry",
+            "Prophecy"
+          ],
+          "key_people": [
+            "Solomon",
+            "Elijah",
+            "Rehoboam",
+            "Jeroboam"
+          ]
         },
         {
           "id": "2ki",
@@ -136,8 +250,18 @@
           "traditional_author": "Jeremiah (traditional)",
           "approximate_date": "560-538 BC",
           "summary": "The fall of both kingdoms: Israel to Assyria (722 BC) and Judah to Babylon (586 BC).",
-          "key_themes": ["Judgment", "Exile", "Prophetic Warning", "Covenant Failure"],
-          "key_people": ["Elisha", "Hezekiah", "Josiah", "Nebuchadnezzar"]
+          "key_themes": [
+            "Judgment",
+            "Exile",
+            "Prophetic Warning",
+            "Covenant Failure"
+          ],
+          "key_people": [
+            "Elisha",
+            "Hezekiah",
+            "Josiah",
+            "Nebuchadnezzar"
+          ]
         },
         {
           "id": "1ch",
@@ -147,8 +271,16 @@
           "traditional_author": "Ezra (traditional)",
           "approximate_date": "450-430 BC",
           "summary": "Genealogies from Adam to David, and the reign of David with emphasis on Temple preparation.",
-          "key_themes": ["Genealogy", "Temple", "Davidic Line", "Worship"],
-          "key_people": ["David", "Solomon"]
+          "key_themes": [
+            "Genealogy",
+            "Temple",
+            "Davidic Line",
+            "Worship"
+          ],
+          "key_people": [
+            "David",
+            "Solomon"
+          ]
         },
         {
           "id": "2ch",
@@ -158,8 +290,18 @@
           "traditional_author": "Ezra (traditional)",
           "approximate_date": "450-430 BC",
           "summary": "Solomon's Temple and the kings of Judah, emphasizing faithfulness to God and Temple worship.",
-          "key_themes": ["Temple", "Revival", "Faithfulness", "Judgment"],
-          "key_people": ["Solomon", "Jehoshaphat", "Hezekiah", "Josiah"]
+          "key_themes": [
+            "Temple",
+            "Revival",
+            "Faithfulness",
+            "Judgment"
+          ],
+          "key_people": [
+            "Solomon",
+            "Jehoshaphat",
+            "Hezekiah",
+            "Josiah"
+          ]
         },
         {
           "id": "ezr",
@@ -169,8 +311,17 @@
           "traditional_author": "Ezra",
           "approximate_date": "458-440 BC",
           "summary": "The return from Babylonian exile and the rebuilding of the Temple under Zerubbabel and Ezra.",
-          "key_themes": ["Restoration", "Rebuilding", "Covenant Renewal", "Law"],
-          "key_people": ["Ezra", "Nehemiah", "Zerubbabel"]
+          "key_themes": [
+            "Restoration",
+            "Rebuilding",
+            "Covenant Renewal",
+            "Law"
+          ],
+          "key_people": [
+            "Ezra",
+            "Nehemiah",
+            "Zerubbabel"
+          ]
         },
         {
           "id": "neh",
@@ -180,8 +331,17 @@
           "traditional_author": "Nehemiah (with Ezra's editing)",
           "approximate_date": "445-432 BC",
           "summary": "The rebuilding of Jerusalem's walls under Nehemiah's leadership and spiritual revival.",
-          "key_themes": ["Leadership", "Rebuilding", "Perseverance", "Revival"],
-          "key_people": ["Nehemiah", "Ezra", "Sanballat"]
+          "key_themes": [
+            "Leadership",
+            "Rebuilding",
+            "Perseverance",
+            "Revival"
+          ],
+          "key_people": [
+            "Nehemiah",
+            "Ezra",
+            "Sanballat"
+          ]
         },
         {
           "id": "est",
@@ -191,8 +351,18 @@
           "traditional_author": "Mordecai (traditional)",
           "approximate_date": "483-473 BC",
           "summary": "The deliverance of the Jewish people in Persia through Queen Esther's courage, with no direct mention of God.",
-          "key_themes": ["Providence", "Courage", "Deliverance", "Purim"],
-          "key_people": ["Esther", "Mordecai", "Xerxes (Ahasuerus)", "Haman"]
+          "key_themes": [
+            "Providence",
+            "Courage",
+            "Deliverance",
+            "Purim"
+          ],
+          "key_people": [
+            "Esther",
+            "Mordecai",
+            "Xerxes (Ahasuerus)",
+            "Haman"
+          ]
         },
         {
           "id": "job",
@@ -200,10 +370,22 @@
           "chapters": 42,
           "division": "Wisdom Literature",
           "traditional_author": "Moses (or Job himself, anonymous)",
-          "approximate_date": "Uncertain (patriarchal period — c. 2000-1800 BC)",
+          "approximate_date": "Uncertain (patriarchal period \u2014 c. 2000-1800 BC)",
           "summary": "A poetic exploration of innocent suffering, divine sovereignty, and faith tested to the extreme.",
-          "key_themes": ["Suffering", "Theodicy", "God's Sovereignty", "Faith", "Redemption"],
-          "key_people": ["Job", "Eliphaz", "Bildad", "Zophar", "Elihu"]
+          "key_themes": [
+            "Suffering",
+            "Theodicy",
+            "God's Sovereignty",
+            "Faith",
+            "Redemption"
+          ],
+          "key_people": [
+            "Job",
+            "Eliphaz",
+            "Bildad",
+            "Zophar",
+            "Elihu"
+          ]
         },
         {
           "id": "psa",
@@ -213,8 +395,18 @@
           "traditional_author": "David (73 psalms), Asaph, Sons of Korah, Solomon, Moses, Anonymous",
           "approximate_date": "1000-450 BC",
           "summary": "The hymnbook of Israel: prayers, praises, laments, and prophetic songs spanning the full range of human emotion.",
-          "key_themes": ["Worship", "Lament", "Praise", "Trust", "Messianic Hope"],
-          "key_people": ["David", "Asaph", "Sons of Korah"]
+          "key_themes": [
+            "Worship",
+            "Lament",
+            "Praise",
+            "Trust",
+            "Messianic Hope"
+          ],
+          "key_people": [
+            "David",
+            "Asaph",
+            "Sons of Korah"
+          ]
         },
         {
           "id": "pro",
@@ -224,8 +416,17 @@
           "traditional_author": "Solomon (primarily), also Agur and Lemuel",
           "approximate_date": "970-700 BC",
           "summary": "Practical wisdom for righteous living: short, memorable sayings on character, work, relationships, and piety.",
-          "key_themes": ["Wisdom", "Fear of the Lord", "Discipline", "Righteousness"],
-          "key_people": ["Solomon", "Agur", "Lemuel"]
+          "key_themes": [
+            "Wisdom",
+            "Fear of the Lord",
+            "Discipline",
+            "Righteousness"
+          ],
+          "key_people": [
+            "Solomon",
+            "Agur",
+            "Lemuel"
+          ]
         },
         {
           "id": "ecc",
@@ -235,8 +436,16 @@
           "traditional_author": "Solomon (the Qoheleth / 'Preacher')",
           "approximate_date": "970-930 BC",
           "summary": "A meditation on the meaninglessness of life 'under the sun' apart from God, and the call to fear God.",
-          "key_themes": ["Vanity", "Meaning", "Fear of God", "Time", "Contentment"],
-          "key_people": ["The Preacher (Qoheleth)"]
+          "key_themes": [
+            "Vanity",
+            "Meaning",
+            "Fear of God",
+            "Time",
+            "Contentment"
+          ],
+          "key_people": [
+            "The Preacher (Qoheleth)"
+          ]
         },
         {
           "id": "sng",
@@ -246,8 +455,17 @@
           "traditional_author": "Solomon",
           "approximate_date": "970-930 BC",
           "summary": "A poetic celebration of romantic love between a bride and bridegroom, allegorized as God's love for His people.",
-          "key_themes": ["Love", "Marriage", "Desire", "Intimacy"],
-          "key_people": ["The Beloved", "The Lover (Solomon)", "The Daughters of Jerusalem"]
+          "key_themes": [
+            "Love",
+            "Marriage",
+            "Desire",
+            "Intimacy"
+          ],
+          "key_people": [
+            "The Beloved",
+            "The Lover (Solomon)",
+            "The Daughters of Jerusalem"
+          ]
         },
         {
           "id": "isa",
@@ -257,8 +475,18 @@
           "traditional_author": "Isaiah son of Amoz",
           "approximate_date": "740-681 BC",
           "summary": "A majestic prophecy of judgment and redemption, with messianic oracles about the Suffering Servant.",
-          "key_themes": ["Holiness of God", "Judgment", "Salvation", "Messianic Prophecy", "Remnant"],
-          "key_people": ["Isaiah", "Hezekiah", "Ahaz"]
+          "key_themes": [
+            "Holiness of God",
+            "Judgment",
+            "Salvation",
+            "Messianic Prophecy",
+            "Remnant"
+          ],
+          "key_people": [
+            "Isaiah",
+            "Hezekiah",
+            "Ahaz"
+          ]
         },
         {
           "id": "jer",
@@ -268,8 +496,19 @@
           "traditional_author": "Jeremiah (with Baruch the scribe)",
           "approximate_date": "627-586 BC",
           "summary": "The 'weeping prophet' warns Judah of impending Babylonian judgment and promises a New Covenant.",
-          "key_themes": ["Judgment", "Repentance", "New Covenant", "Lament", "Exile"],
-          "key_people": ["Jeremiah", "Baruch", "Nebuchadnezzar", "Zedekiah"]
+          "key_themes": [
+            "Judgment",
+            "Repentance",
+            "New Covenant",
+            "Lament",
+            "Exile"
+          ],
+          "key_people": [
+            "Jeremiah",
+            "Baruch",
+            "Nebuchadnezzar",
+            "Zedekiah"
+          ]
         },
         {
           "id": "lam",
@@ -279,8 +518,15 @@
           "traditional_author": "Jeremiah (traditional)",
           "approximate_date": "586 BC",
           "summary": "Five acrostic poems mourning the destruction of Jerusalem and the Temple in 586 BC.",
-          "key_themes": ["Grief", "Judgment", "Hope in God's Faithfulness", "Confession"],
-          "key_people": ["Jeremiah"]
+          "key_themes": [
+            "Grief",
+            "Judgment",
+            "Hope in God's Faithfulness",
+            "Confession"
+          ],
+          "key_people": [
+            "Jeremiah"
+          ]
         },
         {
           "id": "ezk",
@@ -290,8 +536,16 @@
           "traditional_author": "Ezekiel the priest",
           "approximate_date": "593-571 BC",
           "summary": "Visions of God's glory, judgment on Israel and the nations, and the restoration of the Temple.",
-          "key_themes": ["God's Glory", "Individual Responsibility", "Restoration", "Visions"],
-          "key_people": ["Ezekiel", "Nebuchadnezzar"]
+          "key_themes": [
+            "God's Glory",
+            "Individual Responsibility",
+            "Restoration",
+            "Visions"
+          ],
+          "key_people": [
+            "Ezekiel",
+            "Nebuchadnezzar"
+          ]
         },
         {
           "id": "dan",
@@ -301,8 +555,20 @@
           "traditional_author": "Daniel",
           "approximate_date": "605-536 BC",
           "summary": "Stories of faithfulness in exile and apocalyptic visions of four world empires and the Son of Man.",
-          "key_themes": ["Sovereignty of God", "Faithfulness", "Apocalyptic", "Resurrection"],
-          "key_people": ["Daniel", "Shadrach", "Meshach", "Abednego", "Nebuchadnezzar", "Darius"]
+          "key_themes": [
+            "Sovereignty of God",
+            "Faithfulness",
+            "Apocalyptic",
+            "Resurrection"
+          ],
+          "key_people": [
+            "Daniel",
+            "Shadrach",
+            "Meshach",
+            "Abednego",
+            "Nebuchadnezzar",
+            "Darius"
+          ]
         },
         {
           "id": "hos",
@@ -312,8 +578,16 @@
           "traditional_author": "Hosea son of Beeri",
           "approximate_date": "755-715 BC",
           "summary": "God's covenant love portrayed through Hosea's marriage to an unfaithful wife, symbolizing Israel's adultery.",
-          "key_themes": ["Covenant Love", "Unfaithfulness", "Restoration", "Marriage Metaphor"],
-          "key_people": ["Hosea", "Gomer"]
+          "key_themes": [
+            "Covenant Love",
+            "Unfaithfulness",
+            "Restoration",
+            "Marriage Metaphor"
+          ],
+          "key_people": [
+            "Hosea",
+            "Gomer"
+          ]
         },
         {
           "id": "jol",
@@ -323,8 +597,15 @@
           "traditional_author": "Joel son of Pethuel",
           "approximate_date": "835-796 BC (or post-exilic)",
           "summary": "A locust plague as divine judgment, followed by the promise of the outpouring of the Spirit.",
-          "key_themes": ["Day of the Lord", "Repentance", "Outpouring of the Spirit", "Judgment"],
-          "key_people": ["Joel"]
+          "key_themes": [
+            "Day of the Lord",
+            "Repentance",
+            "Outpouring of the Spirit",
+            "Judgment"
+          ],
+          "key_people": [
+            "Joel"
+          ]
         },
         {
           "id": "amo",
@@ -334,8 +615,17 @@
           "traditional_author": "Amos, a shepherd from Tekoa",
           "approximate_date": "760-750 BC",
           "summary": "A shepherd-prophet's fiery call for social justice and true worship in the Northern Kingdom.",
-          "key_themes": ["Social Justice", "Divine Judgment", "Hypocrisy in Worship", "The Day of the Lord"],
-          "key_people": ["Amos", "Jeroboam II", "Amaziah"]
+          "key_themes": [
+            "Social Justice",
+            "Divine Judgment",
+            "Hypocrisy in Worship",
+            "The Day of the Lord"
+          ],
+          "key_people": [
+            "Amos",
+            "Jeroboam II",
+            "Amaziah"
+          ]
         },
         {
           "id": "oba",
@@ -344,9 +634,15 @@
           "division": "Minor Prophets (Book of the Twelve)",
           "traditional_author": "Obadiah",
           "approximate_date": "586-585 BC (or 9th century BC)",
-          "summary": "The shortest OT book — a prophecy of judgment against Edom for their violence against Judah.",
-          "key_themes": ["Divine Justice", "Pride Before the Fall", "Edom's Judgment"],
-          "key_people": ["Obadiah"]
+          "summary": "The shortest OT book \u2014 a prophecy of judgment against Edom for their violence against Judah.",
+          "key_themes": [
+            "Divine Justice",
+            "Pride Before the Fall",
+            "Edom's Judgment"
+          ],
+          "key_people": [
+            "Obadiah"
+          ]
         },
         {
           "id": "jnh",
@@ -356,8 +652,16 @@
           "traditional_author": "Jonah son of Amittai",
           "approximate_date": "780-760 BC",
           "summary": "A reluctant prophet's journey to Nineveh, demonstrating God's mercy even toward Israel's enemies.",
-          "key_themes": ["Mercy of God", "Repentance", "Reluctant Prophet", "Mission"],
-          "key_people": ["Jonah", "The great fish"]
+          "key_themes": [
+            "Mercy of God",
+            "Repentance",
+            "Reluctant Prophet",
+            "Mission"
+          ],
+          "key_people": [
+            "Jonah",
+            "The great fish"
+          ]
         },
         {
           "id": "mic",
@@ -367,8 +671,16 @@
           "traditional_author": "Micah of Moresheth",
           "approximate_date": "742-687 BC",
           "summary": "A call for justice, mercy, and humility, with prophecies of the Messiah's birthplace in Bethlehem.",
-          "key_themes": ["Justice", "Mercy", "Humility", "Messianic Prophecy", "Remnant"],
-          "key_people": ["Micah"]
+          "key_themes": [
+            "Justice",
+            "Mercy",
+            "Humility",
+            "Messianic Prophecy",
+            "Remnant"
+          ],
+          "key_people": [
+            "Micah"
+          ]
         },
         {
           "id": "nam",
@@ -378,8 +690,15 @@
           "traditional_author": "Nahum the Elkoshite",
           "approximate_date": "663-612 BC",
           "summary": "A poetic prophecy of Nineveh's coming destruction as divine judgment on Assyrian cruelty.",
-          "key_themes": ["Divine Justice", "God's Wrath", "Comfort for Judah", "Nineveh's Fall"],
-          "key_people": ["Nahum"]
+          "key_themes": [
+            "Divine Justice",
+            "God's Wrath",
+            "Comfort for Judah",
+            "Nineveh's Fall"
+          ],
+          "key_people": [
+            "Nahum"
+          ]
         },
         {
           "id": "hab",
@@ -389,8 +708,15 @@
           "traditional_author": "Habakkuk the prophet",
           "approximate_date": "609-598 BC",
           "summary": "A prophet's dialogue with God about injustice, answered by 'the just shall live by faith.'",
-          "key_themes": ["Faith", "Theodicy", "God's Sovereignty", "Waiting on God"],
-          "key_people": ["Habakkuk"]
+          "key_themes": [
+            "Faith",
+            "Theodicy",
+            "God's Sovereignty",
+            "Waiting on God"
+          ],
+          "key_people": [
+            "Habakkuk"
+          ]
         },
         {
           "id": "zep",
@@ -400,8 +726,16 @@
           "traditional_author": "Zephaniah, descendant of Hezekiah",
           "approximate_date": "640-609 BC",
           "summary": "The 'Day of the Lord' as a day of wrath against Judah and the nations, ending with restoration joy.",
-          "key_themes": ["Day of the Lord", "Judgment", "Repentance", "Restoration"],
-          "key_people": ["Zephaniah", "Josiah"]
+          "key_themes": [
+            "Day of the Lord",
+            "Judgment",
+            "Repentance",
+            "Restoration"
+          ],
+          "key_people": [
+            "Zephaniah",
+            "Josiah"
+          ]
         },
         {
           "id": "hag",
@@ -411,8 +745,17 @@
           "traditional_author": "Haggai the prophet",
           "approximate_date": "520 BC",
           "summary": "A post-exilic call to rebuild the Temple, prioritizing God's house over personal comfort.",
-          "key_themes": ["Rebuilding the Temple", "Priority of God", "Courage", "Blessing"],
-          "key_people": ["Haggai", "Zerubbabel", "Joshua the High Priest"]
+          "key_themes": [
+            "Rebuilding the Temple",
+            "Priority of God",
+            "Courage",
+            "Blessing"
+          ],
+          "key_people": [
+            "Haggai",
+            "Zerubbabel",
+            "Joshua the High Priest"
+          ]
         },
         {
           "id": "zec",
@@ -422,8 +765,17 @@
           "traditional_author": "Zechariah son of Berechiah",
           "approximate_date": "520-518 BC",
           "summary": "Eight night visions and messianic oracles encouraging post-exilic restoration and the coming King.",
-          "key_themes": ["Messianic Hope", "Restoration", "Visions", "Future Kingdom"],
-          "key_people": ["Zechariah", "Zerubbabel", "Joshua the High Priest"]
+          "key_themes": [
+            "Messianic Hope",
+            "Restoration",
+            "Visions",
+            "Future Kingdom"
+          ],
+          "key_people": [
+            "Zechariah",
+            "Zerubbabel",
+            "Joshua the High Priest"
+          ]
         },
         {
           "id": "mal",
@@ -433,8 +785,352 @@
           "traditional_author": "Malachi (meaning 'my messenger')",
           "approximate_date": "433-424 BC",
           "summary": "The final OT prophet rebukes post-exilic complacency and prophesies the coming of Elijah before the Day of the Lord.",
-          "key_themes": ["Covenant Unfaithfulness", "Tithes", "Messenger", "Day of the Lord"],
-          "key_people": ["Malachi"]
+          "key_themes": [
+            "Covenant Unfaithfulness",
+            "Tithes",
+            "Messenger",
+            "Day of the Lord"
+          ],
+          "key_people": [
+            "Malachi"
+          ]
+        }
+      ]
+    },
+    "deuterocanon": {
+      "total_books": 15,
+      "description": "Additional books accepted as canonical or as valuable for instruction by Catholic and Orthodox traditions. Included in The Living Scroll to welcome readers from every tradition.",
+      "traditions": {
+        "catholic": "Tobit, Judith, Wisdom of Solomon, Sirach (Ecclesiasticus), Baruch, 1 Maccabees, 2 Maccabees, Additions to Esther, Additions to Daniel (Susanna, Song of the Three, Bel and the Dragon)",
+        "orthodox": "All Catholic books plus 1 Esdras (3 Ezra), 2 Esdras (4 Ezra, appendix), Prayer of Manasseh, Psalm 151, 3 Maccabees, 4 Maccabees (appendix)"
+      },
+      "books": [
+        {
+          "id": "tob",
+          "title": "Tobit",
+          "chapters": 14,
+          "division": "Historical / Wisdom",
+          "traditional_author": "Anonymous (composed c. 3rd\u20132nd century BC)",
+          "approximate_date": "c. 225\u2013175 BC",
+          "summary": "A tale of faithfulness, angelic guidance, and divine healing \u2014 Tobit and Sarah are delivered through the archangel Raphael.",
+          "key_themes": [
+            "Providence",
+            "Faithfulness in Exile",
+            "Angelic Ministry",
+            "Almsgiving",
+            "Healing"
+          ],
+          "key_people": [
+            "Tobit",
+            "Tobias",
+            "Raphael",
+            "Sarah"
+          ],
+          "tradition": [
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": "tob"
+        },
+        {
+          "id": "jdt",
+          "title": "Judith",
+          "chapters": 16,
+          "division": "Historical / Wisdom",
+          "traditional_author": "Anonymous (composed c. 2nd century BC)",
+          "approximate_date": "c. 150\u2013100 BC",
+          "summary": "A widow's courage saves Israel when she beheads the Assyrian general Holofernes, demonstrating that God delivers through the weak.",
+          "key_themes": [
+            "Courage",
+            "Divine Deliverance",
+            "Humility",
+            "Prayer",
+            "Wisdom"
+          ],
+          "key_people": [
+            "Judith",
+            "Holofernes",
+            "Uzziah"
+          ],
+          "tradition": [
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": "jdt"
+        },
+        {
+          "id": "wis",
+          "title": "Wisdom of Solomon",
+          "chapters": 19,
+          "division": "Wisdom Literature",
+          "traditional_author": "Pseudo-Solomon (Alexandrian Jewish sage, composed c. 1st century BC)",
+          "approximate_date": "c. 50\u201330 BC",
+          "summary": "A poetic meditation on wisdom's divine origin, its role in Israel's history, and the contrast between righteousness and idolatry.",
+          "key_themes": [
+            "Wisdom",
+            "Righteousness",
+            "Immortality",
+            "Idolatry",
+            "Divine Justice"
+          ],
+          "key_people": [
+            "Solomon (literary voice)",
+            "Adam",
+            "Moses"
+          ],
+          "tradition": [
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": "wis"
+        },
+        {
+          "id": "sir",
+          "title": "Sirach (Ecclesiasticus)",
+          "chapters": 51,
+          "division": "Wisdom Literature",
+          "traditional_author": "Jesus ben Sirach (translated by his grandson, c. 132 BC)",
+          "approximate_date": "c. 180\u2013175 BC",
+          "summary": "The longest wisdom book: practical and theological instruction on every aspect of life \u2014 friendship, family, worship, work, and the fear of the Lord.",
+          "key_themes": [
+            "Wisdom",
+            "Fear of the Lord",
+            "Friendship",
+            "Honor",
+            "Repentance"
+          ],
+          "key_people": [
+            "Ben Sirach",
+            "Simon the High Priest"
+          ],
+          "tradition": [
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": "sir"
+        },
+        {
+          "id": "bar",
+          "title": "Baruch",
+          "chapters": 5,
+          "division": "Prophetic",
+          "traditional_author": "Baruch son of Neriah, scribe of Jeremiah (composed c. 2nd\u20131st century BC)",
+          "approximate_date": "c. 200\u2013100 BC",
+          "summary": "A collection of prayers, poems, and exhortations from the exilic period \u2014 confession of sin, wisdom as the law of God, and hope for restoration.",
+          "key_themes": [
+            "Confession",
+            "Exile",
+            "Wisdom as Law",
+            "Restoration",
+            "Hope"
+          ],
+          "key_people": [
+            "Baruch",
+            "Jeremiah"
+          ],
+          "tradition": [
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": "bar"
+        },
+        {
+          "id": "1ma",
+          "title": "1 Maccabees",
+          "chapters": 16,
+          "division": "Historical Books",
+          "traditional_author": "Anonymous (Jewish historian, composed c. 100 BC)",
+          "approximate_date": "c. 100 BC",
+          "summary": "The heroic story of the Maccabean revolt against Seleucid oppression \u2014 Judah Maccabee's military campaigns and the rededication of the Temple (Hanukkah).",
+          "key_themes": [
+            "Religious Freedom",
+            "Zeal for the Law",
+            "Martyrdom",
+            "Divine Help",
+            "Hanukkah"
+          ],
+          "key_people": [
+            "Judah Maccabee",
+            "Mattathias",
+            "Simon",
+            "Antiochus IV Epiphanes"
+          ],
+          "tradition": [
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": "1ma"
+        },
+        {
+          "id": "2ma",
+          "title": "2 Maccabees",
+          "chapters": 15,
+          "division": "Historical Books",
+          "traditional_author": "Jason of Cyrene (abridged by an anonymous epitomist, c. 100 BC)",
+          "approximate_date": "c. 100 BC",
+          "summary": "A theological retelling of the Maccabean revolt emphasizing the resurrection of the dead, prayer for the departed, and God's justice.",
+          "key_themes": [
+            "Martyrdom",
+            "Resurrection",
+            "Prayer for the Dead",
+            "Temple Purification",
+            "Divine Justice"
+          ],
+          "key_people": [
+            "Judah Maccabee",
+            "Eleazar",
+            "The Maccabean Martyrs",
+            "Antiochus IV"
+          ],
+          "tradition": [
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": "2ma"
+        },
+        {
+          "id": "1es",
+          "title": "1 Esdras (3 Ezra)",
+          "chapters": 9,
+          "division": "Historical Books",
+          "traditional_author": "Anonymous (composed c. 150\u2013100 BC)",
+          "approximate_date": "c. 150\u2013100 BC",
+          "summary": "A parallel account to Ezra-Nehemiah featuring the debate of the three guards and the restoration of Temple worship under Zerubbabel.",
+          "key_themes": [
+            "Wisdom",
+            "Restoration",
+            "Temple Rebuilding",
+            "Persian Decree"
+          ],
+          "key_people": [
+            "Zerubbabel",
+            "Darius",
+            "Ezra"
+          ],
+          "tradition": [
+            "orthodox"
+          ],
+          "apiBookId": "1es"
+        },
+        {
+          "id": "prm",
+          "title": "Prayer of Manasseh",
+          "chapters": 1,
+          "division": "Prayer / Penitential",
+          "traditional_author": "Anonymous (composed c. 2nd\u20131st century BC)",
+          "approximate_date": "c. 200\u2013100 BC",
+          "summary": "A beautiful penitential prayer attributed to King Manasseh, repenting of his idolatry and pleading for God's mercy.",
+          "key_themes": [
+            "Repentance",
+            "Mercy",
+            "Confession",
+            "God's Compassion"
+          ],
+          "key_people": [
+            "Manasseh"
+          ],
+          "tradition": [
+            "orthodox"
+          ],
+          "apiBookId": "prayer of manasseh",
+          "apiTranslation": "kjv"
+        },
+        {
+          "id": "ps151",
+          "title": "Psalm 151",
+          "chapters": 1,
+          "division": "Wisdom Literature",
+          "traditional_author": "David (attributed, composed c. 3rd\u20131st century BC)",
+          "approximate_date": "c. 200\u2013100 BC",
+          "summary": "A short psalm attributed to David after his victory over Goliath, celebrating God's choice of the humble shepherd as king.",
+          "key_themes": [
+            "God's Choice",
+            "Humility",
+            "Davidic Calling",
+            "Praise"
+          ],
+          "key_people": [
+            "David",
+            "Samuel",
+            "Goliath"
+          ],
+          "tradition": [
+            "orthodox"
+          ],
+          "apiBookId": null
+        },
+        {
+          "id": "3ma",
+          "title": "3 Maccabees",
+          "chapters": 7,
+          "division": "Historical Books",
+          "traditional_author": "Anonymous (Alexandrian Jewish author, composed c. 1st century BC)",
+          "approximate_date": "c. 100\u201350 BC",
+          "summary": "Despite its name, set before the Maccabean period: God delivers the Jews of Egypt from persecution under Ptolemy IV Philopator.",
+          "key_themes": [
+            "Deliverance",
+            "Perseverance",
+            "Divine Protection",
+            "Faith in Exile"
+          ],
+          "key_people": [
+            "Ptolemy IV",
+            "Simon the High Priest",
+            "Eleazar"
+          ],
+          "tradition": [
+            "orthodox"
+          ],
+          "apiBookId": "3 maccabees",
+          "apiTranslation": "web"
+        },
+        {
+          "id": "2es",
+          "title": "2 Esdras (4 Ezra)",
+          "chapters": 16,
+          "division": "Apocalyptic Literature",
+          "traditional_author": "Anonymous (Jewish apocalypticist, later Christian additions, c. AD 100)",
+          "approximate_date": "c. AD 70\u2013120",
+          "summary": "Seven apocalyptic visions of Ezra wrestling with theodicy, the fate of Israel, and the coming of the Messiah and the end of the age.",
+          "key_themes": [
+            "Theodicy",
+            "Apocalyptic",
+            "Messianic Hope",
+            "Judgment",
+            "Restoration"
+          ],
+          "key_people": [
+            "Ezra (Salathiel)",
+            "Uriel the Archangel"
+          ],
+          "tradition": [
+            "orthodox"
+          ],
+          "apiBookId": "2es"
+        },
+        {
+          "id": "4ma",
+          "title": "4 Maccabees (Appendix)",
+          "chapters": 18,
+          "division": "Philosophical / Homiletical",
+          "traditional_author": "Anonymous (Hellenistic Jewish author, composed c. 1st century AD)",
+          "approximate_date": "c. AD 50\u2013100",
+          "summary": "A philosophical discourse arguing that devout reason (piety) can master the passions, using the Maccabean martyrs as examples.",
+          "key_themes": [
+            "Reason and Faith",
+            "Martyrdom",
+            "Self-Mastery",
+            "Piety"
+          ],
+          "key_people": [
+            "Eleazar",
+            "The Maccabean Martyrs"
+          ],
+          "tradition": [
+            "orthodox"
+          ],
+          "apiBookId": "4 maccabees",
+          "apiTranslation": "web"
         }
       ]
     },
@@ -451,8 +1147,20 @@
           "traditional_author": "Matthew (Levi), the tax collector and apostle",
           "approximate_date": "AD 50-70",
           "summary": "A Jewish-oriented Gospel presenting Jesus as the promised Messiah and King, with extensive OT fulfillment.",
-          "key_themes": ["Jesus as Messiah", "Kingdom of Heaven", "Fulfillment of Prophecy", "Teaching"],
-          "key_people": ["Jesus", "Peter", "John the Baptist", "Mary", "Joseph", "Judas"]
+          "key_themes": [
+            "Jesus as Messiah",
+            "Kingdom of Heaven",
+            "Fulfillment of Prophecy",
+            "Teaching"
+          ],
+          "key_people": [
+            "Jesus",
+            "Peter",
+            "John the Baptist",
+            "Mary",
+            "Joseph",
+            "Judas"
+          ]
         },
         {
           "id": "mrk",
@@ -462,8 +1170,18 @@
           "traditional_author": "John Mark, companion of Peter",
           "approximate_date": "AD 55-65",
           "summary": "The earliest Gospel: a fast-paced, action-focused account of Jesus' ministry, death, and resurrection.",
-          "key_themes": ["Suffering Servant", "Messianic Secret", "Discipleship", "Urgency"],
-          "key_people": ["Jesus", "Peter", "John the Baptist", "The disciples"]
+          "key_themes": [
+            "Suffering Servant",
+            "Messianic Secret",
+            "Discipleship",
+            "Urgency"
+          ],
+          "key_people": [
+            "Jesus",
+            "Peter",
+            "John the Baptist",
+            "The disciples"
+          ]
         },
         {
           "id": "luk",
@@ -473,8 +1191,20 @@
           "traditional_author": "Luke the physician, companion of Paul",
           "approximate_date": "AD 60-65",
           "summary": "A meticulously researched Gospel emphasizing Jesus' humanity, compassion for the outcast, and salvation for all.",
-          "key_themes": ["Universality of Salvation", "Holy Spirit", "Prayer", "Compassion", "Joy"],
-          "key_people": ["Jesus", "Mary", "Zechariah", "Elizabeth", "The disciples"]
+          "key_themes": [
+            "Universality of Salvation",
+            "Holy Spirit",
+            "Prayer",
+            "Compassion",
+            "Joy"
+          ],
+          "key_people": [
+            "Jesus",
+            "Mary",
+            "Zechariah",
+            "Elizabeth",
+            "The disciples"
+          ]
         },
         {
           "id": "jhn",
@@ -484,8 +1214,21 @@
           "traditional_author": "John the apostle, son of Zebedee",
           "approximate_date": "AD 80-95",
           "summary": "The most theological Gospel: Jesus as the divine Logos, with extended discourses and the 'I Am' statements.",
-          "key_themes": ["Deity of Christ", "Light and Life", "Belief", "Love", "Eternal Life"],
-          "key_people": ["Jesus", "John the Baptist", "Mary", "Martha", "Lazarus", "Peter"]
+          "key_themes": [
+            "Deity of Christ",
+            "Light and Life",
+            "Belief",
+            "Love",
+            "Eternal Life"
+          ],
+          "key_people": [
+            "Jesus",
+            "John the Baptist",
+            "Mary",
+            "Martha",
+            "Lazarus",
+            "Peter"
+          ]
         },
         {
           "id": "act",
@@ -495,8 +1238,21 @@
           "traditional_author": "Luke the physician",
           "approximate_date": "AD 62-65",
           "summary": "The birth and expansion of the early church from Jerusalem to Rome, powered by the Holy Spirit.",
-          "key_themes": ["Holy Spirit", "Witness", "Church Growth", "Missions", "Persecution"],
-          "key_people": ["Peter", "Paul", "Stephen", "James", "Barnabas", "Silas"]
+          "key_themes": [
+            "Holy Spirit",
+            "Witness",
+            "Church Growth",
+            "Missions",
+            "Persecution"
+          ],
+          "key_people": [
+            "Peter",
+            "Paul",
+            "Stephen",
+            "James",
+            "Barnabas",
+            "Silas"
+          ]
         },
         {
           "id": "rom",
@@ -506,8 +1262,19 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 57-58",
           "summary": "Paul's magnum opus on salvation by grace through faith, justification, sanctification, and God's plan for Jew and Gentile.",
-          "key_themes": ["Justification by Faith", "Grace", "Sin", "Sanctification", "Predestination"],
-          "key_people": ["Paul", "Phoebe", "Priscilla", "Aquila"]
+          "key_themes": [
+            "Justification by Faith",
+            "Grace",
+            "Sin",
+            "Sanctification",
+            "Predestination"
+          ],
+          "key_people": [
+            "Paul",
+            "Phoebe",
+            "Priscilla",
+            "Aquila"
+          ]
         },
         {
           "id": "1co",
@@ -517,8 +1284,18 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 55-56",
           "summary": "Paul addresses division, immorality, and disorder in the Corinthian church, with the famous love chapter.",
-          "key_themes": ["Unity", "Spiritual Gifts", "Love (Agape)", "Resurrection", "Church Discipline"],
-          "key_people": ["Paul", "Apollos", "Cephas (Peter)"]
+          "key_themes": [
+            "Unity",
+            "Spiritual Gifts",
+            "Love (Agape)",
+            "Resurrection",
+            "Church Discipline"
+          ],
+          "key_people": [
+            "Paul",
+            "Apollos",
+            "Cephas (Peter)"
+          ]
         },
         {
           "id": "2co",
@@ -528,8 +1305,17 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 55-57",
           "summary": "Paul defends his apostolic ministry, celebrates reconciliation, and boasts in weakness for Christ's sake.",
-          "key_themes": ["Apostolic Ministry", "Suffering", "Generosity", "Reconciliation", "Weakness"],
-          "key_people": ["Paul", "Titus"]
+          "key_themes": [
+            "Apostolic Ministry",
+            "Suffering",
+            "Generosity",
+            "Reconciliation",
+            "Weakness"
+          ],
+          "key_people": [
+            "Paul",
+            "Titus"
+          ]
         },
         {
           "id": "gal",
@@ -539,8 +1325,17 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 48-49 (or AD 55)",
           "summary": "Paul's passionate defense of justification by faith alone against Judaizing teachers, and the fruit of the Spirit.",
-          "key_themes": ["Justification by Faith", "Freedom in Christ", "Law vs. Grace", "Fruit of the Spirit"],
-          "key_people": ["Paul", "Peter", "Barnabas"]
+          "key_themes": [
+            "Justification by Faith",
+            "Freedom in Christ",
+            "Law vs. Grace",
+            "Fruit of the Spirit"
+          ],
+          "key_people": [
+            "Paul",
+            "Peter",
+            "Barnabas"
+          ]
         },
         {
           "id": "eph",
@@ -550,8 +1345,17 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 60-62",
           "summary": "The cosmic scope of Christ's work: unity in the Church, spiritual blessings, and the armor of God.",
-          "key_themes": ["Spiritual Blessings", "Unity", "The Church as Body", "Armor of God", "Grace"],
-          "key_people": ["Paul", "Tychicus"]
+          "key_themes": [
+            "Spiritual Blessings",
+            "Unity",
+            "The Church as Body",
+            "Armor of God",
+            "Grace"
+          ],
+          "key_people": [
+            "Paul",
+            "Tychicus"
+          ]
         },
         {
           "id": "php",
@@ -561,8 +1365,18 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 60-62",
           "summary": "A joyful letter from prison, centered on the Kenosis hymn (Christ's self-emptying) and rejoicing in the Lord.",
-          "key_themes": ["Joy", "Humility of Christ", "Unity", "Contentment", "Gospel Advancement"],
-          "key_people": ["Paul", "Timothy", "Epaphroditus"]
+          "key_themes": [
+            "Joy",
+            "Humility of Christ",
+            "Unity",
+            "Contentment",
+            "Gospel Advancement"
+          ],
+          "key_people": [
+            "Paul",
+            "Timothy",
+            "Epaphroditus"
+          ]
         },
         {
           "id": "col",
@@ -572,8 +1386,18 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 60-62",
           "summary": "Paul refutes early Gnostic/heretical teaching by exalting Christ as supreme over all creation and powers.",
-          "key_themes": ["Supremacy of Christ", "Fullness of God", "New Life in Christ", "False Philosophy"],
-          "key_people": ["Paul", "Timothy", "Epaphras", "Onesimus"]
+          "key_themes": [
+            "Supremacy of Christ",
+            "Fullness of God",
+            "New Life in Christ",
+            "False Philosophy"
+          ],
+          "key_people": [
+            "Paul",
+            "Timothy",
+            "Epaphras",
+            "Onesimus"
+          ]
         },
         {
           "id": "1th",
@@ -583,8 +1407,17 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 50-51",
           "summary": "One of Paul's earliest letters: encouragement, holiness, and teaching on the return of Christ.",
-          "key_themes": ["Second Coming", "Holiness", "Perseverance", "Love for the Brethren"],
-          "key_people": ["Paul", "Timothy", "Silas"]
+          "key_themes": [
+            "Second Coming",
+            "Holiness",
+            "Perseverance",
+            "Love for the Brethren"
+          ],
+          "key_people": [
+            "Paul",
+            "Timothy",
+            "Silas"
+          ]
         },
         {
           "id": "2th",
@@ -594,8 +1427,17 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 51-52",
           "summary": "Correction on eschatology: the Day of the Lord has not yet come, and the man of lawlessness must appear first.",
-          "key_themes": ["Day of the Lord", "Man of Lawlessness", "Perseverance", "Work Ethic"],
-          "key_people": ["Paul", "Timothy", "Silas"]
+          "key_themes": [
+            "Day of the Lord",
+            "Man of Lawlessness",
+            "Perseverance",
+            "Work Ethic"
+          ],
+          "key_people": [
+            "Paul",
+            "Timothy",
+            "Silas"
+          ]
         },
         {
           "id": "1ti",
@@ -605,8 +1447,16 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 62-64",
           "summary": "Pastoral instructions to Timothy on church leadership, sound doctrine, and godly conduct.",
-          "key_themes": ["Church Order", "Sound Doctrine", "Leadership Qualifications", "Godliness"],
-          "key_people": ["Paul", "Timothy"]
+          "key_themes": [
+            "Church Order",
+            "Sound Doctrine",
+            "Leadership Qualifications",
+            "Godliness"
+          ],
+          "key_people": [
+            "Paul",
+            "Timothy"
+          ]
         },
         {
           "id": "2ti",
@@ -616,8 +1466,16 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 66-67",
           "summary": "Paul's final letter from prison: a charge to persevere in ministry, guard the gospel, and endure suffering.",
-          "key_themes": ["Faithful Ministry", "Endurance", "Scripture (Inspiration)", "Final Testimony"],
-          "key_people": ["Paul", "Timothy"]
+          "key_themes": [
+            "Faithful Ministry",
+            "Endurance",
+            "Scripture (Inspiration)",
+            "Final Testimony"
+          ],
+          "key_people": [
+            "Paul",
+            "Timothy"
+          ]
         },
         {
           "id": "tit",
@@ -627,8 +1485,16 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 62-64",
           "summary": "Instructions to Titus for organizing churches in Crete, emphasizing sound doctrine and good works.",
-          "key_themes": ["Church Order", "Sound Doctrine", "Good Works", "God's Grace"],
-          "key_people": ["Paul", "Titus"]
+          "key_themes": [
+            "Church Order",
+            "Sound Doctrine",
+            "Good Works",
+            "God's Grace"
+          ],
+          "key_people": [
+            "Paul",
+            "Titus"
+          ]
         },
         {
           "id": "phm",
@@ -638,8 +1504,17 @@
           "traditional_author": "Paul the apostle",
           "approximate_date": "AD 60-62",
           "summary": "A personal letter appealing for the gracious reception of Onesimus, a runaway slave turned brother in Christ.",
-          "key_themes": ["Forgiveness", "Reconciliation", "Christian Brotherhood", "Social Transformation"],
-          "key_people": ["Paul", "Philemon", "Onesimus"]
+          "key_themes": [
+            "Forgiveness",
+            "Reconciliation",
+            "Christian Brotherhood",
+            "Social Transformation"
+          ],
+          "key_people": [
+            "Paul",
+            "Philemon",
+            "Onesimus"
+          ]
         },
         {
           "id": "heb",
@@ -648,9 +1523,20 @@
           "division": "General Epistles",
           "traditional_author": "Anonymous (traditionally Paul, also Luke, Barnabas, Apollos, or Priscilla suggested)",
           "approximate_date": "AD 60-70",
-          "summary": "A sophisticated argument for Christ's supremacy over angels, Moses, and the Levitical priesthood — the new and better covenant.",
-          "key_themes": ["Supremacy of Christ", "New Covenant", "Priesthood of Melchizedek", "Faith (Chapter 11)", "Perseverance"],
-          "key_people": ["Jesus (the Great High Priest)", "Melchizedek", "Moses", "Joshua"]
+          "summary": "A sophisticated argument for Christ's supremacy over angels, Moses, and the Levitical priesthood \u2014 the new and better covenant.",
+          "key_themes": [
+            "Supremacy of Christ",
+            "New Covenant",
+            "Priesthood of Melchizedek",
+            "Faith (Chapter 11)",
+            "Perseverance"
+          ],
+          "key_people": [
+            "Jesus (the Great High Priest)",
+            "Melchizedek",
+            "Moses",
+            "Joshua"
+          ]
         },
         {
           "id": "jas",
@@ -660,8 +1546,17 @@
           "traditional_author": "James, brother of Jesus and leader of the Jerusalem church",
           "approximate_date": "AD 45-49 (or AD 60-62)",
           "summary": "Practical Christian ethics: faith without works is dead, taming the tongue, and wisdom from above.",
-          "key_themes": ["Faith and Works", "Wisdom", "Endurance", "Taming the Tongue", "Prayer"],
-          "key_people": ["James", "Job (example of perseverance)"]
+          "key_themes": [
+            "Faith and Works",
+            "Wisdom",
+            "Endurance",
+            "Taming the Tongue",
+            "Prayer"
+          ],
+          "key_people": [
+            "James",
+            "Job (example of perseverance)"
+          ]
         },
         {
           "id": "1pe",
@@ -671,8 +1566,18 @@
           "traditional_author": "Peter the apostle (with Silas as amanuensis)",
           "approximate_date": "AD 62-64",
           "summary": "Hope and encouragement for suffering Christians scattered throughout Asia Minor, emphasizing holy living.",
-          "key_themes": ["Suffering for Christ", "Hope", "Holy Living", "Shepherd Imagery", "Submission"],
-          "key_people": ["Peter", "Silas", "Mark"]
+          "key_themes": [
+            "Suffering for Christ",
+            "Hope",
+            "Holy Living",
+            "Shepherd Imagery",
+            "Submission"
+          ],
+          "key_people": [
+            "Peter",
+            "Silas",
+            "Mark"
+          ]
         },
         {
           "id": "2pe",
@@ -682,8 +1587,16 @@
           "traditional_author": "Peter the apostle",
           "approximate_date": "AD 64-67",
           "summary": "A warning against false teachers and scoffers, with a call to grow in knowledge and the promise of Christ's return.",
-          "key_themes": ["False Teachers", "Knowledge of Christ", "Day of the Lord", "Scripture's Authority"],
-          "key_people": ["Peter", "Paul (mentioned)"]
+          "key_themes": [
+            "False Teachers",
+            "Knowledge of Christ",
+            "Day of the Lord",
+            "Scripture's Authority"
+          ],
+          "key_people": [
+            "Peter",
+            "Paul (mentioned)"
+          ]
         },
         {
           "id": "1jn",
@@ -693,8 +1606,16 @@
           "traditional_author": "John the apostle",
           "approximate_date": "AD 85-95",
           "summary": "A pastoral letter on fellowship with God, walking in the light, love for the brethren, and knowing truth.",
-          "key_themes": ["Love", "Light vs. Darkness", "Assurance", "Truth", "Antichrist"],
-          "key_people": ["John"]
+          "key_themes": [
+            "Love",
+            "Light vs. Darkness",
+            "Assurance",
+            "Truth",
+            "Antichrist"
+          ],
+          "key_people": [
+            "John"
+          ]
         },
         {
           "id": "2jn",
@@ -704,8 +1625,16 @@
           "traditional_author": "John the apostle",
           "approximate_date": "AD 85-95",
           "summary": "A brief warning to 'the elect lady' about deceivers who deny Christ's coming in the flesh.",
-          "key_themes": ["Truth", "Love", "Warning Against Deceivers", "Hospitality"],
-          "key_people": ["John", "The Elect Lady"]
+          "key_themes": [
+            "Truth",
+            "Love",
+            "Warning Against Deceivers",
+            "Hospitality"
+          ],
+          "key_people": [
+            "John",
+            "The Elect Lady"
+          ]
         },
         {
           "id": "3jn",
@@ -715,8 +1644,18 @@
           "traditional_author": "John the apostle",
           "approximate_date": "AD 85-95",
           "summary": "A personal letter commending Gaius for his hospitality and rebuking Diotrephes for his pride.",
-          "key_themes": ["Hospitality", "Truth", "Good Reputation", "Church Leadership"],
-          "key_people": ["John", "Gaius", "Diotrephes", "Demetrius"]
+          "key_themes": [
+            "Hospitality",
+            "Truth",
+            "Good Reputation",
+            "Church Leadership"
+          ],
+          "key_people": [
+            "John",
+            "Gaius",
+            "Diotrephes",
+            "Demetrius"
+          ]
         },
         {
           "id": "jud",
@@ -726,8 +1665,17 @@
           "traditional_author": "Jude, brother of James (and of Jesus)",
           "approximate_date": "AD 65-80",
           "summary": "An urgent call to contend for the faith against godless intruders, citing Enoch's prophecy.",
-          "key_themes": ["Contending for the Faith", "False Teachers", "Apostasy", "God's Judgment"],
-          "key_people": ["Jude", "Enoch (quoted)", "Michael the Archangel"]
+          "key_themes": [
+            "Contending for the Faith",
+            "False Teachers",
+            "Apostasy",
+            "God's Judgment"
+          ],
+          "key_people": [
+            "Jude",
+            "Enoch (quoted)",
+            "Michael the Archangel"
+          ]
         },
         {
           "id": "rev",
@@ -737,8 +1685,481 @@
           "traditional_author": "John the apostle (on Patmos)",
           "approximate_date": "AD 95-96",
           "summary": "The final book: apocalyptic visions of Christ's glory, judgments, the fall of Babylon, and the new heaven and earth.",
-          "key_themes": ["Apocalypse", "Worship", "Judgment", "The Lamb", "New Creation", "Second Coming"],
-          "key_people": ["John", "Jesus (the Lamb)", "The Dragon (Satan)", "The Beast", "The 144,000"]
+          "key_themes": [
+            "Apocalypse",
+            "Worship",
+            "Judgment",
+            "The Lamb",
+            "New Creation",
+            "Second Coming"
+          ],
+          "key_people": [
+            "John",
+            "Jesus (the Lamb)",
+            "The Dragon (Satan)",
+            "The Beast",
+            "The 144,000"
+          ]
+        }
+      ]
+    },
+    "historical_texts": {
+      "name": "Historical & Intertestamental Texts",
+      "books": [
+        {
+          "id": "1en",
+          "title": "1 Enoch (Book of Enoch)",
+          "chapters": 108,
+          "division": "historical",
+          "traditional_author": "Enoch (traditional attribution)",
+          "approximate_date": "300-100 BC",
+          "summary": "An ancient Jewish apocalyptic text attributed to Enoch, the great-grandfather of Noah. It describes the fall of the Watchers (fallen angels), Enoch's journeys through the heavens, astronomical and cosmological revelations, and messianic prophecies. Quoted directly in the New Testament book of Jude (Jude 1:14-15) and highly influential in early Jewish and Christian thought. Preserved in full only in the Ethiopic tradition.",
+          "key_themes": [
+            "Watchers & Fallen Angels",
+            "Heavenly Journeys",
+            "Messianic Prophecy",
+            "Final Judgment",
+            "Cosmology"
+          ],
+          "key_people": [
+            "Enoch",
+            "The Watchers",
+            "Noah",
+            "Michael",
+            "Gabriel",
+            "Raphael"
+          ],
+          "tradition": [
+            "historical"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "dss",
+          "title": "Dead Sea Scrolls Collection",
+          "chapters": 1,
+          "division": "historical",
+          "traditional_author": "Qumran Community (various)",
+          "approximate_date": "250 BC-70 AD",
+          "summary": "A library of Jewish manuscripts discovered between 1947 and 1956 in the Qumran caves near the Dead Sea. The collection includes the oldest known copies of Hebrew Bible texts, community rules, hymns, biblical commentaries, apocalyptic writings, and sectarian documents from the Essene community.",
+          "key_themes": [
+            "Community Life",
+            "Apocalyptic Expectation",
+            "Purity & Holiness",
+            "Biblical Interpretation",
+            "Dualism"
+          ],
+          "key_people": [
+            "Teacher of Righteousness",
+            "Wicked Priest",
+            "Sons of Light"
+          ],
+          "tradition": [
+            "historical"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null,
+          "sub_books": [
+            {
+              "id": "dss-1qs",
+              "title": "Community Rule (1QS)",
+              "description": "The constitution of the Qumran community."
+            },
+            {
+              "id": "dss-1qm",
+              "title": "War Scroll (1QM)",
+              "description": "Apocalyptic vision of the final battle."
+            },
+            {
+              "id": "dss-1qh",
+              "title": "Thanksgiving Hymns (1QH)",
+              "description": "Poetic hymns similar in style to the Psalms."
+            },
+            {
+              "id": "dss-cd",
+              "title": "Damascus Document (CD)",
+              "description": "Earlier version of the Community Rule."
+            },
+            {
+              "id": "dss-1qphab",
+              "title": "Habakkuk Commentary (1QpHab)",
+              "description": "Verse-by-verse interpretation of Habakkuk."
+            },
+            {
+              "id": "dss-4qmmt",
+              "title": "Halakhic Letter (4QMMT)",
+              "description": "Legal disagreements with Jerusalem priesthood."
+            },
+            {
+              "id": "dss-11qt",
+              "title": "Temple Scroll (11QT)",
+              "description": "Expanded Torah laws as divine speech."
+            },
+            {
+              "id": "dss-1qisa",
+              "title": "Great Isaiah Scroll (1QIsaa)",
+              "description": "Oldest complete copy of Isaiah (~125 BC)."
+            }
+          ]
+        },
+        {
+          "id": "2en",
+          "title": "2 Enoch (Slavonic Enoch)",
+          "chapters": 73,
+          "division": "historical",
+          "traditional_author": "Enoch (traditional)",
+          "approximate_date": "1st century AD",
+          "summary": "Also known as the Slavonic Book of Enoch or the Secrets of Enoch. Preserved in Old Church Slavonic, this text describes Enoch's journey through the seven heavens, revelations about creation, and moral teachings. Distinct from 1 Enoch in its cosmology and theological emphasis on the structure of heaven.",
+          "key_themes": [
+            "Seven Heavens",
+            "Creation Theology",
+            "Moral Instruction",
+            "Eschatology"
+          ],
+          "key_people": [
+            "Enoch",
+            "God",
+            "Angels of the Heavens"
+          ],
+          "tradition": [
+            "historical",
+            "pseudepigrapha"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "3en",
+          "title": "3 Enoch (Hebrew Enoch)",
+          "chapters": 48,
+          "division": "historical",
+          "traditional_author": "Rabbi Ishmael (narrator)",
+          "approximate_date": "5th\u20136th century AD",
+          "summary": "A Jewish mystical text in which Rabbi Ishmael ascends to heaven and encounters the angel Metatron, who reveals himself as the transformed patriarch Enoch. Describes the angelic hierarchy, divine throne, and celestial secrets. A foundational text of Merkabah mysticism.",
+          "key_themes": [
+            "Merkabah Mysticism",
+            "Angelic Hierarchy",
+            "Metatron",
+            "Throne of God",
+            "Heavenly Ascent"
+          ],
+          "key_people": [
+            "Enoch/Metatron",
+            "Rabbi Ishmael",
+            "God",
+            "The Seraphim"
+          ],
+          "tradition": [
+            "historical",
+            "pseudepigrapha",
+            "mystical"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "jub",
+          "title": "Jubilees (Book of Division)",
+          "chapters": 50,
+          "division": "historical",
+          "traditional_author": "Moses (traditional)",
+          "approximate_date": "150\u2013100 BC",
+          "summary": "A retelling of Genesis and Exodus organized around jubilee cycles of 49 years. Presents the law as eternal and pre-existent, given to Moses by the Angel of the Presence. Highly influential in the Qumran community and Ethiopian Orthodox tradition. Sometimes called the Lesser Genesis.",
+          "key_themes": [
+            "Jubilee Cycles",
+            "Angelic Revelation",
+            "Eternal Law",
+            "Calendar & Festivals",
+            "Covenant"
+          ],
+          "key_people": [
+            "Moses",
+            "Angel of the Presence",
+            "Abraham",
+            "Jacob",
+            "Enoch"
+          ],
+          "tradition": [
+            "historical",
+            "pseudepigrapha"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "did",
+          "title": "The Didache",
+          "chapters": 16,
+          "division": "historical",
+          "traditional_author": "The Twelve Apostles (traditional)",
+          "approximate_date": "50\u2013120 AD",
+          "summary": "The Teaching of the Twelve Apostles \u2014 one of the earliest Christian documents outside the New Testament. A manual of Christian ethics, liturgical practice, and church order covering baptism, fasting, prayer, the Eucharist, and the treatment of traveling apostles and prophets. Bridges the world of the New Testament and the early church fathers.",
+          "key_themes": [
+            "Two Ways",
+            "Baptism & Eucharist",
+            "Church Order",
+            "Ethics",
+            "Eschatology"
+          ],
+          "key_people": [
+            "The Apostles",
+            "Early Christian Communities"
+          ],
+          "tradition": [
+            "historical",
+            "early_church"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "bar-let",
+          "title": "Epistle of Barnabas",
+          "chapters": 21,
+          "division": "historical",
+          "traditional_author": "Barnabas (traditional)",
+          "approximate_date": "70\u2013135 AD",
+          "summary": "An early Christian letter interpreting the Old Testament allegorically to show that Judaism was a misunderstanding of God's covenant. Argues that the Law was never meant to be taken literally but spiritually. Includes the Two Ways teaching similar to the Didache. Widely circulated in the early church.",
+          "key_themes": [
+            "Allegorical Interpretation",
+            "Two Ways",
+            "New Covenant",
+            "Anti-Judaism Polemic"
+          ],
+          "key_people": [
+            "Barnabas",
+            "Early Church",
+            "Moses"
+          ],
+          "tradition": [
+            "historical",
+            "early_church"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "herm",
+          "title": "Shepherd of Hermas",
+          "chapters": 114,
+          "division": "historical",
+          "traditional_author": "Hermas (brother of Pope Pius I)",
+          "approximate_date": "90\u2013150 AD",
+          "summary": "A widely read early Christian text composed of five Visions, twelve Mandates (commandments), and ten Similitudes (parables). Focused on repentance, moral purity, and the building of the Church as a tower. Considered scripture by many early Christians including Irenaeus and Clement of Alexandria.",
+          "key_themes": [
+            "Repentance",
+            "Church as Tower",
+            "Moral Instruction",
+            "Angelic Guidance",
+            "Second Repentance"
+          ],
+          "key_people": [
+            "Hermas",
+            "The Angel of Repentance",
+            "The Church as Woman",
+            "The Shepherd"
+          ],
+          "tradition": [
+            "historical",
+            "early_church"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "gos-thom",
+          "title": "Gospel of Thomas",
+          "chapters": 1,
+          "division": "historical",
+          "traditional_author": "Didymus Judas Thomas (traditional)",
+          "approximate_date": "60\u2013140 AD",
+          "summary": "A collection of 114 sayings (logia) attributed to Jesus, discovered at Nag Hammadi in 1945. Unlike the canonical gospels, it contains no narrative, miracles, or passion story \u2014 only teachings. Many parallel the Synoptic Gospels; others reflect Gnostic themes. The opening words claim these are the secret sayings that the living Jesus spoke.",
+          "key_themes": [
+            "Secret Knowledge",
+            "Kingdom Within",
+            "Sayings of Jesus",
+            "Non-Dualism",
+            "Self-Knowledge"
+          ],
+          "key_people": [
+            "Jesus",
+            "Thomas (Didymus)",
+            "The Disciples"
+          ],
+          "tradition": [
+            "historical",
+            "gnostic",
+            "nag_hammadi"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null,
+          "logia_count": 114
+        },
+        {
+          "id": "gos-phil",
+          "title": "Gospel of Philip",
+          "chapters": 1,
+          "division": "historical",
+          "traditional_author": "Philip (traditional attribution)",
+          "approximate_date": "2nd\u20133rd century AD",
+          "summary": "A Valentinian Gnostic text discovered at Nag Hammadi. A collection of reflections on sacraments, spiritual union, and the nature of names and symbols. Most famous for its discussions of the bridal chamber sacrament and its references to Mary Magdalene. Contains the often-misquoted passage about Jesus and Mary Magdalene.",
+          "key_themes": [
+            "Sacramental Theology",
+            "Bridal Chamber",
+            "Names & Symbols",
+            "Resurrection",
+            "Mary Magdalene"
+          ],
+          "key_people": [
+            "Jesus",
+            "Mary Magdalene",
+            "Philip",
+            "The Apostles"
+          ],
+          "tradition": [
+            "historical",
+            "gnostic",
+            "nag_hammadi"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "ps-sol",
+          "title": "Psalms of Solomon",
+          "chapters": 18,
+          "division": "historical",
+          "traditional_author": "Solomon (traditional attribution)",
+          "approximate_date": "63\u201348 BC",
+          "summary": "A collection of 18 psalms composed in response to Pompey's conquest of Jerusalem. Expresses deep messianic expectation, critique of the Hasmonean dynasty, and hope for a righteous Davidic king. Contains one of the earliest clear references to a Messiah figure called the Son of David who would purify Jerusalem.",
+          "key_themes": [
+            "Messianic Hope",
+            "Divine Justice",
+            "Temple Purity",
+            "Righteous King",
+            "National Lament"
+          ],
+          "key_people": [
+            "Solomon",
+            "The Messiah",
+            "The Hasmoneans",
+            "Pompey"
+          ],
+          "tradition": [
+            "historical",
+            "pseudepigrapha"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "as-mos",
+          "title": "Assumption of Moses",
+          "chapters": 12,
+          "division": "historical",
+          "traditional_author": "Moses (traditional)",
+          "approximate_date": "early 1st century AD",
+          "summary": "A Jewish apocalyptic text in which Moses reveals to Joshua the future history of Israel, including the Babylonian exile, the Maccabean revolt, the reign of Herod, and the end times. The only surviving manuscript is incomplete. Quoted or alluded to in the New Testament book of Jude (Jude 1:9).",
+          "key_themes": [
+            "Prophecy & History",
+            "Divine Plan",
+            "End Times",
+            "Moses' Death",
+            "Joshua's Commission"
+          ],
+          "key_people": [
+            "Moses",
+            "Joshua",
+            "The Levites",
+            "Michael the Archangel"
+          ],
+          "tradition": [
+            "historical",
+            "pseudepigrapha"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "est-add",
+          "title": "Additions to Esther",
+          "chapters": 6,
+          "division": "historical",
+          "traditional_author": "Mordecai (traditional)",
+          "approximate_date": "100 BC",
+          "summary": "Six extended passages included in the Greek Septuagint version of Esther but absent from the Hebrew. They include Mordecai's prophetic dream, prayers of Mordecai and Esther, a dramatic retelling of Esther's approach to the king, the royal edict against the Jews, and the interpretation of Mordecai's dream. These additions make God's presence explicit in the story.",
+          "key_themes": [
+            "Divine Providence",
+            "Prayer & Piety",
+            "Dream Interpretation",
+            "Jewish Identity"
+          ],
+          "key_people": [
+            "Mordecai",
+            "Esther",
+            "King Ahasuerus",
+            "Haman"
+          ],
+          "tradition": [
+            "historical",
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null
+        },
+        {
+          "id": "dan-add",
+          "title": "Additions to Daniel",
+          "chapters": 3,
+          "division": "historical",
+          "traditional_author": "Various",
+          "approximate_date": "160\u2013100 BC",
+          "summary": "Three passages included in the Greek Septuagint version of Daniel: The Prayer of Azariah and the Song of the Three Holy Children (inserted into the fiery furnace episode), the story of Susanna (a young woman falsely accused and vindicated by Daniel's wisdom), and Bel and the Dragon (Daniel exposes the fraud of Babylonian idols).",
+          "key_themes": [
+            "Faithfulness in Trial",
+            "Divine Deliverance",
+            "Wisdom & Justice",
+            "Idolatry Exposed"
+          ],
+          "key_people": [
+            "Daniel",
+            "Azariah",
+            "Susanna",
+            "Bel",
+            "The Dragon",
+            "Cyrus"
+          ],
+          "tradition": [
+            "historical",
+            "catholic",
+            "orthodox"
+          ],
+          "apiBookId": null,
+          "apiTranslation": null,
+          "sub_books": [
+            {
+              "id": "dan-azz",
+              "title": "Prayer of Azariah",
+              "description": "Azariah's prayer of confession from the fiery furnace."
+            },
+            {
+              "id": "dan-3ch",
+              "title": "Song of the Three Holy Children",
+              "description": "The hymn of praise sung by the three youths in the furnace."
+            },
+            {
+              "id": "dan-sus",
+              "title": "Susanna",
+              "description": "Daniel's wisdom vindicates a falsely accused woman."
+            },
+            {
+              "id": "dan-bel",
+              "title": "Bel and the Dragon",
+              "description": "Daniel exposes Babylonian idolatry."
+            }
+          ]
         }
       ]
     }

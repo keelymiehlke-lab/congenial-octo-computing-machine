@@ -8,6 +8,7 @@ const __dirname = path.dirname(__filename);
 
 const PORT = 3000;
 const DIST_DIR = path.join(__dirname, 'dist');
+const CINEMA_ART_DIR = path.join(__dirname, '..', 'cinema_art');
 
 const CONTENT_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -47,6 +48,20 @@ const server = http.createServer((req, res) => {
   // Safe path resolution - prevent directory traversal
   let safeUrl = req.url.split('?')[0].split('#')[0];
   
+  // Serve cinema art from the shared directory
+  if (safeUrl.startsWith('/cinema_art/')) {
+    const artPath = path.join(CINEMA_ART_DIR, safeUrl.replace('/cinema_art/', ''));
+    fs.stat(artPath, (err, stats) => {
+      if (err || !stats.isFile()) {
+        res.writeHead(404, { 'Content-Type': 'text/plain' });
+        res.end('404 Not Found');
+        return;
+      }
+      serveFile(artPath, stats, req, res);
+    });
+    return;
+  }
+
   // HashRouter compatibility: redirect routing paths to index.html if not direct file requests
   let filePath = path.join(DIST_DIR, safeUrl);
 
