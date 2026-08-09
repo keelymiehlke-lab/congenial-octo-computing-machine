@@ -196,6 +196,20 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
     return deuterocanonBooks.some(b => b.id === currentBook);
   }, [deuterocanonBooks, currentBook]);
 
+  const hasRealText = useMemo(() => {
+    if (!isDeuterocanon) return true; // non-deuterocanon books always have real text
+    const verses = bibleData?.[leftVersion]?.[currentBook]?.[currentChapter] || [];
+    if (verses.length > 1) return true;
+    if (verses.length === 1) {
+      const bookInfo = deuterocanonBooks.find(b => b.id === currentBook);
+      // If the single verse is just the book summary, it's a placeholder — not real text
+      if (bookInfo?.summary && verses[0].text === bookInfo.summary) return false;
+      // If it's not the summary, it could be a very short chapter (e.g. Psalm 151), treat as real
+      return true;
+    }
+    return false; // no verses loaded yet
+  }, [isDeuterocanon, bibleData, leftVersion, currentBook, currentChapter, deuterocanonBooks]);
+
   const getReadinessLevel = (bookId) => {
     if (deuterocanonBooks.some(b => b.id === bookId)) return 2;
     return 4;
@@ -299,7 +313,10 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
         setIsFetching(true);
         // Use apiBookId for books that need a different name in the API
         const isDeuterocanon = deuterocanonBooks.some(b => b.id === currentBook);
-        const bookInfo = isDeuterocanon ? deuterocanonBooks.find(b => b.id === currentBook) : null;
+        const isHistorical = historicalBooks.some(b => b.id === currentBook);
+        const bookInfo = isDeuterocanon ? deuterocanonBooks.find(b => b.id === currentBook)
+                       : isHistorical ? historicalBooks.find(b => b.id === currentBook)
+                       : null;
         const apiBookId = bookInfo?.apiBookId || currentBook;
         // Some books only work with specific translations (e.g. 3 Maccabees → WEB)
         const effectiveTranslation = bookInfo?.apiTranslation || apiTranslationId;
@@ -608,7 +625,7 @@ const BibleReader = ({ profile, toggleTheme, isDarkMode }) => {
                 </div>
               )}
               {/* Deuterocanon book introduction & Placeholder Banner */}
-              {isDeuterocanon && (
+              {isDeuterocanon && !hasRealText && (
                 <div className="mb-8 space-y-4">
                   <div className="bg-gold/10 border border-gold/20 rounded-2xl p-4 flex items-start gap-4 shadow-sm">
                     <div className="w-10 h-10 rounded-xl bg-gold/20 flex items-center justify-center shrink-0">
